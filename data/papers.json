@@ -1,5 +1,5 @@
 {
- "last_update": "2026-11-29 21:24",
+ "last_update": "2026-11-30 10:29",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -73756,8 +73756,8 @@
    "topics": [
     "VTA"
    ],
-   "updated": "2026-11-21",
-   "version": "v1"
+   "updated": "2026-11-27",
+   "version": "v2"
   },
   "2611.28697": {
    "abstract": "Tactile feedback benefits contact-rich manipulation, yet deploying tactile sensors introduces additional hardware and maintenance requirements. Tactile experience can still provide effective supervision for policies that operate without tactile sensors at deployment. Tactile imagination methods such as TacImag remove this hardware dependency by predicting tactile observations, but retain a reconstruction stage whose errors can propagate into action generation. We present TacitTouch, a distillation framework that transfers tactile-guided behavior directly into a vision-only policy. The core shift is from \"learn to imagine what touch would feel like\" to \"learn to behave as if you could feel touch\": the student directly learns tactile-guided action patterns without reconstructing tactile observations. A frozen visuotactile teacher supervises the student's denoising predictions and intermediate action representations at the same noisy action and flow time. Training also uses demonstrated-action supervision. Deployment retains only the visual policy, with no tactile encoder, expert, or generator. Across four simulated UniVTAC tasks and four real-world tasks, TacitTouch achieves absolute improvements of 16.0% and 22.5% in mean success rate over vision-only control, respectively. The absolute gaps to the teacher using measured tactile input are only 2.0% and 3.75%, respectively. In robustness tests, it also outperforms TacImag, with absolute gains of up to 20.0% in mean success rate. Project page: https://pier-lab.github.io/tacittouch/",
@@ -74898,6 +74898,569 @@
     "Other"
    ],
    "updated": "2026-11-25",
+   "version": "v1"
+  },
+  "2611.35161": {
+   "abstract": "Vision-language-action (VLA) policies inherit their visual and spatial understanding from a pre-trained vision-language backbone, yet further pre-training with descriptive robot objectives such as embodied visual question answering yields little downstream benefit. We ask whether an evaluative objective, judging which of several nearby candidate actions is physically viable, transfers better. We introduce Action Assessment Pre-Training (AAPT), which trains a VLM to assess a scene and a candidate grasp, given as a 6-DoF pose and a gripper width, generate a physical reasoning trace about the contact geometry, and output a graded viability score. Candidates are synthesized around annotated successes, so many comparisons involve near-misses that differ by millimeters or degrees. After pre-training, the assessment interface is discarded and only the backbone initializes the policy. Controls on identical candidates and matched seeds probe what transfers. Graded targets beat a predictive control supervised by simulated collision and stability outcomes on every seed, a ranking reward adds a gain that compute-matched continued training does not reproduce, and breaking the correspondence between a candidate and either its trace or its score removes the gain in seed-1 alignment diagnostics. Across two VLA pipelines, AAPT reaches $88.8\\%$ on zero-shot LIBERO-Plus and $4.54$ on CALVIN ABC$\\rightarrow$D, gains most under camera and sensor perturbations, and with half of the demonstrations already exceeds a base policy trained on all of them.",
+   "added_at": "2026-11-30 10:29",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "authors": [
+    "Jayaraman J. Thiagarajan",
+    "Rushil Anirudh",
+    "Bharathan Balaji"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.35161",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-25",
+   "scores": {},
+   "seed": false,
+   "title": "What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-25",
+   "version": "v1"
+  },
+  "2611.35402": {
+   "abstract": "Tactile sensing is critical for dexterous manipulation, yet most robotic hands remain largely fingertip-centric, leaving the palm, the hand's largest continuous interaction surface, unsensed. Our insight is that palm sensing should complement rather than replicate fingertip sensing by providing multimodal perception throughout the interaction lifecycle: pre-contact, contact, and post-contact. We present Bio-Skin-Palm, an open-source, cost-effective multimodal palm sensor for dexterous hands. Its 5.1 mm thick layered structure integrates four sensing modalities: fifteen single-axis Hall channels for distributed normal force, a triaxial Hall sensor for global shear force, two time-of-flight arrays for pre-contact proximity and coarse geometry, and a heater-thermistor pair for active thermal perception. To improve electromagnetic robustness, a permalloy layer passively homogenizes external magnetic fields, while an overlaid force-sensitive resistor layer enables active compensation of residual Hall-sensor bias. The resulting sensor provides 0-5 N measurement ranges for both normal and shear force. Passive shielding reduces static offset and dynamic RMS error by up to 36.7%, while active compensation reduces Hall-sensor RMSE by about 75%. Integrated with a LEAP Hand, Bio-Skin-Palm enables RGB-free teleoperated retrieval from an opaque duffel bag and thermal material discrimination, both achieving over 88% success. An autonomous closed-loop experiment further demonstrates its potential for long-horizon manipulation involving heterogeneous sensing modalities. With a fabrication cost below 30 USD, Bio-Skin-Palm provides an affordable and open-source platform for multimodal palm sensing in dexterous manipulation.",
+   "added_at": "2026-11-30 10:29",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Haoran Guo",
+    "Sicheng Xiong",
+    "Ruilin Zhang",
+    "Haoyang Wang",
+    "Chenxi Xiao"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2611.35402",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "force-sensitive resistor",
+     "triaxial"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-26",
+   "scores": {},
+   "seed": false,
+   "title": "Bio-Skin-Palm: An Open-Source Multimodal Tactile Sensor for the Palm of Dexterous Robotic Hands",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-26",
+   "version": "v1"
+  },
+  "2611.35684": {
+   "abstract": "Foundation models for robot manipulation bridge slow inference and fast control by executing a chunk of future actions open-loop per query, yet frequently fail during fine contact, unseen resistance, and retries. Existing remedies assume open-loop errors accumulate uniformly over time, globally shortening horizons or averaging overlapping predictions. We show that this boundary fragility arises not from uniform drift across smooth motion regimes, which remain locally contractive, but specifically across physical contact boundaries and decision branching boundaries, where targeted interventions suffice without shortening smooth interiors. During execution, lag induces slip on curved rims while initial finger-pad compression masks unseen joint friction; bounding delayed gain before touch and probing post-compression displacement with closure withdrawal lifts asynchronous completion from 41.4% to 90.6% and cuts peak backstop force from 452.9 N to 183.6 N. Once contact exposes free versus jammed motion, cross-boundary regression collapses onto the majority route; truncating supervision on this feedback boundary with contact replanning raises flow-matching jam recovery from 35.0% to 88.3% while leaving non-branching tasks in LIBERO-SelfTest unchanged. Yet even when imitation preserves multiple routes, reinforcement post-training leaves retries repeating blocked motions by collapsing only the opening branch choice while keeping within-branch execution intact; running the pre-RL policy solely across the opening steps restores 7B VLA 3D approach coverage from 0.227 to 0.342 with full accuracy (0.675). Code and LIBERO-SelfTest are available at https://github.com/ershiyidian/libero-selftest and https://huggingface.co/datasets/esyd/libero-selftest.",
+   "added_at": "2026-11-30 10:29",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "authors": [
+    "Qiancheng Zhou"
+   ],
+   "code_url": "https://github.com/ershiyidian/libero-selftest",
+   "comment": "14 pages, 7 figures, 9 tables (9 pages main text + references and appendices). Code: https://github.com/ershiyidian/libero-selftest , Dataset: https://huggingface.co/datasets/esyd/libero-selftest",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.35684",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-26",
+   "scores": {
+    "VTLA": 5.0
+   },
+   "seed": false,
+   "title": "Boundary Fragility in Chunked Robot Manipulation and Post-Training",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-11-26",
+   "version": "v1"
+  },
+  "2611.35840": {
+   "abstract": "Dexterous grasping in densely packed same-category clutter remains challenging for Vision-Language-Action (VLA) policies, in part because text-prompted VLAs provide little guidance for selecting among visually identical instances. Although external object masks are commonly provided as visual prompts, making the mask visible does not ensure that the policy maintains focused attention on the masked object -- a failure mode especially consequential for dexterous-hand grasping, where small object-grounding errors directly affect contact and closure. We introduce FOCUS, a novel method for Foreground-aware, Object-anchored Continuous grasping that Uses Self-distillation to turn the mask from a passive visual prompt into a training-time alignment signal internalized by the action pathway. During training, FOCUS injects a mask-derived additive bias into the action expert's cross-attention and distills the resulting object-anchored representation into a bias-free pathway, encouraging control to be related to the mask-specified object region rather than object-specific appearance or illumination. To support sequential grasping across multiple objects, a lightweight progress query token co-attends with state and action tokens to trigger subtask termination and provide phase-aware context. In real-robot experiments at two levels of inter-instance distinguishability, FOCUS achieves 67.5% average grasp success, surpassing all four VLA baselines by at least 26.9 percentage points, with the largest margin (+34.6 points) on the most challenging setting. Additional experiments confirm FOCUS's robustness to unseen object categories (58.4%) and unseen lighting conditions (60.1%), where all four baselines fall below 31%.",
+   "added_at": "2026-11-30 10:29",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Xuanyu Zhang",
+    "He Li",
+    "Xinxiang Lou",
+    "Lu Chen",
+    "Yuxiang Cui",
+    "Zhongxiang Zhou",
+    "Rong Xiong"
+   ],
+   "code_url": null,
+   "comment": "Accepted at the 10th Conference on Robot Learning (CoRL 2026)",
+   "hand": true,
+   "hidden": false,
+   "id": "2611.35840",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-26",
+   "scores": {},
+   "seed": false,
+   "title": "Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-26",
+   "version": "v1"
+  },
+  "2611.35954": {
+   "abstract": "Humanoid whole-body loco-manipulation requires scalable and physically reliable demonstrations, yet existing human-object interaction (HOI) datasets lack direct contact supervision and egocentric observability, often resulting in physically inconsistent interactions. We present DexHLM, a multimodal egocentric HOI benchmark for humanoid whole-body dexterous manipulation, featuring synchronized tactile sensing, egocentric RGB-D, body motion, object trajectories, and hand motion across diverse spatial layouts and long-horizon activities. To improve physical consistency, we introduce a tactile-guided refinement pipeline that leverages measured pressure to correct hand-object interactions while preserving global motion fidelity. We further establish an Egocentric HOI Recovery method for tactile-guided reconstruction from first-person observations, along with an egocentric tactile prediction model that supplies contact evidence at recovery time. Together, our work provides a scalable and physically grounded foundation for learning humanoid whole-body dexterous interaction, pointing toward low-cost egocentric data collection for embodied intelligence.",
+   "added_at": "2026-11-30 10:29",
+   "arxiv_categories": [
+    "cs.CV",
+    "cs.RO"
+   ],
+   "authors": [
+    "Zhenyu Wei",
+    "Haoyang Luo",
+    "Chixuan Zhang",
+    "Guo Chen",
+    "Suting Ni",
+    "Siyuan Huang",
+    "Baoxiong Jia",
+    "Jingya Wang"
+   ],
+   "code_url": null,
+   "comment": "Accepted at NeurIPS 2026. 17 pages, 8 figures, 5 tables",
+   "hand": true,
+   "hidden": false,
+   "id": "2611.35954",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.CV",
+   "project_url": null,
+   "published": "2026-11-26",
+   "scores": {
+    "VTA": 2.5
+   },
+   "seed": false,
+   "title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-26",
+   "version": "v1"
+  },
+  "2611.36256": {
+   "abstract": "Task-success rates rank Vision-Language-Action (VLA) policies, but a single end-to-end score cannot explain where one policy gains an advantage over another during physical interaction. We introduce PACE-Bench, an interaction-centric evaluation framework that maps closed-loop VLA execution into physically meaningful stages: APPROACH, CONTACT, GRASP, STABLE HOLD, and GOAL COMPLETION. Using evaluator-only simulator state, PACE-Bench supports capability profiling, cross-model capability comparison, stage-wise failure attribution, and matched performance-gap attribution, which decomposes an observed task-success difference into net contributions from stage-specific failure modes on matched episodes. We evaluate pi_0.5, UniVLA, and OpenVLA on 380 matched episodes per policy across four LIBERO suites, obtaining task success rates of 97.4%, 90.8%, and 71.1%, respectively. The attribution analysis reveals that different performance gaps have distinct interaction-level compositions. For UniVLA over OpenVLA, 60% of the net gap is associated with pre-grasp failures, whereas Place/Insert is the largest classified contributor to the pi_0.5-UniVLA gap (36%). Meanwhile, conditional on an observed grasp, STABLE HOLD is nearly saturated across all three policies (98.5-99.7%) despite task-success gaps as large as 26.3 points. PACE-Bench therefore turns aggregate benchmark differences into stage-level behavioral diagnoses, revealing not only whether VLA performance differs, but which physical failure modes are associated with the observed performance gap.",
+   "added_at": "2026-11-30 10:29",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Ta Khanh Ly",
+    "Dung D Le"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.36256",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-26",
+   "scores": {},
+   "seed": false,
+   "title": "PACE-Bench: Physical-interaction Attribution and Capability Evaluation for Vision-Language-Action Policies",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-26",
+   "version": "v1"
+  },
+  "2611.36786": {
+   "abstract": "Vision-language-action (VLA) policies increasingly receive wrist wrench and contact signals in their state, yet a behavior-cloned policy given the full wrench can still fail to bind its behavior to it. On a real-robot suction picking task with a force-sensitive payload -- a hard contact-force limit, so that force must govern when the descent ends -- a naively fine-tuned VLA shows the familiar failure: the wrench in its state does not come to govern its behavior, and it presses on through contact until an external safety limit intervenes. We present a conditioning pathway that changes how force is delivered, not what is delivered: a condition vector $\\hat{c}$ (contact, force magnitude, seal) computed from signals the policy already receives and fed to the VLA through a FiLM layer. The pathway has three properties. It is drop-in: no backbone change, no new information, no cost in imitation error, and, since it touches only the state input, it applies to any VLA that consumes a proprioceptive state. It is retrofittable: attached to an already-trained naive policy and trained further on the same demonstrations, it rewires how that policy responds to force. And it generalizes beyond the demonstrations: because force magnitude reaches the action through FiLM's affine modulation, the policy brakes harder the harder it is pressed, stopping and retreating at forces beyond the demonstrations, where imitation alone leaves the response unspecified; and because the stop is tied to force rather than to appearance, picks succeed at a stack height absent from training. We also ran it on our robot: every FiLM-policy pick stops on its own at low contact force, whereas the naive policy drives contact force past the limit in every attempt, and on-robot counterfactual probes reproduce the offline crossover.",
+   "added_at": "2026-11-30 10:29",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Chanho Lee"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.36786",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-27",
+   "scores": {
+    "VTLA": 10.0
+   },
+   "seed": false,
+   "title": "How Force Enters Matters: FiLM Conditioning for Behavior-Cloned VLA Policies",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-11-27",
+   "version": "v1"
+  },
+  "2611.36815": {
+   "abstract": "Vision-Language-Action (VLA) models have shown strong potential for language-conditioned robotic manipulation, but their reliance on 2D visual backbones limits precise reasoning about depth, spatial relations, and contact-rich actions. We propose SAGE-3D, a semantic-aware 3D VLA framework that aligns geometric structure with task semantics for instruction-conditioned action prediction. Motivated by representation analysis, our key insight is that effective 3D VLA policies require both transferable geometric cues and instruction-relevant semantic grounding: geometry should not be injected as an isolated modality, but organized around objects, relations, and affordances relevant to the task. To realize this, SAGE-3D introduces a 3D Semantic-Aware Feature Generator (SAFG), which integrates RGB semantics, depth information, and task instructions to produce 3D Reasoning Tokens. These tokens are injected into the action head through a FiLM-based geometry-conditioned decoder, allowing semantic-aware spatial context to directly modulate action generation. Extensive experiments in simulation and real-world manipulation show that SAGE-3D improves overall benchmark performance and training efficiency, with the largest gains on spatially demanding tasks. Notably, SAGE-3D reaches 100% success on LIBERO-Spatial, establishing a new state-of-the-art result and, to our knowledge, the first result to saturate this benchmark.",
+   "added_at": "2026-11-30 10:29",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "authors": [
+    "Pengxiang Ding",
+    "Xuanxuan An",
+    "Kexian Yu",
+    "Haoying Wang",
+    "Minghui Lin",
+    "Xuhao Wan",
+    "Wenxuan Song",
+    "Han Zhao",
+    "Yihao Wang",
+    "Donglin Wang",
+    "Ning Ding"
+   ],
+   "code_url": null,
+   "comment": "Accepted at the 10th Conference on Robot Learning (CoRL 2026). Project page at https://sage3d-vla.github.io/",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.36815",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://sage3d-vla.github.io/",
+   "published": "2026-11-27",
+   "scores": {},
+   "seed": false,
+   "title": "SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-27",
+   "version": "v1"
+  },
+  "2611.37025": {
+   "abstract": "Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing. The prevailing approaches use vision-language-action models (VLAs) or world action models (WAMs) to generate high-dimensional whole-body actions directly from their intermediate representations. However, this paradigm leaves the action head to implicitly infer when and how strongly each body part should engage, which can limit how well VLAs and WAMs learn loco-manipulation. We propose IMPEL to explicitly predict body-part engagement over the action horizon before generating whole-body actions. Body-part engagement describes each part's target-directed participation and the hands' contact state. For training, we recover it from teleoperation demonstrations without annotation or external models by anchoring part targets to later events. An engagement forecaster predicts it from vision-language features and proprioception, and its latent representation conditions the action head as a prior. We validate IMPEL across eight simulated loco-manipulation tasks against GR00T N1.7, $Ψ_0$, $π_{0.5}$ and DreamZero, and eight real-world Unitree G1 tasks spanning loco-manipulation and standing manipulation. IMPEL reaches 74.3% average success in simulation, 5.0 points above the strongest baseline $Ψ_0$, and 69.4% on the real robot, 14.4 points above the best of the evaluated baselines. Our project page is available at https://impel-humanoid.github.io/.",
+   "added_at": "2026-11-30 10:29",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "authors": [
+    "Xinzhe Chen",
+    "Liangming Zhao",
+    "Xinyi Jiang",
+    "Shaozheng Zheng",
+    "Xue Ren",
+    "Qiongjie Cui",
+    "Zeyang Liu",
+    "Xingyu Chen",
+    "Xuguang Lan"
+   ],
+   "code_url": null,
+   "comment": "12 pages, 7 figures, 4 tables. Project page: https://impel-humanoid.github.io/",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.37025",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://impel-humanoid.github.io/",
+   "published": "2026-11-27",
+   "scores": {},
+   "seed": false,
+   "title": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-27",
+   "version": "v1"
+  },
+  "2611.37034": {
+   "abstract": "Tactile signals have been widely studied for improving vision-language-action (VLA) policies. However, when and how to apply tactile corrections during action-chunk execution remain underexplored. We first build Tactile Simple Baseline from existing designs as a reference policy with both tactile history and within-chunk residual feedback. To address how to correct, we extract correction targets from disagreements between overlapping successive plans without additional data collection. From these targets, Replanning-Disagreement Distillation (RD) trains a lightweight head for execution-time residual correction. To address when to correct, we integrate this head into ReTac, a reliability-aware visuotactile policy. During planning, its Action Validity Expert (AVE) weights visual and tactile attention by observation reliability. During execution, AVE chooses among keeping the plan, applying residual corrections, and replanning early, while continuously adjusting residual strength. Across nine simulated tasks, ReTac achieves mean success rates of 87.8% on six UniVTAC tasks and 64.2% on three OpenViTac tasks. In zero-shot cross-embodiment transfer without target fine-tuning, it reaches 66.0% across arms and 77.7% across grippers. Finally, it averages 63.8% across four real-world UMI tasks.",
+   "added_at": "2026-11-30 10:29",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Wen Xiao",
+    "Shihao Zhou",
+    "Jian Qiao",
+    "Wenyuan Sheng",
+    "Feng Yan",
+    "Jialong Peng",
+    "Yuxin Liu",
+    "Haozheng Wang",
+    "Lin Ma",
+    "Chao Yang"
+   ],
+   "code_url": null,
+   "comment": "16 pages, including supplementary material",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.37034",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-27",
+   "scores": {
+    "VTLA": 5.0
+   },
+   "seed": false,
+   "title": "MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-11-27",
+   "version": "v1"
+  },
+  "2611.37143": {
+   "abstract": "We present EddyTac, an inductive six-axis tactile sensor that is low-cost, lightweight, and only 3.1 mm thick. Seven coplanar coils on a standard printed circuit board sit beneath a three-blade conductive plate embedded in silicone. The cast silicone stack is bonded to the board and carries no wiring, and all molds and alignment fixtures are 3D printed. Contact loads displace the plate over the coils in six degrees of freedom. Using simulated coil inductances, we place and orient the plate edges so that the plate's three translations and three rotations produce linearly independent changes in the measured coil inductances near the rest pose. A learned model maps the seven coil inductance changes to the contact wrench. In a separate test session, the model had average root-mean-square errors of 0.15 N across force components and 1.6 mN m across moment components. We demonstrate EddyTac in two applications, using two form factors that scale the same design. An EddyTac sensor can trace handwriting using the center of pressure, and a pair of fingertip sensors can localize a pinch grasp along a bar within 4.3 mm of the intended position on average.",
+   "added_at": "2026-11-30 10:29",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Jinho So",
+    "Ankush K. Dhawan",
+    "Max Burns",
+    "Monroe Kennedy"
+   ],
+   "code_url": null,
+   "comment": "13 pages, 12 figures. J. So and A. K. Dhawan contributed equally to this work. Project page: https://eddytac.github.io",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.37143",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "6-axis",
+     "six-axis"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://eddytac.github.io",
+   "published": "2026-11-27",
+   "scores": {},
+   "seed": false,
+   "title": "EddyTac: A 6-Axis Inductive Tactile Sensor Using Coplanar PCB Coils and a Passive Conductive Plate",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-27",
+   "version": "v1"
+  },
+  "2611.37232": {
+   "abstract": "Precision peg-in-hole assembly under sub-millimeter clearances is highly susceptible to jamming, where commanded hand motion progressively loses effective transmission into actual peg insertion. We formulate jamming prevention as online regulation of motion transmission. From bilateral in-hand tactile fields, we construct a simple low-dimensional force--position coupled tactile cue whose components capture directional contact deviation and the associated moment tendency. These cues directly serve as tactile control coordinates: their signs determine lateral correction directions, while their action-induced evolution regulates correction authority during maintained axial advancement. Real-robot experiments across multiple peg shapes, sizes, and sub-millimeter clearances show consistently higher success than stage-specific PPO baselines. Tactile-cue validation and ablation further demonstrate physically consistent cue behavior, improved insertion stability, and reduced motion-transfer loss. These results show that simple tactile control coordinates and their action--response evolution provide an effective basis for jamming prevention in precision insertion.",
+   "added_at": "2026-11-30 10:29",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Yijia Lei",
+    "Qiyin Huang",
+    "Tiemin Li",
+    "Yao Jiang"
+   ],
+   "code_url": null,
+   "comment": "8 pages, 5 figures, 2 tables",
+   "hand": true,
+   "hidden": false,
+   "id": "2611.37232",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-27",
+   "scores": {},
+   "seed": false,
+   "title": "Tactile-Based Jamming-Preventive Precision Peg-in-Hole Assembly",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-27",
+   "version": "v1"
+  },
+  "2611.37278": {
+   "abstract": "Capturing free-floating objects is a basic capability for sample transfer and equipment servicing in space. Unlike supported objects on Earth, floating targets can be pushed out of reach before a stable grasp forms, and their motion continues during perception and inference. We introduce AstroBench, a simulated benchmark in which a fixed-base arm inside a spacecraft cabin captures free-floating objects in zero gravity. Simulation runs continuously during inference, and evaluation separates contact, stable retention, and target loss: learned models contact 95.3--97.7\\% of targets but stably retain only 80.1--87.8\\%. An automated pipeline provides 20,000 successful demonstrations across 20 object groups; we show that success filtering underrepresents distant targets and correct this with distance-stratified sampling. To handle stale observations and poor approach--closure coordination, we develop Astro 0, a lightweight actor on a frozen VLA that conditions on observation age and current robot state (ECC) and optimizes mean actions with balanced arm and gripper reference constraints (BRO). On the standard dynamic capture task, Astro 0 reaches 87.8\\% stable retention, 4.61 percentage points above Direct RLT, our DynamicVLA + RL Token baseline, under matched training and execution conditions.",
+   "added_at": "2026-11-30 10:29",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Zizhe Wang",
+    "Jianing Li",
+    "Yao Zhu",
+    "Yunjian Zhang",
+    "Mengyi Yan",
+    "Jingzheng Li",
+    "Yi Huang",
+    "Jia Deng"
+   ],
+   "code_url": null,
+   "comment": "9 pages, 6 figures, 5 tables",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.37278",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-27",
+   "scores": {},
+   "seed": false,
+   "title": "Contact Is Not Capture: Benchmarking and Learning Stable Acquisition of Free-Floating Objects in Space",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-27",
+   "version": "v1"
+  },
+  "2611.37941": {
+   "abstract": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy's action space. At run time, the field evaluates each action chunk proposed by a frozen visuomotor policy. It keeps chunks that make progress, corrects those that deviate from the agent's decisions, and leaves the policy in full control near each target. With no agent queries in the control loop, execution remains smooth while preserving the policy's reactivity and robustness during contact-rich manipulation. On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%. Further experiments highlight the complementary roles of agent reasoning and policy motor skills. Project page: https://compass-field.github.io",
+   "added_at": "2026-11-30 10:29",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+   ],
+   "authors": [
+    "Xiaoshen Han",
+    "Jiahang Cao",
+    "Xinghang Li",
+    "Tao Kong",
+    "Hang Lai",
+    "Weinan Zhang"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2611.37941",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://compass-field.github.io",
+   "published": "2026-11-27",
+   "scores": {},
+   "seed": false,
+   "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-27",
    "version": "v1"
   }
  }

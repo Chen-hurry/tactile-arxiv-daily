@@ -2,16 +2,16 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-11-29 21:24 ｜ 共 1796 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-11-30 10:29 ｜ 共 1810 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
 ## 目录
 
 - [Sim（触觉仿真环境）](#sim) — 76 篇
-- [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 142 篇
+- [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 145 篇
 - [VTA（视觉-触觉-动作策略）](#vta) — 402 篇
-- [Other（其他触觉相关）](#other) — 1223 篇
+- [Other（其他触觉相关）](#other) — 1234 篇
 
 ## Sim
 
@@ -102,6 +102,9 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-11-27 |  **MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation** | Wen Xiao et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.37034) |
+| 2026-11-27 |  **How Force Enters Matters: FiLM Conditioning for Behavior-Cloned VLA Policies** | Chanho Lee | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.36786) |
+| 2026-11-26 |  **Boundary Fragility in Chunked Robot Manipulation and Post-Training** | Qiancheng Zhou | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.35684) · [Code](https://github.com/ershiyidian/libero-selftest) |
 | 2026-11-25 |  **Can Visual World Models See Force?** | Felix Tristram et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.34422) |
 | 2026-11-23 |  **FATCAT: Fault Injection Attacks Targeting Chip-level Alignment** | Peter Horvath et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.31129) |
 | 2026-11-22 |  **Tacinf: A Unified Tactile Infrastructure for Robot Manipulation** | Qiwei Wu et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2611.29240) |
@@ -660,9 +663,20 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-11-27 | 🖐 **Tactile-Based Jamming-Preventive Precision Peg-in-Hole Assembly** | Yijia Lei et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.37232) |
+| 2026-11-27 |  **EddyTac: A 6-Axis Inductive Tactile Sensor Using Coplanar PCB Coils and a Passive Conductive Plate** | Jinho So et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2611.37143) · [Page](https://eddytac.github.io) |
+| 2026-11-27 | 🖐 **COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields** | Xiaoshen Han et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.37941) · [Page](https://compass-field.github.io) |
+| 2026-11-27 |  **Contact Is Not Capture: Benchmarking and Learning Stable Acquisition of Free-Floating Objects in Space** | Zizhe Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.37278) |
+| 2026-11-27 |  **Predicting Body-Part Engagement for Humanoid Loco-Manipulation** | Xinzhe Chen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.37025) · [Page](https://impel-humanoid.github.io/) |
+| 2026-11-27 |  **SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models** | Pengxiang Ding et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.36815) · [Page](https://sage3d-vla.github.io/) |
+| 2026-11-26 | 🖐 **DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction** | Zhenyu Wei et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.35954) |
+| 2026-11-26 | 🖐 **Bio-Skin-Palm: An Open-Source Multimodal Tactile Sensor for the Palm of Dexterous Robotic Hands** | Haoran Guo et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2611.35402) |
+| 2026-11-26 | 🖐 **Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping** | Xuanyu Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.35840) |
+| 2026-11-26 |  **PACE-Bench: Physical-interaction Attribution and Capability Evaluation for Vision-Language-Action Policies** | Ta Khanh Ly et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.36256) |
 | 2026-11-25 |  **CoTacWAM: Joint Modeling of Vision and Touch for Robotic Manipulation** | Lei Jin et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.34117) |
 | 2026-11-25 |  **M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation** | Liufan Tan et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.34560) · [Page](https://tlf-tlf.github.io/M2AdaptVLAPage/) |
 | 2026-11-25 | 🖐 **FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation** | Yujia Zeng et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.34884) · [Page](https://finedex.github.io/) |
+| 2026-11-25 |  **What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models** | Jayaraman J. Thiagarajan et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.35161) |
 | 2026-11-24 | 🖐 **Many Senses, One World: Learning Hierarchical Multimodal World Representations for Bimanual Dexterous Manipulation** | Jin Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.31782) · [Page](https://anonymous.4open.science/w/research-website-BAB4/) |
 | 2026-11-24 |  **EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances** | Yiming Zeng et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.32260) |
 | 2026-11-24 | 🖐 **Design, Control, and Teleoperation of a Dexterous Robotic Hand with Soft-Rigid Hybrid Fingers** | Chao Liu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.32582) |
