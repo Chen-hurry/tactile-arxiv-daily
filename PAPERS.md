@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-01 04:00 ｜ 共 1815 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-01 18:00 ｜ 共 1827 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -10,8 +10,8 @@
 
 - [Sim（触觉仿真环境）](#sim) — 76 篇
 - [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 148 篇
-- [VTA（视觉-触觉-动作策略）](#vta) — 403 篇
-- [Other（其他触觉相关）](#other) — 1235 篇
+- [VTA（视觉-触觉-动作策略）](#vta) — 404 篇
+- [Other（其他触觉相关）](#other) — 1246 篇
 
 ## Sim
 
@@ -257,6 +257,7 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-11-30 |  **Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation** | Zhaoyuan Gu | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.40646) |
 | 2026-11-28 |  **Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision** | Zhuoran Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.38632) · [Page](https://iairplane.github.io/tactile_agent_page/) |
 | 2026-11-24 | 🖐 **Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations** | Ange Bao et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2611.32101) |
 | 2026-11-23 |  **VeriTouch: Verified Visuo-Tactile World Models that Improve Robot Policy Learning** | Shuxun Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.30572) |
@@ -667,7 +668,18 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-11-30 |  **Rosetta Touch: a force-matched tactile dataset across sensors** | Jingchao Hou et al. | 🔀 混合 | [arXiv](https://arxiv.org/abs/2611.41552) |
+| 2026-11-30 | 🖐 **RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement** | Xueyi Liu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.41908) · [Page](https://robopser.pages.dev/) |
+| 2026-11-30 | 🖐 **Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model** | Tenghui Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.41056) · [Page](https://sanbens.github.io/dexify/) |
+| 2026-11-30 | 🖐 **GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos** | Angyuan Ma et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.40739) |
+| 2026-11-30 |  **Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation** | Zekai Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.41846) |
+| 2026-11-30 |  **WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception** | Yutian Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.41697) |
+| 2026-11-30 |  **QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation** | Zhiming Xu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.40244) · [Page](https://quadarm-vla.github.io/) |
 | 2026-11-29 | 🖐 **STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World** | Zhi Cao et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.39251) |
+| 2026-11-29 |  **PULSE: A Synchronized Five-Modality Dataset for Sensorimotor Coordination in Long-Horizon Daily Activities** | Wolin Liang et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2611.39720) · [Code](https://huggingface.co/datasets/velvet-pine-22/PULSE) · [Page](https://scut-hai.github.io/PULSE/) |
+| 2026-11-29 | 🖐 **Trading Sensing for Structure: Sparse IMU-EMG Fingertip Force Estimation via Neuro-inspired Structured Modeling** | Yang Gao et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2611.39611) |
+| 2026-11-29 | 🖐 **Brick But Agile: A Compact, Modular Anthropomorphic LEGO Dexterous Hand for Education and Research** | Renjun Gao et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2611.39594) · [Page](https://bba.renjun.one/) |
+| 2026-11-29 | 🖐 **Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation** | Zijian Xiao et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.39453) · [Page](https://orangerangeangenge.github.io/Demo2Skill/) |
 | 2026-11-27 |  **SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models** | Pengxiang Ding et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.36815) · [Page](https://sage3d-vla.github.io/) |
 | 2026-11-27 |  **Predicting Body-Part Engagement for Humanoid Loco-Manipulation** | Xinzhe Chen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.37025) · [Page](https://impel-humanoid.github.io/) |
 | 2026-11-27 |  **EddyTac: A 6-Axis Inductive Tactile Sensor Using Coplanar PCB Coils and a Passive Conductive Plate** | Jinho So et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2611.37143) · [Page](https://eddytac.github.io) |

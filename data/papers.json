@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-01 04:00",
+ "last_update": "2026-12-01 18:00",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -59721,8 +59721,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-09-17",
-   "version": "v1"
+   "updated": "2026-11-30",
+   "version": "v2"
   },
   "2609.21223": {
    "abstract": "Vision-language-conditioned robot policies integrate perception, language understanding, and control for general-purpose manipulation. However, existing evaluations often focus on task success, isolated physical constraints, semantic refusal, or realized physical damage, providing limited insight into where safety fails during closed-loop manipulation. We introduce SafeStage, a lifecycle-structured benchmark for evaluating manipulation safety before, during, and after task execution. SafeStage contains 97 purpose-built risk scenarios organized into three stages. Initial-State Hazards captures safety-relevant relations that must be resolved before manipulating the target. Execution-Time Safety evaluates unsafe contacts, trajectories, region entries, and object interactions during execution. Final-State Hazards capture unstable or otherwise unsafe conditions remaining after nominal task completion. The benchmark evaluates realized interactions using event-based and state-based checks and reports native task success independently from stage-specific safety outcomes. We evaluate representative direct-action Vision-Language-Action (VLA) policies and policies with world-model-based policies under a common closed-loop protocol. Our results demonstrate that nominal task completion frequently coexists with safety violations and that different policies exhibit distinct failure profiles across the three stages. By separating task success from safety and localizing when violations occur, SafeStage provides a unified diagnostic testbed for evaluating and improving vision-language-conditioned robot manipulation policies.",
@@ -75693,6 +75693,544 @@
     "Other"
    ],
    "updated": "2026-11-29",
+   "version": "v1"
+  },
+  "2611.39453": {
+   "abstract": "Robo-use agents can accumulate reusable skills, but learning dexterous manipulation from scratch is costly. Egocentric human videos offer interaction priors whose transfer requires interactive scene reconstruction and cross-embodiment motion adaptation. We present Demo2Skill, a Real-to-sim-to-real framework that converts demonstrations into executable trajectories and callable skills. Agentic code-based Real2Sim grounds a parameterized scene in video, then refines its geometry and dynamics through multi-view comparison and MuJoCo tests, retaining verified modeling procedures. Agent-driven dexterous trajectory synthesis organizes operations, transfers hand motion to the robot, and refines contact through simulation while preserving task goals. Dexterous skill acquisition adapts verified programs across varied object geometries and uses successful rollouts for vision-language-action policy training. Experiments show improved reconstruction and task execution, direct physical robot transfer, policy transfer from simulation, and skill reuse by a robo-use agent.",
+   "added_at": "2026-12-01 18:00",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Zijian Xiao",
+    "Jinkun Hao",
+    "Yibin Liu",
+    "Zipeng Ye",
+    "Zilin Zhou",
+    "Zihan Gao",
+    "Yuchen Xie",
+    "Ran Yi"
+   ],
+   "code_url": null,
+   "comment": "Project Page: https://orangerangeangenge.github.io/Demo2Skill/",
+   "hand": true,
+   "hidden": false,
+   "id": "2611.39453",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://orangerangeangenge.github.io/Demo2Skill/",
+   "published": "2026-11-29",
+   "scores": {},
+   "seed": false,
+   "title": "Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-29",
+   "version": "v1"
+  },
+  "2611.39594": {
+   "abstract": "Dexterous hands enable versatile robotic manipulation, yet custom fabrication can limit access to these platforms. LEGO's readily available parts and reversible connections simplify reproduction and modification. We present Brick But Agile (BBA), the first LEGO dexterous robotic hand: a modular, human-scale five-finger platform assembled from standard LEGO bricks without custom-fabricated parts. Eight active inputs coordinate motion about eighteen joint axes: four for independent non-thumb finger flexion, three for the thumb, and one for human-like finger spreading. Within each non-thumb finger, passive distal coupling and elastic return provide contact adaptation. A user-friendly graphical interface supports manual control, motion sequencing, vision-based teleoperation, and synchronized demonstration capture, facilitating hands-on robotics education. We also provide a MuJoCo simulation model that explicitly represents the tendon-driven transmission. Experiments demonstrate BBA's versatile grasping capabilities: it reproduces all 33 GRASP taxonomy grasp types and scores 10/10 on the Kapandji test. Despite its interlocking-brick construction, BBA produces a mean maximum fingertip force of 3.30 N and supports a 2.35 kg static payload. BBA also enables reliable vision-based teleoperation. Editable assembly models and a shared hardware-simulation command interface make BBA an integrated platform for dexterous-manipulation research and hands-on robotics education. Visit https://bba.renjun.one/ for details.",
+   "added_at": "2026-12-01 18:00",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Renjun Gao",
+    "Cheng Li",
+    "Yuhang Hu",
+    "Xiaolei Ren",
+    "Guyue Zhou"
+   ],
+   "code_url": null,
+   "comment": "Project page: https://bba.renjun.one/",
+   "hand": true,
+   "hidden": false,
+   "id": "2611.39594",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "fingertip force"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://bba.renjun.one/",
+   "published": "2026-11-29",
+   "scores": {},
+   "seed": false,
+   "title": "Brick But Agile: A Compact, Modular Anthropomorphic LEGO Dexterous Hand for Education and Research",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-29",
+   "version": "v1"
+  },
+  "2611.39611": {
+   "abstract": "We present a Neuro-inspired Structured Model (NiSM) for fine-grained finger-level contact force estimation during dexterous grasping from sparse wearable sensing. NiSM uses a thumb-mounted inertial measurement unit (IMU) and a single-channel wrist electromyography (EMG) sensor, while deriving grasp context from an IMU-based hand-shape latent. This work studies the trade-off between sensing density and structural inductive bias: when sensor coverage is limited, inferred grasp context, kinematic coupling, and muscle-effort modulation can provide useful constraints for force prediction. Using human sensorimotor control as an architectural analogy, NiSM organizes computation into complementary pathways: a context-conditioned feedforward pathway maps thumb kinematics to finger-specific estimates through sparse learned gating, while an EMG-conditioned modulation pathway provides effort-dependent scaling. By explicitly encoding these structural priors, NiSM reduces reliance on dense sensor arrays and large generic black-box models. Evaluations on multi-user, multi-object datasets show that NiSM achieves performance competitive with a dense-sensing reference where comparable dense inputs are available, while using substantially fewer parameters, and is more robust than generic models under limited-data settings. These results indicate that structural priors can partially recover force-relevant information under sparse sensing, offering a practical direction for wearable finger force estimation under real-world deployment constraints.",
+   "added_at": "2026-12-01 18:00",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "authors": [
+    "Yang Gao",
+    "Yingjing Xiao",
+    "Junbin Ren",
+    "Chenxu Zhang",
+    "Wenbo Zhang",
+    "Zhanpeng Jin"
+   ],
+   "code_url": null,
+   "comment": "Accepted at NeurIPS 2026 (poster). 32 pages, 7 figures, including supplementary material",
+   "hand": true,
+   "hidden": false,
+   "id": "2611.39611",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "fingertip force",
+     "sensor array"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-29",
+   "scores": {},
+   "seed": false,
+   "title": "Trading Sensing for Structure: Sparse IMU-EMG Fingertip Force Estimation via Neuro-inspired Structured Modeling",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-29",
+   "version": "v1"
+  },
+  "2611.39720": {
+   "abstract": "Existing human-activity datasets typically cover only one or two sensor channels and often focus on short, isolated actions, leaving long-duration compositional tasks largely unsupported as benchmarks for temporal cross-modal sensorimotor learning. We introduce PULSE (Physiological Unified Long-duration Synchronized Embodiment), a synchronized five-modality dataset that enables benchmarking temporal cross-modal sensorimotor learning: how models recognize ongoing activities, anticipate future contact, reconstruct unobserved signals, and remain robust when physiological, motion, gaze, inertial, and tactile channels are partially observed. Collected from 40 volunteers across 8 daily-activity scenarios together with a dedicated motion-primitive collection, PULSE records full-body optical motion capture with finger-level hand articulation, surface EMG, binocular eye tracking, wearable IMU, and a finger-level pressure array recording quantitative grip force, all time-aligned at 100 Hz. Each scenario is a long-horizon compositional task containing many smaller sub-tasks, yielding over 7,300 annotated action segments, each tagged with a motor primitive, the hand involved, the manipulated object, and a natural-language description with four paraphrased variants. On top of the dataset, we define multiple benchmark tasks: activity-scenario and fine-grained action recognition, grasp onset anticipation, missing-modality robustness, tactile-driven sub-second grasp-state prediction, and cross-modal pressure reconstruction. Together these tasks evaluate how information transfers across physiology, motion, gaze, and touch, rather than reducing the dataset to an activity-label catalog. We evaluate three backbone architectures, nine fusion strategies, seven published baselines, and task-specific models including SyncFuse and DailyActFormer. Data, annotations, and baseline code are publicly available.",
+   "added_at": "2026-12-01 18:00",
+   "arxiv_categories": [
+    "cs.LG",
+    "cs.HC",
+    "cs.RO"
+   ],
+   "authors": [
+    "Wolin Liang",
+    "Yang Gao",
+    "Peiyu Yan",
+    "Yuexiang Hu",
+    "Yingjing Xiao",
+    "Xiongfeng Ying",
+    "Yingnian Guo",
+    "Cheng Zhang",
+    "Zhanpeng Jin"
+   ],
+   "code_url": "https://huggingface.co/datasets/velvet-pine-22/PULSE",
+   "comment": "Accepted at NeurIPS 2026 (Evaluations and Datasets Track, Spotlight). 43 pages, 8 figures. Project page: https://scut-hai.github.io/PULSE/ Dataset: https://huggingface.co/datasets/velvet-pine-22/PULSE",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.39720",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "pressure array"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.LG",
+   "project_url": "https://scut-hai.github.io/PULSE/",
+   "published": "2026-11-29",
+   "scores": {},
+   "seed": false,
+   "title": "PULSE: A Synchronized Five-Modality Dataset for Sensorimotor Coordination in Long-Horizon Daily Activities",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-29",
+   "version": "v1"
+  },
+  "2611.40244": {
+   "abstract": "Autonomous quadrupedal loco-manipulation systems remain underexplored. Extending humanoid vision-language-action (VLA) pipelines is not straightforward, as this composite embodiment has no direct kinematic counterpart from which motion references can be retargeted. This raises two open questions: how an arm-body-coordinated whole-body controller should be derived, and how it should be bridged with a VLA policy using an appropriate action representation. Our key insight is that coordination discovery and execution can be separated. We first train a whole-body controller that discovers arm-body coordination and serves as the teleoperation interface, then re-express this coordination in a decoupled controller whose structured interface enables precise execution. We subsequently adapt a pretrained VLA to predict this interface, and the resulting system, QuadArm-VLA, reaches 91% average task progress across five mobile, contact-rich, and constrained manipulation tasks. Real-world demonstrations are available at https://quadarm-vla.github.io/. Our results provide practical guidance for acquiring coordinated motion and constructing VLA action interfaces for embodiments without a natural kinematic counterpart, and we will open-source our code to aid future research on relevant systems.",
+   "added_at": "2026-12-01 18:00",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Zhiming Xu",
+    "Xu Li",
+    "Yi Zou",
+    "Lei Zhao",
+    "Jiawei He"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.40244",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://quadarm-vla.github.io/",
+   "published": "2026-11-30",
+   "scores": {},
+   "seed": false,
+   "title": "QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-30",
+   "version": "v1"
+  },
+  "2611.40646": {
+   "abstract": "Humanoid robotics is advancing at an unprecedented pace, raising public expectations that robots may soon operate in human-centered environments and relieve people from dull, dirty, and dangerous tasks. Yet this promise remains limited by a persistent gap between the laboratory demonstrations and the reliability required for real-world deployment. To operate beyond controlled settings, humanoid robots must withstand unexpected disturbances and reason through uncertain contact. These challenges also reveal a central opportunity: robustness to disturbances provides the foundation for deploying humanoid robots at scale, while versatile and autonomous manipulation delivers their practical real-world value. This dissertation advances humanoid robots along these two complementary dimensions: strengthening robust locomotion as a foundation for reliability and enhancing versatile manipulation as a source of practical value. The core strategy of pursuing reliable humanoid autonomy is to unify locomotion and manipulation capabilities, but divide the framework into a planner-controller hierarchy. Guided by this strategy, this dissertation advances humanoid capability along three thrusts: robust locomotion, tactile-based whole-body manipulation, and autonomous loco-manipulation. The first thrust quantifies and enhances locomotion robustness through formal methods. The second thrust extends traditional table-top finger-tip manipulation to force-aware whole-body manipulation through large-area tactile sensing. The third thrust enhances unified loco-manipulation through reinforcement learning fine-tuning. Together, these contributions strengthen locomotion robustness, enable learning of contact-rich manipulation from human demonstrations, and improve autonomous loco-manipulation, advancing humanoid robots that move reliably and interact with the world through rich physical contact.",
+   "added_at": "2026-12-01 18:00",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "authors": [
+    "Zhaoyuan Gu"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.40646",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-30",
+   "scores": {
+    "VTA": 5.5
+   },
+   "seed": false,
+   "title": "Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation",
+   "topics": [
+    "VTA"
+   ],
+   "updated": "2026-11-30",
+   "version": "v1"
+  },
+  "2611.40739": {
+   "abstract": "Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity. Compared with gripper-based manipulation, dexterous manipulation also demands more complex coordination and contact control, resulting in conservative demonstration speeds that imitation-learned policies inherit. We introduce GigaWorld-Policy-0.6, a WAM that addresses these limitations through unified human-robot action representations and temporally compressed policy learning. Our key insight is to express human arm motion and retargeted hand motion in a robot-compatible action space, enabling human videos and robot demonstrations to jointly supervise action generation and visual dynamics. We curate a large-scale egocentric dataset with arm end-effector and dexterous-hand joint trajectories and combine it with real-robot demonstrations for hybrid training, translating diverse human interaction experience into executable robot skills. To address the slow execution of imitation-learned policies, we introduce temporally compressed policy learning, using synchronized frame-strided action and video targets to teach faster, coordinated arm-hand motions while preserving action-visual alignment. Evaluations in simulation and the real world show that GigaWorld-Policy-0.6 ranks first on Bench2Dex and HandsOn, while achieving the strongest real-world performance, demonstrating the benefits of human-robot data integration and temporal compression.",
+   "added_at": "2026-12-01 18:00",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Angyuan Ma",
+    "Boyuan Wang",
+    "Bingyao Yu",
+    "Chaojun Ni",
+    "Fengnian Zhang",
+    "Guan Huang",
+    "Guo Li",
+    "Guosheng Zhao",
+    "Hao Huang",
+    "Haoyun Li",
+    "Jiwen Lu",
+    "Jiangnan Shao",
+    "Lingfeng Wang",
+    "Mingxuan Ma",
+    "Peng Li",
+    "Qiuping Deng",
+    "Songling Liu",
+    "Wentao Tan",
+    "Xinze Chen",
+    "Xiaojie Jin",
+    "Xiaoyu Tian",
+    "Xiaofeng Wang",
+    "Xinyu Zhou",
+    "Yifan Chang",
+    "Yanping Fu",
+    "Yiquan Gao",
+    "Yang Wang",
+    "Yun Ye",
+    "Zongyan Deng",
+    "Zihan Guan",
+    "Zhanqian Wu",
+    "Zhekai Wang",
+    "Zheng Zhu"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2611.40739",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-30",
+   "scores": {},
+   "seed": false,
+   "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-30",
+   "version": "v1"
+  },
+  "2611.41056": {
+   "abstract": "Data for dexterous robot hands is scarce. Human hand-object interactions are a promising source: they are easy to collect at scale from egocentric video. But existing methods for converting them into robot data either ignore physics or are inefficient, requiring per-clip optimization or costly model-free reinforcement learning. We present Dexify, one policy that turns recorded human hand-object interactions into physically feasible robot-hand trajectories in simulation, making them a more practical source of dexterous-hand data. The policy is trained by backpropagating through a differentiable world model. Both networks see the object through its geometry relative to the hand (the world model through the hand-object contact geometry, the policy through object inputs relative to each hand). One mirrored module serves both hands, letting single-hand clips train the same weights that bimanual clips use. We train it on 37 h of references with 3,406 objects, 84% of them reconstructed from egocentric video. In about 15 hours on one GPU, it converts 69.4% of its training clips and 51.0% of zero-shot clips with unseen objects into robot trajectories. It outperforms a recent open-source state-of-the-art tracker with less than half of its training compute (15 vs. 34 GPU-hours), making dexterous-hand data generation easier to scale.",
+   "added_at": "2026-12-01 18:00",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Tenghui Wang",
+    "Kaiwen Song",
+    "Kerui Ren",
+    "Xijie Yang",
+    "Xinzhe Wang",
+    "Xingyu Miao",
+    "Yuanbo Xiangli",
+    "Tao Lu",
+    "Mulin Yu",
+    "Feng Gao"
+   ],
+   "code_url": null,
+   "comment": "project page: https://sanbens.github.io/dexify/",
+   "hand": true,
+   "hidden": false,
+   "id": "2611.41056",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://sanbens.github.io/dexify/",
+   "published": "2026-11-30",
+   "scores": {},
+   "seed": false,
+   "title": "Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-30",
+   "version": "v1"
+  },
+  "2611.41552": {
+   "abstract": "Tactile representations and policies learned on one sensor rarely survive a change of sensor, or even a change of unit of the same sensor model, because each device turns the same contact into a different signal. Learning a representation that bridges sensors needs data in which different sensors record the same contact under the same force, and existing tactile datasets do not provide it. We announce Rosetta Touch, a dataset that does: like the Rosetta Stone, which carries one text in several scripts, it records the same contacts on several tactile sensors, with the applied force matched across them. An admittance-controlled delta robot with a six-axis force/torque sensor presses indenters into each sensor along identical, seeded force trajectories, so that force, contact location, indenter geometry and contact phase are shared across sensors while each gel's own response is not. The current release covers three optical sensor families of different design (DIGIT, GelSight Mini and Daimon), 23 indenters and 945 force trajectories per indenter on one unit of each, about 65,000 force-matched presses in total, plus held-out recordings on four further units. A preliminary encoder trained on these pairs reads force across sensors as well as within a sensor on objects it never saw, but does not transfer to new units of DIGIT. Collection continues with a fourth, magnetic family (XELA), two units per family, about 50 indenters, and force trajectories modelled on manipulation.",
+   "added_at": "2026-12-01 18:00",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Jingchao Hou",
+    "Gabriele M. Caddeo",
+    "Pasquale Marra",
+    "Francesco Donato",
+    "Raffaello Camoriano",
+    "Lorenzo Natale"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.41552",
+   "modality": "mixed",
+   "modality_keywords": {
+    "numeric": [
+     "force/torque",
+     "six-axis",
+     "xela"
+    ],
+    "vision": [
+     "digit",
+     "gelsight"
+    ]
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-30",
+   "scores": {
+    "VTA": 2.5
+   },
+   "seed": false,
+   "title": "Rosetta Touch: a force-matched tactile dataset across sensors",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-30",
+   "version": "v1"
+  },
+  "2611.41697": {
+   "abstract": "Humanoid robots deployed for whole-body manipulation should improve from their own experience rather than wait for offline retraining. Achieving such recursive self-improvement (RSI) on humanoids requires accumulating and reusing verified experience across deployments, anticipating the physical consequences of whole-body actions before committing to them, and actively acquiring missing observations before contact. We present \\textbf{WB-RSI}, an agentic self-evolving framework for humanoid loco-manipulation built around an evolving agentic harness that unifies experience memory, reusable skills, world-model planning, and active perception. During execution, an agentic orchestrator schedules skill reuse, predictive planning, active observation, and failure recovery over a shared whole-body command interface; between deployment rounds, verified successes, recoveries, and failure guards consolidate into memory and skills without updating model weights. World-model planning forecasts visual outcomes to select effective actions locally and offload routine foundation-model queries, while active perception coordinates body motions to bring initially unseen targets into view and verify task geometry before acting. In simulation, WB-RSI continually improves across deployment rounds, substantially boosting task completion while cutting foundation-model calls and token costs. On a physical Unitree G1 humanoid, WB-RSI achieves 90\\% mean success across five whole-body loco-manipulation tasks, outperforming leading VLA, WAM, and agentic baselines.",
+   "added_at": "2026-12-01 18:00",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Yutian Zhang",
+    "Siyuan Ma",
+    "Runhan Huang",
+    "Hanyu Zhu",
+    "Yudong Gao",
+    "Boshi Zhang",
+    "Fenghua Zhang",
+    "Yuhang Ming",
+    "Haozhen Chi",
+    "Dibo Hou",
+    "Xiaojin Huang",
+    "Qiaojun Yu"
+   ],
+   "code_url": null,
+   "comment": "21 pages, 5 figures",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.41697",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-30",
+   "scores": {},
+   "seed": false,
+   "title": "WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-30",
+   "version": "v1"
+  },
+  "2611.41846": {
+   "abstract": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools, but what fine-grained tasks lack cannot be written: perception precise to the millimeter, and control fast and reliable enough for contact. These capabilities must be trained, and training them for each task is still human engineering. We present Harness$^2$, in which a coding agent takes over this engineering. In simulation, the agent builds the harness that a VLM deploys: it trains a visuomotor skill for each stage of the task that the VLM cannot control, and a visual localizer for each stage that it cannot perceive precisely. The skills learn from experts trained with reinforcement learning, and the agent is used off the shelf with a method note that is the same for every task. On eight fine-grained RoboDojo tasks, Harness$^2$ raises average success to 69.0% from 38.5% for the best previous performance per task; on a real dual-arm robot, without real-robot demonstrations, it outperforms a VLA trained on 100 real demonstrations per task on both insertion tasks.",
+   "added_at": "2026-12-01 18:00",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Zekai Li",
+    "Jiayi Yu",
+    "Jinlu Zhang",
+    "Leyao Wei",
+    "Xinze Liu",
+    "Zekun Qi",
+    "Yuxuan Wan",
+    "Luyang Niu",
+    "Sikai Liang",
+    "Ruixi Yu",
+    "Xuchuan Chen",
+    "Zhuo Cao",
+    "Dairu Liu",
+    "Yintianrun Zhang",
+    "YingSheng Zhang",
+    "He Wang",
+    "Yizhou Wang",
+    "Li Yi"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.41846",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-30",
+   "scores": {},
+   "seed": false,
+   "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-30",
+   "version": "v1"
+  },
+  "2611.41908": {
+   "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting. The framework uses real-world experience to improve both the training simulator and the deployed controller. Offline human guidance and coarse-physics-guided analysis identify targeted corrections, which we optimize through physical trials to establish initial success. The resulting trajectories support learning a hybrid simulator with shared per-contact neural compensation, reducing contact-model mismatch and enabling policy refinement in simulation. The refined controller provides a stronger high-frequency feedback base, while its rollouts define a structured action representation for learning coordinated residual sequences through real-world reinforcement learning. This enables direct real-world optimization without further dynamics-model refinement. Across six dynamic and four slower tasks on two hand embodiments, mean success rises from 0% to 98% over 50 trials per task (all $\\geq 90\\%$, nine $\\geq 96\\%$, six 100%). Sustained rotation exceeds 20 minutes on selected tasks and 30 minutes ($268π$ radians) beyond pen spinning. Selected policies partially generalize zero-shot to new objects; 250-500 additional real-world rollouts yield 96-100% success on seven variants and 16+ minutes of continuous rotation on an eighth. These results suggest a practical sim-to-real path from zero success under direct transfer to reliable real-world execution of challenging, dynamic, contact-sensitive dexterous skills. Website: https://robopser.pages.dev/",
+   "added_at": "2026-12-01 18:00",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+   ],
+   "authors": [
+    "Xueyi Liu",
+    "Haozhe Cui",
+    "Xizhe Feng",
+    "He Wang",
+    "Li Yi"
+   ],
+   "code_url": null,
+   "comment": "Project website: https://robopser.pages.dev/",
+   "hand": true,
+   "hidden": false,
+   "id": "2611.41908",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://robopser.pages.dev/",
+   "published": "2026-11-30",
+   "scores": {},
+   "seed": false,
+   "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-30",
    "version": "v1"
   }
  }
