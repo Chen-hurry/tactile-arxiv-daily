@@ -1,5 +1,5 @@
 {
- "last_update": "2026-11-30 10:29",
+ "last_update": "2026-12-01 04:00",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -67544,7 +67544,7 @@
    "version": "v1"
   },
   "2610.22932": {
-   "abstract": "Contact locations and interaction forces are critical for contact-rich robot manipulation but are often ambiguous from vision alone. Measuring them on robots requires specialized tactile hardware and platform-specific data collection, which keeps robot tactile data scarce. Human egocentric video is far easier to scale but lacks touch. Recent predictors trained on egocentric recordings paired with tactile-glove measurements can predict this missing signal from video alone. These predictors, however, remain confined to human hands, which differ from robot hands in appearance and tactile layout. We present Ego2Contact, which learns a visual-tactile prior from human interactions and transfers it to robot hands. Its predictor fuses temporal scene context with hand-local visual features to infer bimanual tactile fields from the RGB video. Anatomical region correspondences align varying robot tactile layouts with the predictor's canonical grid, turning robot measurements into fine-tuning targets and predictions into policy inputs. Ego2Contact outperforms prior tactile predictors on human data, including unseen objects, and on robot data after adaptation. The adapted predictor provides tactile inputs for both simulated reinforcement learning and real-robot policy post-training. In simulation, policies using predicted touch outperform non-tactile baselines and recover part of the benefit of ground-truth tactile sensing. These results show that human-learned tactile priors can supply touch when direct tactile sensing is limited.",
+   "abstract": "Inferring touch from diverse human interaction videos offers a way to learn visual-tactile priors for robot manipulation. In contrast, collecting robot tactile data requires specialized hardware and platform-specific demonstrations, which limits its scale. Existing predictors learn the vision-to-touch mapping from paired human data, but gaps in hand appearance and tactile layout prevent them from directly supplying touch to robot policies. To address this limitation, we present Ego2Contact, which learns a visual-tactile prior from egocentric human interactions and transfers it to robot hands as tactile observations for policy learning. Its predictor fuses temporal scene context with fine-grained hand-local visual features to estimate bimanual tactile fields from RGB video. To bridge both gaps, we adopt a canonical grid as a unified tactile representation and map varying layouts of tactile gloves and robot hands onto it through anatomical region correspondences, turning robot measurements into fine-tuning targets and predictions into policy inputs. Experiments show that Ego2Contact improves tactile prediction accuracy over previous work on human data and simulated robot data after adaptation. The transferred prior further benefits policy learning. Compared with training without tactile input, predicted touch raises the average success rate from 44.4% to 48.5% for reinforcement learning on a simulated Shadow hand with link-level force sensing, and from 27.5% to 45.0% for policy post-training on real robot hands wearing dense taxel gloves. Egocentric human interactions could thus serve as a source of visual-tactile priors for robot manipulation when tactile measurements are limited.",
    "added_at": "2026-10-19 06:42",
    "arxiv_categories": [
     "cs.RO"
@@ -67570,9 +67570,12 @@
    "hand": true,
    "hidden": false,
    "id": "2610.22932",
-   "modality": "unknown",
+   "modality": "numeric",
    "modality_keywords": {
-    "numeric": [],
+    "numeric": [
+     "tactile glove",
+     "taxel"
+    ],
     "vision": []
    },
    "note": "",
@@ -67582,15 +67585,15 @@
    "project_url": null,
    "published": "2026-10-16",
    "scores": {
-    "VTA": 8.0
+    "VTA": 14.0
    },
    "seed": false,
    "title": "Ego2Contact: Predicting Touch from Egocentric Human Video for Contact-Rich Robot Manipulation",
    "topics": [
     "VTA"
    ],
-   "updated": "2026-10-16",
-   "version": "v1"
+   "updated": "2026-11-28",
+   "version": "v2"
   },
   "2610.23288": {
    "abstract": "Recent advances in Vision-Language-Action (VLA) models and World Action Models (WAMs) have expanded the manipulation and whole body capabilities of individual robots. Yet a single robot remains limited by its embodiment, and many real world tasks require capabilities that can only emerge through cooperation. Existing multi robot frameworks largely emphasize task decomposition, allocation, and replanning, while providing limited support for adapting executable coordination when physical execution deviates from the intended behavior. We present CoEvolve, a framework that represents team coordination as executable code over fixed robot motor skills. CoEvolve introduces Verifier Guided Coordination Evolution, where a multimodal foundation model instantiates coordination strategies through motion primitives, semantic objectives, temporary robot roles, and bounded execution parameters. Physical verification evaluates each executed transition, rejected behaviors trigger structured coordination revision from an accepted checkpoint, and verified experience is retained to guide subsequent decisions. We evaluate CoEvolve with two simulated Unitree G1 humanoids transporting a freely supported rigid payload through constrained corridors. Across 15 base task runs with three multimodal backbone families, CoEvolve completes 8 tasks, with every backbone achieving end to end success. Additional evaluations yield verified placement on two additional corridor layouts and after both same-backbone and cross-backbone experience initialization, while exposing persistent limitations in motion precision and contact stability. These results support executable coordination as a practical interface for adapting long horizon multi robot collaboration under shared physical constraints.",
@@ -70274,7 +70277,7 @@
    "version": "v2"
   },
   "2611.00455": {
-   "abstract": "Tactile sensing provides robots with direct observations of contact physics, local geometry, and interaction dynamics, making it a vital source of feedback for contact-rich manipulation. However, existing tactile manipulation studies are often developed and evaluated within specific task settings, making it difficult to systematically compare how tactile information contributes under different interaction conditions. In this work, we develop a benchmark in simulation comprising 128 tasks organized around three complementary evaluation regimes: Precise, Recognition, and Dynamic. The benchmark further includes controlled static and dynamic task variants and 12 perturbation settings for evaluating robustness under changes in visual and physical conditions. These settings motivate studying tactile information as a temporally evolving interaction representation rather than only as an instantaneous observation. We therefore propose an action-conditioned latent predictive world model that integrates tactile history and learns a tactile state through prediction of future tactile latents. Building on this representation, we design a model that conditions action generation on the learned tactile state and uses predicted future tactile information to refine candidate actions through predictive tactile reflection. Experiments on the proposed benchmark show consistent gains from incorporating tactile information across the evaluated regimes. Project Page: https://tacmind-bench.github.io/",
+   "abstract": "Tactile sensing reveals contact geometry and dynamics, yet contact-rich manipulation requires interpreting recent interactions and anticipating how candidate actions will change contact. Existing evaluations largely isolate individual skills, while policies conditioned only on observed contact lack explicit forecasts of their actions' tactile consequences. We introduce TacMind-Bench, a simulation benchmark with 28 Standard evaluation tasks and 100 Extra demonstration tasks across 287 object assets and 11 contact behaviors. Organized around precise contact, recognition under ambiguity, and dynamic interaction, it provides demonstrations and 12 controlled perturbation settings across lighting, camera viewpoint, and object scale. To connect contact understanding with action generation, we develop the Tac-LeWM latent world model and the TacMind-0 vision-tactile-language-action (VTLA) policy. Tac-LeWM learns a streaming tactile interaction state through action-conditioned prediction of future tactile embeddings, with canonical tactile rotary encoding and causal caching to represent spatial structure and recent history. TacMind-0 uses this state to generate an initial action proposal, then applies predictive tactile reflection to refine the proposal through flow reversal conditioned on its predicted tactile consequences. On the 28 Standard simulation tasks, TacMind-0 outperforms existing multi-task baselines with success rates of 34.1\\% in-domain and 20.2\\% under perturbations. Experiments on six real-world robot subtasks further validate the approach on physical contact-rich manipulation. Project Page: https://tacmind-bench.github.io/",
    "added_at": "2026-11-03 08:29",
    "arxiv_categories": [
     "cs.RO"
@@ -70304,15 +70307,15 @@
    "project_url": "https://tacmind-bench.github.io/",
    "published": "2026-10-30",
    "scores": {
-    "Sim": 2.5
+    "VTLA": 16.2
    },
    "seed": false,
-   "title": "TacMind: Benchmarking and Modeling Tactile Interaction States for Robotic Manipulation",
+   "title": "TacMind: Benchmarking and Modeling Tactile Interaction for Robotic Manipulation",
    "topics": [
-    "Other"
+    "VTLA"
    ],
-   "updated": "2026-10-30",
-   "version": "v1"
+   "updated": "2026-11-27",
+   "version": "v2"
   },
   "2611.00957": {
    "abstract": "Tactile sensing plays an important role in imitation learning for contact-rich manipulation by providing direct observations of physical contact with objects. Recently, several tactile foundation models (TFMs) have been proposed to learn general-purpose tactile representations through pretraining on large-scale tactile datasets. However, how these pretrained tactile representations should be leveraged for end-to-end imitation learning remains insufficiently explored. In this work, we integrate multiple TFMs into Diffusion Policy and systematically evaluate their effectiveness for contact-rich manipulation under common experimental settings. We further investigate adaptation strategies, including encoder fine-tuning and task-specific mid-training, to understand how pretrained tactile representations can be effectively used for downstream imitation learning. Through extensive evaluation across diverse manipulation tasks in both real-world and simulation environments, including more than 5,000 real-world policy rollouts, we provide empirical insights into the use of TFMs for end-to-end imitation learning. Project page: https://mmurooka.github.io/tfm4il-project-page/",
@@ -75461,6 +75464,235 @@
     "Other"
    ],
    "updated": "2026-11-27",
+   "version": "v1"
+  },
+  "2611.38170": {
+   "abstract": "Dexterous manipulation demands rapid, continuous adaptation to changing contact forces, yet current vision-language-action (VLA) models with chunked execution struggle to respond to tactile feedback within an action chunk. When per-step tactile refinement is introduced into asynchronous real-time chunking (RTC), the executed actions can diverge from the fixed action prefix used to condition an incoming plan, risking discontinuities at chunk boundaries. We present RT$^2$C, which equips a frozen backbone with a lightweight Reflexive Tactile Module (RTM) to close the tactile feedback loop within and across action chunks. The backbone asynchronously produces clean action plans. Then the RTM lightly re-noises each plan and, at every control step, denoises a sliding window of upcoming actions conditioned on cached visual-language features and the latest tactile and proprioceptive feedback. When a new plan arrives, the Feedback Replay mechanism makes sure the incoming chunk inherits the tactile corrections it missed during backbone inference and takes over seamlessly. Evaluation on ten real-world bimanual dexterous tasks proves that RT$^2$C achieves notable gains on contact-sensitive manipulation. Ablations confirm the value of fresh tactile feedback and Feedback Replay, and the compatibility with other backbones.",
+   "added_at": "2026-12-01 04:00",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Xingyu Ji",
+    "Tutian Tang",
+    "Wanli Xing",
+    "Wensi Huang",
+    "Cewu Lu",
+    "Kaifeng Zhang",
+    "Qiaojun Yu"
+   ],
+   "code_url": null,
+   "comment": "Project page: https://jxyjxyw.github.io/RT2C",
+   "hand": true,
+   "hidden": false,
+   "id": "2611.38170",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://jxyjxyw.github.io/RT2C",
+   "published": "2026-11-27",
+   "scores": {
+    "VTLA": 5.0
+   },
+   "seed": false,
+   "title": "RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-11-27",
+   "version": "v1"
+  },
+  "2611.38172": {
+   "abstract": "Recent progress in robotic hardware and foundation models has enabled sophisticated dexterous skills, including tool use and deformable object manipulation. However, while existing methods predominantly investigate tactile and force feedback in such contact-rich tasks, fine-grained visual perception remains largely underexplored. In this paper, we present Focus4Dex, bridging task-critical visual discovery with local action conditioning to resolve both \\emph{where to focus} and \\emph{how to manipulate} in precise dexterous manipulation. Our pipeline comprises three components: (1) Action-sensitive Visual Region (AVR) Discovery, which identifies teacher AVRs offline via localized visual perturbations; (2) an online AVR Localization Module supervised by these teacher AVRs to predict AVRs in real time without online perturbations; and (3) Action-conditioned Visual Modulation, which combines local visual features and region geometry to modulate the action expert via gated adaptive RMS normalization (AdaRMS) while preserving global scene representations. Evaluated across four real-world tasks spanning tool use and deformable object manipulation, Focus4Dex achieves a 50.5\\% mean success rate, outperforming the strongest baseline by 12.5 percentage points. Comprehensive ablations further verify the effectiveness of our conditioning design.",
+   "added_at": "2026-12-01 04:00",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Wensi Huang",
+    "Yangkun Zhu",
+    "Tutian Tang",
+    "Wanli Xing",
+    "Xingyu Ji",
+    "Yang Li",
+    "Feng Zhao",
+    "Kaifeng Zhang",
+    "Qiaojun Yu",
+    "Weinan Zhang"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2611.38172",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-27",
+   "scores": {
+    "VTLA": 2.5
+   },
+   "seed": false,
+   "title": "Focus4Dex: Action-Guided Visual Information Selection and Utilization for Dexterous Manipulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-27",
+   "version": "v1"
+  },
+  "2611.38632": {
+   "abstract": "Agentic robot systems can synthesize executable Code-as-Policy programs and revise them from feedback. Their success in simulation depends on accurate state information and inexpensive retries. However, these agents fail in real-world contact-rich manipulation because these advantages are difficult to guarantee. Critical physical states are difficult to observe, and physical trial and error is costly. To address these challenges, we present Code as Tactile Supervisor (CaTS), an agentic framework that grounds robot agents with demonstration priors and tactile supervision. At planning time, CaTS analyzes a single human RGB-D demonstration to recover manipulation stages, motion intent, and key contact relations. Using physics-grounded tactile patterns as priors, the agent synthesizes stage-specific supervisors conditioned on this demonstration-derived task context. CaTS then compiles the robot stage plan and synthesized supervisors into a locally executable program. At execution time, raw tactile observations are encoded into contact patterns, which are evaluated by the synthesized supervisors to monitor contact conditions, drive bounded adjustments, and trigger stage transitions. The program runs locally without further foundation-model calls. Across six real-robot and twenty simulated tasks, CaTS outperforms all evaluated baselines in average success rate. Further evaluations demonstrate cross-sensor transfer and efficient local execution. Together, these results highlight the effectiveness of CaTS in grounding robot agents in real-world contact-rich manipulation.",
+   "added_at": "2026-12-01 04:00",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+   ],
+   "authors": [
+    "Zhuoran Li",
+    "Yizhe Wu",
+    "Rui Li",
+    "Hao Ma",
+    "Yi Ma"
+   ],
+   "code_url": null,
+   "comment": "25 pages. Project page: https://iairplane.github.io/tactile_agent_page/",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.38632",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://iairplane.github.io/tactile_agent_page/",
+   "published": "2026-11-28",
+   "scores": {
+    "VTA": 10.0
+   },
+   "seed": false,
+   "title": "Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision",
+   "topics": [
+    "VTA"
+   ],
+   "updated": "2026-11-28",
+   "version": "v1"
+  },
+  "2611.39194": {
+   "abstract": "Scaling humanoid whole-body intelligence is often pursued through large-scale training of vision-language-action (VLA) or world action models (WAMs). We present ATLAS (Agentic Test-time Learning and Adaptation System), an agentic harness that edits human motion for humanoid loco-manipulation from one human video demonstration and one prompt. The harness splits the motion into navigation and interaction phases as specified by a pretrained agent, plans the navigation, and aligns each interaction phase with the target object by its affordance and perceived geometry; a frozen whole-body tracker then follows the edited reference. During execution, online model-based RL mitigates the tracking gap between the edited reference and the robot's motion, while a slow system lets the agent refine the harness's grounding of each scene from robot observations. To the best of our knowledge, ATLAS is the first agentic whole-body intelligence system to achieve this without task-specific robot demonstrations, VLA or WAM training, or task-specific simulation training. We demonstrate ATLAS on a real humanoid performing coordinated whole-body loco-manipulation, including tasks that combine stair traversal with object manipulation, using only onboard sensing. A force loop that estimates the contact force from the arm's joints also extends the harness to force-controlled contact. In both simulation and real-world experiments, ATLAS acquires skills from one human video demonstration and one prompt per task and transfers them across objects and scenes. On real-robot floor picks of three objects, online correction raises success from 25% to 63%. On three whole-body pick tasks of the SIMPLE benchmark, a single human video serves all three tasks, and ATLAS succeeds in 29, 28 and 30 of 30 episodes with onboard sensing, competitive with VLA, WAM and imitation policies fine-tuned on 100 robot demonstrations per task.",
+   "added_at": "2026-12-01 04:00",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "authors": [
+    "Junli Ren",
+    "Kaixiang Yao",
+    "Junfeng Long",
+    "Tao Huang",
+    "Huayi Wang",
+    "Yuxiao Chen",
+    "Wenhao Ding",
+    "Yan Wang",
+    "Wenjie Luo",
+    "Boris Ivanovic",
+    "Ping Luo",
+    "Masayoshi Tomizuka",
+    "Pieter Abbeel",
+    "Marco Pavone",
+    "Yuxin Chen",
+    "Ran Tian"
+   ],
+   "code_url": null,
+   "comment": "Technical report, 23 pages. Project page: https://atlas-humanoid.github.io",
+   "hand": false,
+   "hidden": false,
+   "id": "2611.39194",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://atlas-humanoid.github.io",
+   "published": "2026-11-29",
+   "scores": {
+    "VTLA": 6.0
+   },
+   "seed": false,
+   "title": "ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-11-29",
+   "version": "v1"
+  },
+  "2611.39251": {
+   "abstract": "Dexterous robots usually learn deformable, contact-rich tasks from teleoperated demonstrations, and the resulting policy works only where the data reached. Robot agents built on large language models need no such data, but they accumulate skills that overfit to the task they were found on. We argue that an agent is all you need for dexterous manipulation if it learns as people do, by abstracting physical schemas from embodied experience instead of collecting skills. We present STRING, a system in which a schema-based robot agent gains this experience in STRING World, a multiphysics engine we built from scratch. STRING World gives each class of material its own solver, from elastic solids and thin shells to fracturing, granular and liquid matter, strings with audio, and air, and simulates them together with the robot in one scene, covering more kinds of matter than simulators such as MuJoCo and Isaac Sim. It returns the physical quantities it computes, such as contact reactions and solver state, to the agent as observables. From one human demonstration, the agent rehearses the task in STRING World and abstracts physical schemas, whose roles, relations, phases and force ranges are predicates over the observables. The schemas and their subgoals carry from simulation to reality, where the robot reproduces the task from a real-time 3D reconstruction of the scene, with no teleoperation data or policy network. On a bimanual dexterous robot, STRING reaches 50.0% average success over ten tasks, from knotting a rope to flying a paper plane with a hair dryer, against 2.5% for the best general-purpose agent given the same demonstration and STRING World. On the four hardest tasks it reaches 43.8%, against 27.5% for the best fine-tuned policy.",
+   "added_at": "2026-12-01 04:00",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "authors": [
+    "Zhi Cao",
+    "Zesen Zhao",
+    "Zixuan Lu",
+    "Yining Hong",
+    "Peihao Li",
+    "Yin Yang",
+    "Zhuoqing Mao",
+    "Chenfanfu Jiang",
+    "Li Fei-Fei",
+    "Jiajun Wu",
+    "Huang Huang"
+   ],
+   "code_url": null,
+   "comment": "25 pages, 10 figures",
+   "hand": true,
+   "hidden": false,
+   "id": "2611.39251",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-11-29",
+   "scores": {
+    "VTLA": 2.5
+   },
+   "seed": false,
+   "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-11-29",
    "version": "v1"
   }
  }
