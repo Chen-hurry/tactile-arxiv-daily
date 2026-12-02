@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-02 11:54",
+ "last_update": "2026-12-02 23:17",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -49513,7 +49513,6 @@
     "Meng Feng",
     "Ziyi Wang",
     "Yilong Dai",
-    "Yifei Dong",
     "Siyuan Peng",
     "Zhenle Duan",
     "Joshua Liu",
@@ -49521,7 +49520,7 @@
     "Ang Li"
    ],
    "code_url": null,
-   "comment": "49 pages, 29 figures",
+   "comment": "49 pages, 29 figures. Author list updated at an author's request. Scientific content unchanged",
    "hand": false,
    "hidden": false,
    "id": "2606.29173",
@@ -49542,8 +49541,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-06-30",
-   "version": "v2"
+   "updated": "2026-12-01",
+   "version": "v3"
   },
   "2606.29504": {
    "abstract": "Video Intelligence Surveillance (VIDINT) on over-the-shoulder footage is a proposed vector for monitoring human-computer interaction patterns without direct screen recording access. In this paper, we evaluate a Behavioral Intelligence (BEHINT) touch-detection framework designed to reconstruct keystroke events on mobile keypad interfaces from physical finger interactions. Our system integrates four parallel detection modalities: (1) anatomical hand landmarks via MediaPipe, (2) HSV skin color filtering, (3) temporal frame differencing for motion detection, and (4) shape-guided Canny edge analysis. We map relative touch coordinates to a reference screen layout to reconstruct typing sequences. Evaluation on a 120-frame first-person staged video of passcode entry reveals that while MediaPipe and Skin Detection fail to run autonomously due to partial hand occlusion and ambient noise, Motion-Only and Edge-Only configurations achieve F1-scores of 18.5% and 18.2%, respectively. The combined multi-modal configuration achieves an F1-score of 16.7% and a sequence similarity of 3.0% when mapped to the iOS passcode layout. We conduct ablation, resolution decay, noise sensitivity, and proximity threshold tuning to characterize the system's operational envelope. We then audit generalization on 5 real, publicly licensed third-person phone videos and find that the detector emits a median of 57 touch points per frame (peaking at 205), one to three orders of magnitude more than the rate of real taps, because the skin filter responds to the whole hand rather than to fingertip contact. The staged keystroke result does not survive contact with uncontrolled footage; the system does not achieve reliable keystroke reconstruction outside the calibrated staged setting.",
@@ -72149,7 +72148,6 @@
     "Meng Feng",
     "Ziyi Wang",
     "Yilong Dai",
-    "Yifei Dong",
     "Siyuan Peng",
     "Zhenle Duan",
     "Joshua Liu",
@@ -72164,7 +72162,7 @@
     "Ang Li"
    ],
    "code_url": null,
-   "comment": "13 pages, 8 figures, 10 tables",
+   "comment": "13 pages, 8 figures, 10 tables. Author list updated at an author's request. Scientific content unchanged",
    "hand": false,
    "hidden": false,
    "id": "2611.15834",
@@ -72188,8 +72186,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-11-11",
-   "version": "v1"
+   "updated": "2026-12-01",
+   "version": "v2"
   },
   "2611.15937": {
    "abstract": "Vision-Language-Action (VLA) models have demonstrated strong performance in robotic manipulation, yet most rely primarily on 2D visual observations and language instructions, leaving scene geometry and obstacle relationships to be inferred implicitly. This limitation is particularly problematic in cluttered environments, where small spatial errors can lead to unintended contacts or collisions. We propose MOSAIC, a modular spatial- and obstacle-aware framework that can be integrated with pretrained VLA policies to improve object-level scene understanding and action generation. Our method augments the VLA backbone with an auxiliary semantic grounding task that predicts role-specific masks for the target object, destination region, and surrounding obstacles. We further combine the target and destination masks with depth estimated from 3D scene reconstruction to construct role-specific geometric tokens that are injected directly into the action expert. In addition, we propose obstacle-aware attention supervision that emphasizes obstacles near the robot body during task execution. The resulting attention features are subsequently injected into later action-expert layers to further guide action generation. Together, these components provide explicit semantic, geometric, and obstacle-aware cues while preserving the underlying pretrained VLA architecture. We evaluate our framework on pretrained VLA model using the RoboPRO benchmark, including visual perturbation tests, and further validate it on real-world manipulation tasks. MOSAIC improves the success rate by 5.1% in cluttered scenes, and by 9.7% under visual perturbations, with gains of up to 25.0% in the most challenging environment. We will release our code and dataset upon acceptance at the following Github page: https://mmahdavian.github.io/MOSAIC/",
@@ -76317,7 +76315,7 @@
    "version": "v1"
   },
   "2611.41846": {
-   "abstract": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools, but what fine-grained tasks lack cannot be written: perception precise to the millimeter, and control fast and reliable enough for contact. These capabilities must be trained, and training them for each task is still human engineering. We present Harness$^2$, in which a coding agent takes over this engineering. In simulation, the agent builds the harness that a VLM deploys: it trains a visuomotor skill for each stage of the task that the VLM cannot control, and a visual localizer for each stage that it cannot perceive precisely. The skills learn from experts trained with reinforcement learning, and the agent is used off the shelf with a method note that is the same for every task. On eight fine-grained RoboDojo tasks, Harness$^2$ raises average success to 69.0% from 38.5% for the best previous performance per task; on a real dual-arm robot, without real-robot demonstrations, it outperforms a VLA trained on 100 real demonstrations per task on both insertion tasks.",
+   "abstract": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools, but what fine-grained tasks lack cannot be written: perception precise to the millimeter, and control fast and reliable enough for contact. These capabilities must be trained. Yet for each new task, building the training pipeline for perception and control is still human engineering. We present Harness$^2$, in which a coding agent, guided by a single task-independent method note, automates this entire pipeline. In simulation, the agent builds the harness that a VLM deploys: a visuomotor skill for each stage that the VLM cannot control, learned from reinforcement-learning experts, and a visual localizer for each stage that it cannot perceive precisely. No task-specific prompting or human engineering is required. On eight fine-grained RoboDojo tasks, Harness$^2$ raises average success to 69.0% from 38.5% for the best previous performance per task; on a real dual-arm robot, without real-robot demonstrations, it outperforms a VLA trained on 100 real demonstrations per task on both insertion tasks.",
    "added_at": "2026-12-01 18:00",
    "arxiv_categories": [
     "cs.RO"
@@ -76364,11 +76362,11 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-11-30",
-   "version": "v1"
+   "updated": "2026-12-01",
+   "version": "v2"
   },
   "2611.41908": {
-   "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting. The framework uses real-world experience to improve both the training simulator and the deployed controller. Offline human guidance and coarse-physics-guided analysis identify targeted corrections, which we optimize through physical trials to establish initial success. The resulting trajectories support learning a hybrid simulator with shared per-contact neural compensation, reducing contact-model mismatch and enabling policy refinement in simulation. The refined controller provides a stronger high-frequency feedback base, while its rollouts define a structured action representation for learning coordinated residual sequences through real-world reinforcement learning. This enables direct real-world optimization without further dynamics-model refinement. Across six dynamic and four slower tasks on two hand embodiments, mean success rises from 0% to 98% over 50 trials per task (all $\\geq 90\\%$, nine $\\geq 96\\%$, six 100%). Sustained rotation exceeds 20 minutes on selected tasks and 30 minutes ($268π$ radians) beyond pen spinning. Selected policies partially generalize zero-shot to new objects; 250-500 additional real-world rollouts yield 96-100% success on seven variants and 16+ minutes of continuous rotation on an eighth. These results suggest a practical sim-to-real path from zero success under direct transfer to reliable real-world execution of challenging, dynamic, contact-sensitive dexterous skills. Website: https://robopser.pages.dev/",
+   "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting. The framework uses real-world experience to improve both the training simulator and the deployed controller. Offline human guidance and coarse-physics-guided analysis identify targeted corrections, which we optimize through physical trials to establish initial success. The resulting trajectories support learning a hybrid simulator with shared per-contact neural compensation, reducing contact-model mismatch and enabling policy refinement in simulation. The refined controller provides a stronger high-frequency feedback base, while its rollouts define a structured action representation for learning coordinated residual sequences through real-world reinforcement learning. This enables direct real-world optimization without further dynamics-model refinement. Across six dynamic and four slower tasks on two hand embodiments, mean success rises from 0% to 98% over 50 trials per task (all $\\geq 90\\%$, nine $\\geq 96\\%$, six 100%). Sustained rotation exceeds 20 minutes on selected tasks and 30 minutes ($268π$ radians) beyond pen spinning. Selected policies partially generalize zero-shot to new objects; 250-500 additional real-world rollouts yield 96-100% success on seven variants and 16+ minutes of continuous rotation on an eighth. These results suggest a practical sim-to-real path from zero success under direct transfer to reliable real-world execution of challenging, dynamic, contact-sensitive dexterous skills.",
    "added_at": "2026-12-01 18:00",
    "arxiv_categories": [
     "cs.RO",
@@ -76383,7 +76381,7 @@
     "Li Yi"
    ],
    "code_url": null,
-   "comment": "Project website: https://robopser.pages.dev/",
+   "comment": "",
    "hand": true,
    "hidden": false,
    "id": "2611.41908",
@@ -76396,7 +76394,7 @@
    "paxini": false,
    "pinned": false,
    "primary_category": "cs.RO",
-   "project_url": "https://robopser.pages.dev/",
+   "project_url": null,
    "published": "2026-11-30",
    "scores": {},
    "seed": false,
@@ -76404,11 +76402,11 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-11-30",
-   "version": "v1"
+   "updated": "2026-12-01",
+   "version": "v2"
   },
   "2612.00125": {
-   "abstract": "Complex robot manipulation in real-world tasks such as cooking, assembly, and surgery often relies on interaction through end-effectors with diverse geometries, contact modes, and actuation mechanisms. These complex and contact-rich tasks remain challenging for robots and often require learning from human demonstrations. Sensorized hand-held end-effectors provide an intuitive interface for demonstration collection and multimodal policy learning, but existing systems primarily focus on gripper-centric embodiments, leaving everyday tools with diverse geometries and actuation mechanisms less explored. In this work, we introduce a unified sensorized interface for tool-centric end-effectors, instantiated across both passive tools, such as spoons, knives, and forks, and articulated tools, such as chopsticks and tongs. Each end-effector is integrated with multimodal sensing to capture image, motion, and tactile interaction while preserving natural usability and supporting efficient, high-quality multimodal demonstration collection in unstructured environments. We further address the limitation of pose-only action labels in existing hand-held data collection methods by introducing Tactile -as-Action (TAS), which treats tactile signals as part of the action target and jointly predicts future end effector pose and tactile trajectories. A learned tactile -pose decoder then converts tactile predictions into target positional commands for execution. Across a range of long-horizon, contact-rich manipulation tasks, TAS improves the average success rate from 33% to 83% over baselines. Together, our sensorized end-effector interface and TAS algorithm offer a scalable, practical path toward robust and capable robot manipulation. Project website: https://personalrobotics.github.io/SwapBot-Wild.",
+   "abstract": "Complex robot manipulation in real-world tasks such as cooking, assembly, and surgery often relies on interaction through end-effectors with diverse geometries, contact modes, and actuation mechanisms. These complex and contact-rich tasks remain challenging for robots and often require learning from human demonstrations. Sensorized hand-held end-effectors provide an intuitive interface for demonstration collection and multimodal policy learning, but existing systems primarily focus on gripper-centric embodiments, leaving everyday tools with diverse geometries and actuation mechanisms less explored. In this work, we introduce a unified sensorized interface for tool-centric end-effectors, instantiated across both passive tools, such as spoons, knives, and forks, and articulated tools, such as chopsticks and tongs. Each end-effector is integrated with multimodal sensing to capture image, motion, and tactile interaction while preserving natural usability and supporting efficient, high-quality multimodal demonstration collection in unstructured environments. We further address the limitation of pose-only action labels in existing hand-held data collection methods by introducing Tactile-as-Action (TAS), which treats tactile signals as part of the action target and jointly predicts future end effector pose and tactile trajectories. A learned tactile-pose decoder then converts tactile predictions into target positional commands for execution. Across a range of long-horizon, contact-rich manipulation tasks, TAS improves the average success rate from 33% to 83% over baselines. Together, our sensorized end-effector interface and TAS algorithm offer a scalable, practical path toward robust and capable robot manipulation. Project website: https://personalrobotics.github.io/SwapBot-Wild.",
    "added_at": "2026-12-02 11:54",
    "arxiv_categories": [
     "cs.RO"
@@ -76447,10 +76445,10 @@
     "VTA"
    ],
    "updated": "2026-11-30",
-   "version": ""
+   "version": "v1"
   },
   "2612.00432": {
-   "abstract": "Robotic object manipulation in unstructured environments requires intelligent systems to perceive, interpret, and regulate physical interactions under uncertainty. Although significant advances in visual perception and robot learning have improved manipulation capabilities, vision alone cannot reliably characterize local contact conditions, friction, compliance, incipient slip, internal object dynamics, or physical interactions under occlusion. Tactile sensing provides complementary information that enables robots to infer object properties, estimate interaction states, adapt manipulation strategies, and anticipate the physical consequences of their actions. This review presents a unified perspective on tactile -based robotic object manipulation, encompassing tactile sensing technologies, contact representations, active and interactive perception, object property inference, grasp stabilization, dexterous manipulation, deformable and articulated object manipulation, and multimodal sensorimotor learning. Existing approaches are organized according to their functional roles within the perception-prediction-action loop, rather than solely according to sensing modalities or computational techniques. Particular attention is devoted to cross-modal learning, uncertainty-aware exploration, predictive contact modeling, tactile foundation models, and embodied world models.",
+   "abstract": "Robotic object manipulation in unstructured environments requires intelligent systems to perceive, interpret, and regulate physical interactions under uncertainty. Although significant advances in visual perception and robot learning have improved manipulation capabilities, vision alone cannot reliably characterize local contact conditions, friction, compliance, incipient slip, internal object dynamics, or physical interactions under occlusion. Tactile sensing provides complementary information that enables robots to infer object properties, estimate interaction states, adapt manipulation strategies, and anticipate the physical consequences of their actions. This review presents a unified perspective on tactile-based robotic object manipulation, encompassing tactile sensing technologies, contact representations, active and interactive perception, object property inference, grasp stabilization, dexterous manipulation, deformable and articulated object manipulation, and multimodal sensorimotor learning. Existing approaches are organized according to their functional roles within the perception-prediction-action loop, rather than solely according to sensing modalities or computational techniques. Particular attention is devoted to cross-modal learning, uncertainty-aware exploration, predictive contact modeling, tactile foundation models, and embodied world models.",
    "added_at": "2026-12-02 11:54",
    "arxiv_categories": [
     "cs.RO"
@@ -76483,7 +76481,7 @@
     "Other"
    ],
    "updated": "2026-11-30",
-   "version": ""
+   "version": "v1"
   },
   "2612.00636": {
    "abstract": "Robotic manipulation requires the acquisition and regulation of physical interactions under uncertainty. This review develops an interaction-centric perspective on Physical AI in which tactile observations are generated by embodied actions, rather than treated as independent measurements of object identity. We connect contact mechanics and heterogeneous sensing with physical observability, interactive and predictive perception, sensorimotor learning, grasping, dexterous manipulation, foundation models and world models. We distinguish transferable representations from transferable policies, sensory forecasting from predictive physical reasoning, and sensor-instance transfer from cross-technology generalization. Optical tactile sensors provide rich local deformation measurements but do not universally satisfy the bandwidth, coverage, morphology and resource requirements of manipulation. We propose a multidimensional taxonomy and an evidence-oriented evaluation protocol for active physical inference, task performance, adaptation and deployment. The central objective is to enable embodied agents to deliberately acquire missing physical information, anticipate the consequences of candidate actions and regulate contact safely across objects, tasks and embodiments.",
@@ -76511,7 +76509,7 @@
    "pinned": false,
    "primary_category": "cs.RO",
    "project_url": null,
-   "published": "2026-11-30",
+   "published": "2026-12-01",
    "scores": {
     "VTA": 2.5,
     "VTLA": 2.5
@@ -76521,8 +76519,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-11-30",
-   "version": ""
+   "updated": "2026-12-01",
+   "version": "v1"
   },
   "2612.00827": {
    "abstract": "Humans coordinate multiple fingers during manip- ulation while distinguishing self-generated touch from object contact. Robots often avoid self-contact, limiting dexterity. Inspired by sensory attenuation, we propose M-TaSA, which separates self-touch learning from task learning to support multi-finger grasping and manipulation: the robot first learns to predict self-touch, the tactile signals produced when its own fingers contact each other, and this prediction is then supplied to the manipulation policy. Phase I learns this self-touch prediction across all fingertips from proprioception and recent tactile history, studying contrastive contact representations, model architecture, input selection, and temporal alignment. Phase II freezes this learned body reference and supplies its predictions alongside raw tactile observations to a recurrent motion learner. We evaluate the approach on a four-fingered, 16-DOF Allegro Hand equipped with XELA uSkin fingertip sensors. Demonstrations cover rugby rotation, sheet extraction, bolt-head turning, and small-bolt turning, with evaluation across 13 objects, including eight unseen during training. Over ten trials per object and policy, self-touch conditioning increases overall success from 46% to 70% and unseen-object success from 41% to 64%. Motion diagnostics reveal task-dependent changes in finger support, release, and coordination rather than uniformly stronger contact or smoother motion. Contrastive training comparisons provide additional evidence about the learned self-touch reference. These results extend tactile sensory attenuation beyond two-finger precision manipulation and demonstrate its usefulness for dexterous multi- finger grasping and manipulation across objects and tasks.",
@@ -76555,7 +76553,7 @@
    "pinned": false,
    "primary_category": "cs.RO",
    "project_url": null,
-   "published": "2026-11-30",
+   "published": "2026-12-01",
    "scores": {
     "VTA": 15.2
    },
@@ -76564,8 +76562,8 @@
    "topics": [
     "VTA"
    ],
-   "updated": "2026-11-30",
-   "version": ""
+   "updated": "2026-12-01",
+   "version": "v1"
   },
   "2612.00926": {
    "abstract": "Touch lets humans regulate grip force, recognize what they hold and sense slip, yet most imitation learning policies for manipulation rely on vision and proprioception alone, and adding tactile signals to them does not help uniformly. We ask which capabilities pressure-based touch adds to an imitation learning policy, and through which mechanism. We present TickTac, a framework that adds low-dimensional pneumatic pressure sensing to a standard Diffusion Policy one feature at a time, and test each feature on a task that depends on it. First, closed-loop control of grip pressure raised the success rate of blackberry picking from 30% to 80%, with lower and more consistent grasp pressure. Second, a long-context pressure encoder let the policy sort objects without vision with 83.3% accuracy, against 36.7% without pressure. In sorting, pressure concatenated directly to the observations fell short of our encoder, which suggests that how pressure enters a policy matters as much as its presence.",
@@ -76592,7 +76590,7 @@
    "pinned": false,
    "primary_category": "cs.RO",
    "project_url": null,
-   "published": "2026-11-30",
+   "published": "2026-12-01",
    "scores": {
     "VTA": 24.5
    },
@@ -76601,11 +76599,11 @@
    "topics": [
     "VTA"
    ],
-   "updated": "2026-11-30",
-   "version": ""
+   "updated": "2026-12-01",
+   "version": "v1"
   },
   "2612.00981": {
-   "abstract": "Robustness to slip, load changes and actuator faults in dexterous manipulation is usually bought inside the policy: by randomizing over disturbances during training, or by squeezing harder. We argue that it belongs below the policy, in a reflex layer whose authority is explicitly bounded, and that it is cheaper there. The policy states intent only: a reference posture, a base grip force and a pose tolerance. Identical local units, one per finger, correct contact at 1 kHz under three bounds. A correction must not change the intended object motion. It is answered by the units physically coupled to the disturbance and by no others, within budgets derived from the contact structure. A third bound, slow adaptation inside fixed limits, is designed and not yet built. We state three hypotheses with the tests that could refute them and report pre-registered simulation experiments on a 16-joint hand , each run once on fresh worlds. The layer fails as rarely as a stiff hold whose joint motors are asked for 2.5 to 2.9 times the resistive heat, whether both are set for the lowest failure rate or for the least heat that keeps it (1.9 to 4.7 over two fingertip models and two shapes; a proxy from joint torque); a stiff hold given the layer's heat fails 6 percentage points more often. The stiff hold squeezes twice as hard (1.3 times on real object shapes). Rules that spread a correction over all fingers crush a second, uninvolved object in 46 to 86% of episodes, bounded coupling in about 5%. A learned grip policy with the layer underneath fails as rarely as policies without it at 1.6 to 2.0 times less grip, but only when also started at the layer's operating point. The layer is worse when a pose must be held to a few millimetres.",
+   "abstract": "Robustness to slip, load changes and actuator faults in dexterous manipulation is usually bought inside the policy: by randomizing over disturbances during training, or by squeezing harder. We argue that it belongs below the policy, in a reflex layer whose authority is explicitly bounded, and that it is cheaper there. The policy states intent only: a reference posture, a base grip force and a pose tolerance. Identical local units, one per finger, correct contact at 1 kHz under three bounds. A correction must not change the intended object motion. It is answered by the units physically coupled to the disturbance and by no others, within budgets derived from the contact structure. A third bound, slow adaptation inside fixed limits, is designed and not yet built. We state three hypotheses with the tests that could refute them and report pre-registered simulation experiments on a 16-joint hand, each run once on fresh worlds. The layer fails as rarely as a stiff hold whose joint motors are asked for 2.5 to 2.9 times the resistive heat, whether both are set for the lowest failure rate or for the least heat that keeps it (1.9 to 4.7 over two fingertip models and two shapes; a proxy from joint torque); a stiff hold given the layer's heat fails 6 percentage points more often. The stiff hold squeezes twice as hard (1.3 times on real object shapes). Rules that spread a correction over all fingers crush a second, uninvolved object in 46 to 86% of episodes, bounded coupling in about 5%. A learned grip policy with the layer underneath fails as rarely as policies without it at 1.6 to 2.0 times less grip, but only when also started at the layer's operating point. The layer is worse when a pose must be held to a few millimetres.",
    "added_at": "2026-12-02 11:54",
    "arxiv_categories": [
     "cs.RO",
@@ -76640,10 +76638,10 @@
     "Other"
    ],
    "updated": "2026-12-01",
-   "version": ""
+   "version": "v1"
   },
   "2612.01057": {
-   "abstract": "Robot learning relies on demonstrations that are costly to collect through teleoperation and difficult to synthesize for dexterous manipulation. Generated human videos offer an alternative, but controlling interactions and recovering executable robot actions remain challenging. We introduce Sketch, a robot demonstration synthesis framework built around lightweight, editable 3D manipulation sketches. Each sketch combines coarse object proxies made of a few planar faces with a moving sphere representing intended hand motion. Its rendering guides video generation, while the retained object geometry and trajectories provide metric references for action recovery. Temporal alignment and contact refinement connect video-derived hand motion to these prescribed object trajectories and surfaces. Robot grasp and motion synthesis, followed by compositing, produce synchronized visual observations, states, and action targets for policy learning. Across 384 requests per method, Sketch achieves 70.31% motion-control accuracy, compared with 9.11% under text-only conditioning. On a 72-case simulation benchmark, trajectory replay success reaches 40.3%, compared with 18.1% for the strongest evaluated baseline. On five physical-robot tasks, expanding synthetic demonstrations from 216 to 648 with broader layout coverage raises $\\pi_{0.5}$ policy success from 23% to 41% under the same training update budget.",
+   "abstract": "Robot learning relies on demonstrations that are costly to collect through teleoperation and difficult to synthesize for dexterous manipulation. Generated human videos offer an alternative, but controlling interactions and recovering executable robot actions remain challenging. We introduce Sketch, a robot demonstration synthesis framework built around lightweight, editable 3D manipulation sketches. Each sketch combines coarse object proxies made of a few planar faces with a moving sphere representing intended hand motion. Its rendering guides video generation, while the retained object geometry and trajectories provide metric references for action recovery. Temporal alignment and contact refinement connect video-derived hand motion to these prescribed object trajectories and surfaces. Robot grasp and motion synthesis, followed by compositing, produce synchronized visual observations, states, and action targets for policy learning. Across 384 requests per method, Sketch achieves 70.31% motion-control accuracy, compared with 9.11% under text-only conditioning. On a 72-case simulation benchmark, trajectory replay success reaches 40.3%, compared with 18.1% for the strongest evaluated baseline. On five physical-robot tasks, expanding synthetic demonstrations from 216 to 648 with broader layout coverage raises $π_{0.5}$ policy success from 23% to 41% under the same training update budget.",
    "added_at": "2026-12-02 11:54",
    "arxiv_categories": [
     "cs.RO"
@@ -76662,7 +76660,7 @@
     "Zongqing Lu"
    ],
    "code_url": null,
-   "comment": "",
+   "comment": "29 pages, 11 figures. Project page at https://research.beingbeyond.com/sketch",
    "hand": true,
    "hidden": false,
    "id": "2612.01057",
@@ -76675,16 +76673,16 @@
    "paxini": false,
    "pinned": false,
    "primary_category": "cs.RO",
-   "project_url": null,
-   "published": "2026-12-02",
+   "project_url": "https://research.beingbeyond.com/sketch",
+   "published": "2026-12-01",
    "scores": {},
    "seed": false,
    "title": "3D Manipulation Sketches Make Robot Data Generation Controllable",
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-02",
-   "version": ""
+   "updated": "2026-12-01",
+   "version": "v1"
   },
   "2612.01086": {
    "abstract": "World action models learn how the world responds to a robot's motion by generating future observations together with actions. Most of them, however, predict only future camera images, while contact-rich manipulation also depends on the 3D geometry needed to align parts and on contact that only touch reveals. We present Contact-WAM, a 10.5B-parameter unified world action model that jointly predicts the future appearance, 3D geometry, semantic features and touch of a scene together with actions. To give touch its own capacity, a tactile expert is connected to a shared transformer through a Mixture of Transformers, and touch remains an optional input. To train it at scale, we curate visuotactile demonstrations from open-source datasets through our filtering pipeline, mid-train Contact-WAM on 1,354 hours of multi-embodiment data, and continue training it on contact-rich data with diverse tactile sensors. To reduce the latency of generating actions, Contact-WAM is trained with an ODE decoder that generates each action chunk in a single forward pass, 4.3x faster than few-step flow decoding. With a single checkpoint for all tasks, Contact-WAM reaches 90.3% on UniVTAC and 77.1% on OpenViTac, outperforming prior methods that train a separate policy for each task. On UniVTAC, the ODE decoder also raises success over flow decoding of the same model from 82.2% to 90.3%. In the real world, Contact-WAM succeeds in 90% of USB and 80% of Ethernet insertions against 23% and 13% for $π_{0.5}$, and removing touch lowers its success to 30% and 27%.",
@@ -76728,7 +76726,7 @@
     "VTA"
    ],
    "updated": "2026-12-01",
-   "version": ""
+   "version": "v1"
   },
   "2612.01109": {
    "abstract": "Code-as-Policies enables vision-language models (VLMs) to perform robotic manipulation by generating code that coordinates perception and control. However, existing coding agents typically rely on visual and proprioceptive signals, while lacking mechanisms to manage and reuse tactile information for contact-rich manipulation. We introduce TouchMem, a robotic manipulation framework built on CaP-X that enables VLM-based coding agents to acquire, remember, and reuse tactile manipulation skills. Corresponding to these three operations, TouchMem integrates three components: tactile representation, memory compression, and memory retrieval. Specifically, the representation module acquires contact information by encoding raw sensor readings into compact physical features for code generation. Memory compression remembers interaction histories under a limited context budget as concise contact records and reusable skills, while memory retrieval reuses relevant records and skills verified against online sensor feedback for closed-loop control. To validate TouchMem, we build TouchMem-Bench, an eight-task simulation benchmark, and compare different representations and memory mechanisms across this benchmark and two real-world robot tasks. Experiments show that TouchMem reaches 86.3% and 77.5% average success in representation and memory evaluations on TouchMem-Bench, while also outperforming baselines on real-world tasks.",
@@ -76773,7 +76771,7 @@
     "VTLA"
    ],
    "updated": "2026-12-01",
-   "version": ""
+   "version": "v1"
   },
   "2612.01123": {
    "abstract": "Humanoid object interaction demands tightly coupled control of whole-body balance, articulated fingers, and object dynamics alongside consistent inter-skill transitions. We present DexIC, a unified framework combining differentiable robot-finger-object world-model control with statically checked, LLM-authored skill composition. Our transition model jointly predicts coupled robot, finger, and object states, optimizing policies via shared forward kinematics and contact-aware proximity and thumb-finger opposition objectives. For reset-free long-horizon execution, we introduce a verified skill registry, a 50 Hz state-preserving executor with stage-boundary feedback, and automatic SE(2) cyclic locomotion retrieval with seam blending. Trained on 4,881 curated interaction trajectories across eight categories, DexIC outperforms model-free PPO under matched budgets, boosts held-out multi-finger lift completion from 21.9% to 87.5% via contact objectives, and solves 3-10 m multi-object rearrangement where finite-horizon controllers fail. Finally, physical humanoid deployment achieves successful multi-stage lift-and-place trials on a box.",
@@ -76790,7 +76788,7 @@
     "Yuchen Xie"
    ],
    "code_url": null,
-   "comment": "",
+   "comment": "Project page at https://ldt29.github.io/DexIC/",
    "hand": true,
    "hidden": false,
    "id": "2612.01123",
@@ -76803,16 +76801,16 @@
    "paxini": false,
    "pinned": false,
    "primary_category": "cs.RO",
-   "project_url": null,
-   "published": "2026-12-02",
+   "project_url": "https://ldt29.github.io/DexIC/",
+   "published": "2026-12-01",
    "scores": {},
    "seed": false,
    "title": "DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models",
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-02",
-   "version": ""
+   "updated": "2026-12-01",
+   "version": "v1"
   },
   "2612.01416": {
    "abstract": "Memory-dependent manipulation requires both identifying what happened in a video and using that event to constrain subsequent actions. A video-memory policy may overlook the decisive interaction or act on the wrong object after recognizing it. We introduce LATCH-VLA, a closed-loop vision-language-action framework that connects structured historical evidence to object-specific action conditions. A frozen VideoJev model scores event hypotheses, while visual tracking and event-origin checks ground the evidence in current object identities. Dual-stream goal tokens and target-contrastive learning make action predictions sensitive to the selected target. Execution evidence updates an object ledger, and geometric refinement supports identity-consistent contact and release. On the official RoboMME TEST split, with 20 scenes in each of the 16 tasks, LATCH-VLA achieves 91.25% overall success, improving over SimpleMemVLA (86.56%) by 4.69 percentage points, led by a 13.75-point gain in Reference alongside improvements in Imitation and Object Permanence. Controlled ablations on affected scenes confirm the complementary roles of historical event planning (-6.88 pp), dual-stream goal conditioning, and closed-loop execution verification (-45.00 pp on repeated manipulation). Code is available at https://github.com/chelseaalex/LATCH-VLA",
@@ -76829,7 +76827,7 @@
     "Zhaojie Ju"
    ],
    "code_url": "https://github.com/chelseaalex/LATCH-VLA",
-   "comment": "",
+   "comment": "19 pages, 5 figures, including supplementary material",
    "hand": false,
    "hidden": false,
    "id": "2612.01416",
@@ -76843,15 +76841,15 @@
    "pinned": false,
    "primary_category": "cs.RO",
    "project_url": null,
-   "published": "2026-12-02",
+   "published": "2026-12-01",
    "scores": {},
    "seed": false,
    "title": "LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions",
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-02",
-   "version": ""
+   "updated": "2026-12-01",
+   "version": "v1"
   },
   "2612.01556": {
    "abstract": "Tomato harvesting robots judge ripeness from colour, which fails at night and cannot detect overripe fruit. Firmness, the quantity that growers and postharvest standards actually use, can only be measured by touching the fruit. This paper presents a browser-based harvesting simulator in which a Franka arm on a mobile base squeeze-tests every tomato with compliant Fin Ray fingers carrying an elongated vision-based tactile skin. Gel images are rendered from a two-body Hertz contact between gel and fruit, so that fruit firmness shapes the tactile signal. A Hertz fit of force against finger closure with gel-compliance compensation recovers the fruit modulus in physical units without training labels, and the modulus is mapped to the six USDA ripeness stages plus an overripe class; only stages 4-6 are cut. Pendulous fruit swing on their pedicels under position-based dynamics, so the hand pushes neighbouring fruit aside instead of penetrating them. Over 20 simulated layouts (855 tomatoes), the squeeze test estimated the modulus with 3.1% mean absolute error, cut no unripe or overripe fruit (against 45.1% wrong cuts without it), raised ripe-fruit throughput from 44.2 to 55.6 per hour, and was unaffected by darkness, where colour accuracy fell to 59.5%. Comparisons with re-implemented method families, ablations and Monte-Carlo sensitivity studies identify the encoder zero offset and within-stage firmness variability as the dominant limits to expect on hardware. All results are obtained in simulation.",
@@ -76892,7 +76890,7 @@
     "Sim"
    ],
    "updated": "2026-12-01",
-   "version": ""
+   "version": "v1"
   },
   "2612.01632": {
    "abstract": "Useful demonstrations for humanoid learning span diverse scenes and tasks, satisfy physical constraints, and carry dense per-frame annotations. Human videos are a scalable source, typically used by reconstructing and retargeting human and object motion. However, monocular reconstruction errors often leave the robot penetrating surfaces or losing contact, and the problem becomes ill-posed in egocentric views where most of the body is out of sight. We argue that human video is most valuable for what happens (scene, objects, and actions) rather than how pixels move. We present ReEnact, a data engine that re-enacts human videos at the task level instead of reconstructing them. From a first- or third-person video, a coding agent writes a task specification that a physics-aligned compiler synthesizes and repairs into verified whole-body dexterous motion before rendering. Rendering synchronized multi-view images and multimodal annotations from this single motion ensures exact image-label alignment in simulation. Each demonstration is diversified at two label-preserving levels: re-verified specification edits vary objects, layouts, and timing, while depth-conditioned sim-to-real transfer varies visual appearance. Using RGB alone without 3D scene or object priors, ReEnact produces physically feasible demonstrations across household tasks where 4D reconstruction fails, and supports closed-loop humanoid VLA post-training across unseen scenes without teleoperation.",
@@ -76928,15 +76926,15 @@
    "pinned": false,
    "primary_category": "cs.RO",
    "project_url": null,
-   "published": "2026-12-02",
+   "published": "2026-12-01",
    "scores": {},
    "seed": false,
    "title": "Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data",
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-02",
-   "version": ""
+   "updated": "2026-12-01",
+   "version": "v1"
   },
   "2612.02194": {
    "abstract": "Dexterous retargeting requires robot hands to reproduce human manipulation despite differences in hand morphology and contact geometry. Kinematic mappings provide robot commands, but preserving the demonstrated object motion often requires further optimization for each trajectory. We present ReDexT, a shared residual policy that adjusts these commands using the execution state and reference motion. Our training combines control augmentation with broader motion coverage to improve generalization to new trajectories. We first perturb successful optimized control sequences while retaining their motion targets, then expand training to additional trajectories using inverse-kinematics commands. On 256 benchmark cases in single-hand simulation, ReDexT achieves 56.12% zero-shot success, compared with 51.72% for ManipTrans and 49.87% for SPIDER. Adapting one policy on the evaluated targets raises success to 81.38% after 10k updates. Single-trajectory adaptation raises unseen-object success from 28.25% to 60.45% in 7.3 minutes per trajectory on average. Ablations identify control augmentation and motion coverage as the main contributors to zero-shot performance. Separately trained policies extend the procedure to four additional robot hands. Project page: https://aim-uofa.github.io/ReDexT/.",
@@ -76955,7 +76953,7 @@
     "Chunhua Shen"
    ],
    "code_url": null,
-   "comment": "",
+   "comment": "16 pages, 7 figures, including supplementary material",
    "hand": true,
    "hidden": false,
    "id": "2612.02194",
@@ -76969,15 +76967,15 @@
    "pinned": false,
    "primary_category": "cs.RO",
    "project_url": "https://aim-uofa.github.io/ReDexT/",
-   "published": "2026-12-02",
+   "published": "2026-12-01",
    "scores": {},
    "seed": false,
    "title": "ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting",
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-02",
-   "version": ""
+   "updated": "2026-12-01",
+   "version": "v1"
   }
  }
 }
