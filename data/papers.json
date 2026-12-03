@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-02 23:17",
+ "last_update": "2026-12-03 15:58",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -61109,7 +61109,7 @@
     "Qiang Nie"
    ],
    "code_url": null,
-   "comment": "22 pages, 6 figures. Project page: https://shayfeng.github.io/better-curriculum/",
+   "comment": "22 pages, 6 figures. Accepted at CoRL 2026. Project page: https://shayfeng.github.io/better-curriculum/",
    "hand": false,
    "hidden": false,
    "id": "2609.25887",
@@ -61132,8 +61132,8 @@
    "topics": [
     "VTA"
    ],
-   "updated": "2026-09-22",
-   "version": "v1"
+   "updated": "2026-12-02",
+   "version": "v2"
   },
   "2609.26256": {
    "abstract": "High-fidelity tactile feedback is essential for robotic teleoperation, enabling precise manipulation and critical decision-making. While biomimetic fingertip sensors can capture surface-texture features, how their design shapes the tactile transparency of rendered feedback remains poorly understood. This paper presents a biomimetic fingertip replicating the human finger's multilayer mechanical gradient and fingerprint morphology, with an embedded high-sensitivity inertial measurement unit capturing texture-induced vibrations for remote vibrotactile rendering. Three variants are compared with the human fingertip through temporal and spectral analyses and a user study spanning three perceptual dimensions, establishing a transmission chain from fingertip design through signal characteristics to tactile transparency. The multilayer mechanical gradient yields the clearest improvements in signal intensity and texture-feature representation, whereas a stiffer skin layer amplifies vibration intensity at the expense of feature representation. The perceptual dimensions draw on distinct signal attributes: roughness on energy scaling, granularity on spectral shape, and repetitivity on characteristic-peak representation. These findings offer design principles for application-specific fingertips in robotic teleoperation.",
@@ -76725,8 +76725,8 @@
    "topics": [
     "VTA"
    ],
-   "updated": "2026-12-01",
-   "version": "v1"
+   "updated": "2026-12-02",
+   "version": "v2"
   },
   "2612.01109": {
    "abstract": "Code-as-Policies enables vision-language models (VLMs) to perform robotic manipulation by generating code that coordinates perception and control. However, existing coding agents typically rely on visual and proprioceptive signals, while lacking mechanisms to manage and reuse tactile information for contact-rich manipulation. We introduce TouchMem, a robotic manipulation framework built on CaP-X that enables VLM-based coding agents to acquire, remember, and reuse tactile manipulation skills. Corresponding to these three operations, TouchMem integrates three components: tactile representation, memory compression, and memory retrieval. Specifically, the representation module acquires contact information by encoding raw sensor readings into compact physical features for code generation. Memory compression remembers interaction histories under a limited context budget as concise contact records and reusable skills, while memory retrieval reuses relevant records and skills verified against online sensor feedback for closed-loop control. To validate TouchMem, we build TouchMem-Bench, an eight-task simulation benchmark, and compare different representations and memory mechanisms across this benchmark and two real-world robot tasks. Experiments show that TouchMem reaches 86.3% and 77.5% average success in representation and memory evaluations on TouchMem-Bench, while also outperforming baselines on real-world tasks.",
@@ -76975,6 +76975,361 @@
     "Other"
    ],
    "updated": "2026-12-01",
+   "version": "v1"
+  },
+  "2612.02556": {
+   "abstract": "Generalist vision-language-action(VLA) policies can generate task-level plans, but dexterous manipulation requires adapting ongoing actions to changing contact conditions while preserving task intent. We present SageVLA-D0, an asynchronous dual-system framework that, to our knowledge, is the first VLA framework to couple a generalist task-level planner with a dedicated high-frequency interaction expert pretrained on paired end-effector pose-wrench data. We adopt a two-stage pretraining paradigm: System 1 learns coordinated arm-hand planning from human and robot trajectories with vision-language data, followed by pose-wrench pretraining of System 0 with System 1 frozen. System 0 learns to predict future end-effector poses from pose-wrench histories, with future wrench prediction as auxiliary supervision. Hybrid guidance, combining cached vision-language context and System 1's predicted arm trajectory, is shared across pretraining and deployment. At deployment, System 1 plans at 10Hz, while System 0 refines arm motion at 40Hz using fresh physical feedback without repeated VLM inference. We further develop a reusable agentic skill that enables GPT to profile VLA inference, optimize code, and validate numerical equivalence and GPU latency. On an NVIDIA RTX 5090, it achieves 4.29x and 5.6x single-module inference speedups for System 1 and System 0. In simulation, standalone System 1 achieves 66.18% on DexJoCo, leading evaluated policies without tactile input, 53.79% on the 19-task DexVerse benchmark, leading compared methods, and 33.6% stable success on Bench2Dex. Across 6 real-world contact-rich dexterous manipulation tasks, the complete SageVLA-D0 system achieves 85.7% mean success, exceeding System 1 alone by 40.0%, $π_{0.5}$ by 32.38%, and ForceVLA by 52.38%.",
+   "added_at": "2026-12-03 15:58",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "authors": [
+    "Yangkun Zhu",
+    "Yifan Zhu",
+    "Chengyu Lin",
+    "Jiaqi Quan",
+    "Zilong Xie",
+    "Wensi Huang",
+    "Yang Li",
+    "Minghao Liu",
+    "Jinda Du",
+    "Xingyu Ji",
+    "Yao Mu",
+    "Tutian Tang",
+    "Haoxiang Ma",
+    "Junhao Cai",
+    "Dong Wei",
+    "Jianwei Niu",
+    "Xiaoxu Xu",
+    "Yuan Xie",
+    "Fengming Shi",
+    "Wenqiang Xu",
+    "Xueyue Zhu",
+    "Yifu Yuan",
+    "Ce Hao",
+    "Jinhui Ye",
+    "Shiquan Wang",
+    "Cewu Lu",
+    "Qiaojun Yu",
+    "Weinan Zhang"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.02556",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-01",
+   "scores": {
+    "VTLA": 8.0
+   },
+   "seed": false,
+   "title": "SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-12-01",
+   "version": "v1"
+  },
+  "2612.02982": {
+   "abstract": "Tactile acuity varies across the human fingertip, generally increasing from the proximal finger pad toward the distal tip. Whether this spatial distribution corresponds to fingertip use during object manipulation remains unclear. We examined this relationship by measuring fingertip contact locations as participants picked up stainless-steel spheres of varying diameters from a flat surface. Contact locations were recorded using rubber-band reference markings along the curved fingertip surface and expressed in normalized surface coordinates. Contact locations shifted systematically toward the distal tip for smaller spheres and toward the proximal finger pad for larger spheres. Lateral asymmetries were also observed, including a consistent bias toward the outer side of the thumb relative to the operational local reference center. These patterns were qualitatively consistent with previously reported tactile acuity distributions, indicating a qualitative spatial correspondence between contact behavior and fingertip sensory organization. The findings also provide task-specific guidance for tactile interface coverage: prioritize distal regions for small-object pickup, extend coverage toward the proximal pad for larger objects, and include the outer lateral surface of the thumb.",
+   "added_at": "2026-12-03 15:58",
+   "arxiv_categories": [
+    "cs.HC"
+   ],
+   "authors": [
+    "Michiru Sobue",
+    "Izumi Mizoguchi",
+    "Hiroyki Kajimoto"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.02982",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.HC",
+   "project_url": null,
+   "published": "2026-12-02",
+   "scores": {},
+   "seed": false,
+   "title": "Fingertip Contact Locations during Pickup of Spheres with Different Diameters",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-02",
+   "version": "v1"
+  },
+  "2612.03019": {
+   "abstract": "Robot world models often rely on embodiment-specific action interfaces and robot interaction data, so they transfer poorly across embodiments. Human egocentric videos often capture more diverse, flexible, and natural interactions than robot manipulation videos collected in controlled environments, and may therefore provide a particularly effective source of experience for world modeling. The key challenge is to bridge embodiments through a shared representation. A human is one embodiment among many. If observations, actions, and contact share one representation across bodies, human interactions alone could post-train a pretrained video model that transfers directly to diverse robot embodiments. We introduce RobotZero, a world model built on a pretrained video diffusion backbone. After post-training only on human egocentric interactions, RobotZero predicts action consequences and contact for grippers and dexterous hands, including humanoid platforms, without robot-specific parameter updates. Its embodiment-agnostic, dense action--contact representation has two parts. Visual Geometry Action (VGA) describes body motion through dense surface normals in the observing camera's frame, while Visual Contact Field (VCF) represents contact in the same camera frame without fixed finger or joint indexing. Given historical RGB, VGA, and the camera trajectory, RobotZero jointly predicts future RGB and contact. It reads VCF directly from video-token features, without additional contact tokens or historical contact input. Across five robot embodiments, RobotZero ranks first on 18 of 20 dataset--metric pairs for video fidelity and action following against recent world models. It also outperforms the respective state-of-the-art contact prediction methods on human and robot videos. VLM-based ranking of predicted candidate rollouts can further improve the success rate of offline rollout selection.",
+   "added_at": "2026-12-03 15:58",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+   ],
+   "authors": [
+    "Jiayi Wu",
+    "Hadi Alzayer",
+    "Botao He",
+    "Zihao He",
+    "Cornelia Fermuller",
+    "Jia-Bin Huang",
+    "Furong Huang",
+    "Ruoshi Liu",
+    "Yiannis Aloimonos"
+   ],
+   "code_url": null,
+   "comment": "Project Page: https://jiayi-wu-leo.github.io/robotzero/",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.03019",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://jiayi-wu-leo.github.io/robotzero/",
+   "published": "2026-12-02",
+   "scores": {},
+   "seed": false,
+   "title": "RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-02",
+   "version": "v1"
+  },
+  "2612.03165": {
+   "abstract": "Large-scale demonstration datasets and standardized benchmarks have advanced gripper-based manipulation, yet extending this progress to dexterous hands requires resources that capture fine-grained hand-object interactions within functional tasks. Script-based generators require task-specific engineering, while teleoperation incurs substantial operator effort, limiting the behaviors available for learning and evaluation. We introduce DexUnison, a simulation benchmark comprising 100 tabletop tasks across diverse application settings, covering sustained in-hand manipulation and independent finger actuation within functional activities. Each task pairs demonstrations for policy learning with executable environments, configurable initial states, and task-specific evaluators. We propose DexFactory, an automated Data Engine coordinating scene construction, manipulation synthesis, and evaluator generation. Code-as-Policy (CaP) generates task objects and control programs from language prompts, while reference-guided reinforcement learning transforms retargeted human interactions from videos and 3D data into robot policies. These learned policies provide demonstrations and callable skills, connecting dexterous contact control with CaP's geometric reasoning and task sequencing. CaP incorporates a recursive self-improvement (RSI) mechanism, coupling within-task debugging with cross-task reuse of validated code and procedural knowledge to support incremental benchmark expansion. Evaluation of representative policies shows that DexUnison remains highly challenging, establishing a testbed for advancing reliable dexterous manipulation. The project page is available at https://dexunison.github.io/",
+   "added_at": "2026-12-03 15:58",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+   ],
+   "authors": [
+    "Zhongjin Luo",
+    "Haiyang Sun",
+    "Naiyu Fang",
+    "Zhenwei Wu",
+    "Shuhan Fang",
+    "Zhoujian Li",
+    "Siyuan Huang",
+    "Jianbo Liu",
+    "Hongsheng Li"
+   ],
+   "code_url": null,
+   "comment": "Project page: https://dexunison.github.io/",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.03165",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://dexunison.github.io/",
+   "published": "2026-12-02",
+   "scores": {},
+   "seed": false,
+   "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-02",
+   "version": "v1"
+  },
+  "2612.03212": {
+   "abstract": "A common assumption in robot learning is that the steps that matter are the contact events, such as grasping an object and releasing it. We test it for closed-loop vision-language-action models and world action models with two measures at each phase of an episode. Breaking measures what an error costs: two branches from the same saved simulator state differ only by a brief horizontal push of the hand. Fixing measures what a correction can recover: a residual policy trained with reinforcement learning may act only inside one short window. The assumption does not hold. A push costs the most during the approach before contact, not at the grasp: 7.4 to 34.1 percentage points of success against 4.4 to 13.6 across eight task suites from four benchmarks, significantly more on six. Corrections are hardest to learn at the grasp. We find the cause of this reversal in the closed loop. After a push the hand recovers at most 3.9% of the offset per control step, and the gripper closes once the hand looks close to the object, without waiting for alignment. An offset made just before the grasp is thus still there when the gripper closes; an earlier one has time to shrink. A model built from these measured parts predicts how often an approach push fails: what an error costs depends on how much of it is left when the gripper closes, not on the contact event itself.",
+   "added_at": "2026-12-03 15:58",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV",
+    "cs.LG"
+   ],
+   "authors": [
+    "Haoyun Yang",
+    "Ziheng Huang",
+    "Ruixi Zhou",
+    "Junhao Wu",
+    "Xueyang Zhou",
+    "Yi Ding",
+    "Yongchao Chen"
+   ],
+   "code_url": "https://github.com/FlowerNeverFade/Not-Where-You-Think",
+   "comment": "79 pages, 10 figures, 46 tables; supplementary material included. Project page: https://not-where-you-think.github.io/ Code: https://github.com/FlowerNeverFade/Not-Where-You-Think",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.03212",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://not-where-you-think.github.io/",
+   "published": "2026-12-02",
+   "scores": {},
+   "seed": false,
+   "title": "Not Where You Think: Which Steps Matter to Robot Policies",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-02",
+   "version": "v1"
+  },
+  "2612.03264": {
+   "abstract": "Robot demonstrations encode actions together with the local goals, contact relations, and physical conditions that connect successive operations. Recovering this structure from continuous, multi-view recordings is difficult because decisive evidence is brief and demonstrations may follow different task paths. We introduce Situated Learning, a demonstration-driven framework that learns task structure to guide skill preparation and execution. From demonstrations without phase annotations, it constructs a Situation: a phase graph whose contracts link local goals and physical conditions to execution skills and demonstration-derived references. The learned structure organizes phase-conditioned vision-language-action (VLA) training and prepares target-relative control references for precise local operations. At deployment, a Situated Agent selects among demonstrated paths, invokes the assigned skills, and checks physical outcomes before advancing. Experiments on six RoboDojo tasks and six real-robot manipulation tasks demonstrate the effectiveness of the learned Situations in coordinating heterogeneous skills, improving mean task success over the strongest evaluated baselines by 12% and 18% in absolute terms, respectively.",
+   "added_at": "2026-12-03 15:58",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Guochen Xu",
+    "Xuyuan Li",
+    "Yushen Huang",
+    "Sixuan Zhao",
+    "Qingqian Tu",
+    "Hongyu Li",
+    "Yangyi Zhang",
+    "Liang Liu",
+    "Yang Yang"
+   ],
+   "code_url": null,
+   "comment": "32 pages, including supplementary material. Project page: https://guochen-xv.github.io/walle-demo/",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.03264",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://guochen-xv.github.io/walle-demo/",
+   "published": "2026-12-02",
+   "scores": {},
+   "seed": false,
+   "title": "Situated Learning: Grounding Actions in Task Context",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-02",
+   "version": "v1"
+  },
+  "2612.03472": {
+   "abstract": "Vision-language-action (VLA) and world-action model (WAM) policies can fail at familiar tasks when lighting, sensor noise, object color, or workspace texture changes. Collecting action-labeled trajectories and retraining policies across visual conditions is time-consuming. Even a policy trained on individual variations may fail on new combinations. Agent or planner wrappers still leave the shifted observation in the control loop. We introduce World-as-Prompt (WAP), which uses an in-domain reference image and a structured appearance description to specify the visual world a frozen policy expects. A world-to-world translator combines this prompt with depth estimated from the current view to render an RGB observation in the policy's training domain without new action labels or policy updates. We implement WAP with a pretrained 38B generator and evaluate it on RoboTwin2.0 Clean2Random, on held-out trajectories from LIBERO-Plus configurations used in translator training, and on a real robot folding cloth under unseen visual conditions. In closed-loop trials, WAP improves task success for every VLA and WAM tested with the translator, with gains ranging from 10.3 to 53.3 percentage points. Our error analysis identifies inaccurate depth estimates, distorted gripper-object contact geometry, and incomplete appearance translation as recurring sources of failure. The current translator adds 7-9 seconds per policy query. Because WAP operates on the RGB observations that robot policies already use, a single translator serves different VLA and WAM architectures without policy-specific fine-tuning or additional action-labeled demonstrations. Together, these experiments demonstrate the feasibility of WAP's central idea and highlight observation rewriting as a promising direction for future research on extending learned robot skills to new visual environments.",
+   "added_at": "2026-12-03 15:58",
+   "arxiv_categories": [
+    "cs.AI"
+   ],
+   "authors": [
+    "Jianjie Fang",
+    "Ziyou Wang",
+    "Yichun Zheng",
+    "Zhaolu Wang",
+    "Rongze Tang",
+    "jiacheng xu",
+    "Xvyuan Liu",
+    "Chen Gao",
+    "Wei Wu",
+    "Xinlei Chen",
+    "Yong Li"
+   ],
+   "code_url": null,
+   "comment": "21 pages, 8 figures, 13 tables",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.03472",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.AI",
+   "project_url": null,
+   "published": "2026-12-02",
+   "scores": {},
+   "seed": false,
+   "title": "World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-02",
+   "version": "v1"
+  },
+  "2612.03948": {
+   "abstract": "Large-scale human motion datasets offer a scalable path toward general-purpose humanoid robots, but transferring human demonstrations to robot embodiments requires kinematic retargeting for locomotion, dexterous manipulation, and whole-body human-object interaction (HOI). Most existing methods address a single domain and face a trade-off between speed and physical fidelity: fast retargeters ignore contact and collision geometry, whereas contact-aware optimizers run at a few frames per second. We present Efficient and High-Fidelity Motion Retargeting (EMR), a unified kinematic retargeting framework that efficiently solves all three tasks on a CPU. To avoid costly online mesh collision queries, EMR precomputes lightweight geometric proxies to construct compact linearized constraints and prunes them to maintain a fixed computational budget. Across six datasets, two humanoids, and two dexterous hands, EMR runs 8-600x faster than contact-aware baselines on a single CPU thread, cuts foot-penetration frames by 2.5-9.5 percentage points to zero, and, for dexterous manipulation, improves penetration-gated contact rates by 18-30 percentage points over the best contact-agnostic baseline, providing substantially higher-quality references for robot policy learning. Project page: https://rcl-robotics.github.io/emr-project/",
+   "added_at": "2026-12-03 15:58",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Zuxing Lu",
+    "Jinyi Sun",
+    "Han Zhou",
+    "Changyin Sun",
+    "Xingxing Zuo"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.03948",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://rcl-robotics.github.io/emr-project/",
+   "published": "2026-12-02",
+   "scores": {},
+   "seed": false,
+   "title": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-02",
    "version": "v1"
   }
  }

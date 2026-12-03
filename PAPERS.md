@@ -2,16 +2,16 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-02 23:17 ｜ 共 1845 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-03 15:58 ｜ 共 1853 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
 ## 目录
 
 - [Sim（触觉仿真环境）](#sim) — 77 篇
-- [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 149 篇
+- [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 150 篇
 - [VTA（视觉-触觉-动作策略）](#vta) — 408 篇
-- [Other（其他触觉相关）](#other) — 1258 篇
+- [Other（其他触觉相关）](#other) — 1265 篇
 
 ## Sim
 
@@ -104,6 +104,7 @@
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
 | 2026-12-01 |  **TouchMem: Improving Embodied Coding Agents with Tactile Memory** | Jizhong Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.01109) |
+| 2026-12-01 | 🖐 **SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation** | Yangkun Zhu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.02556) |
 | 2026-11-29 |  **ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video** | Junli Ren et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.39194) · [Page](https://atlas-humanoid.github.io) |
 | 2026-11-27 |  **How Force Enters Matters: FiLM Conditioning for Behavior-Cloned VLA Policies** | Chanho Lee | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.36786) |
 | 2026-11-27 |  **MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation** | Wen Xiao et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.37034) |
@@ -674,6 +675,13 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-02 |  **Fingertip Contact Locations during Pickup of Spheres with Different Diameters** | Michiru Sobue et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.02982) |
+| 2026-12-02 | 🖐 **EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands** | Zuxing Lu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.03948) · [Page](https://rcl-robotics.github.io/emr-project/) |
+| 2026-12-02 | 🖐 **DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation** | Zhongjin Luo et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.03165) · [Page](https://dexunison.github.io/) |
+| 2026-12-02 | 🖐 **RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos** | Jiayi Wu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.03019) · [Page](https://jiayi-wu-leo.github.io/robotzero/) |
+| 2026-12-02 |  **World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution** | Jianjie Fang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.03472) |
+| 2026-12-02 |  **Situated Learning: Grounding Actions in Task Context** | Guochen Xu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.03264) · [Page](https://guochen-xv.github.io/walle-demo/) |
+| 2026-12-02 |  **Not Where You Think: Which Steps Matter to Robot Policies** | Haoyun Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.03212) · [Code](https://github.com/FlowerNeverFade/Not-Where-You-Think) · [Page](https://not-where-you-think.github.io/) |
 | 2026-12-01 | 🖐 **Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation** | Mohsen Kaboli | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.00636) |
 | 2026-12-01 | 🖐 **Bounded Reflexes Below the Policy: Robust Grasping with Less Motor Heat** | Zhaohui Yang et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.00981) |
 | 2026-12-01 | 🖐 **3D Manipulation Sketches Make Robot Data Generation Controllable** | Yangtao Chen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.01057) · [Page](https://research.beingbeyond.com/sketch) |
