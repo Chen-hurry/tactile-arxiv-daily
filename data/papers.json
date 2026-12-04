@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-03 15:58",
+ "last_update": "2026-12-04 02:29",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -50665,7 +50665,7 @@
     "Zhaojie Ju"
    ],
    "code_url": null,
-   "comment": "",
+   "comment": "Published in the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, PA, USA",
    "hand": true,
    "hidden": false,
    "id": "2607.03828",
@@ -50686,8 +50686,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-07-04",
-   "version": "v1"
+   "updated": "2026-12-03",
+   "version": "v2"
   },
   "2607.04234": {
    "abstract": "Deformable object manipulation poses challenges beyond task completion: successful execution must also maintain safe physical interaction, holding the object stably without slip or drop while avoiding excessive deformation. However, existing manipulation benchmarks are predominantly success-oriented and rarely evaluate whether a policy remains physically safe throughout execution. We present SoftVTBench, a safety-aware visuo-tactile benchmark for physically constrained deformable object manipulation. Built in Isaac Sim with finite-element-simulated deformable objects, SoftVTBench provides multi-view RGB observations, RGB tactile sensing with marker motion, proprioception, and language instructions, and defines four matched task suites over object type (deformable vs. rigid) and variation axis (object vs. spatial). It separately reports Goal Success and Safety Success; the latter additionally requires no drop and peak deformation below a calibrated object-specific threshold, measured from policy-hidden privileged Finite Element Method (FEM) states. We implement pi0.5-based baselines under this protocol. Experiments show that success-only evaluation substantially overstates policy performance, as a large fraction of goal-completing rollouts still violate physical safety. Furthermore, incorporating tactile sensing improves Safety Success (e.g., from 21.4% to 35.6% on object-centric deformable tasks) and reduces object deformation during execution, while maintaining comparable Goal Success. SoftVTBench provides a reproducible benchmark for studying visuo-tactile deformable manipulation under physical interaction constraints.",
@@ -50933,7 +50933,7 @@
     "Zhaojie Ju"
    ],
    "code_url": null,
-   "comment": "",
+   "comment": "Accepted to the 2026 IEEE International Conference on Robotics and Automation (ICRA), Vienna, Austria",
    "hand": true,
    "hidden": false,
    "id": "2607.05883",
@@ -50956,8 +50956,8 @@
    "topics": [
     "VTLA"
    ],
-   "updated": "2026-07-07",
-   "version": "v1"
+   "updated": "2026-12-03",
+   "version": "v2"
   },
   "2607.06323": {
    "abstract": "Real-world learning for dexterous hands remains brittle because high-dimensional hand actions amplify imitation errors and make reinforcement-learning exploration prone to contact-breaking motion. While combining imitation learning (IL) with online reinforcement learning (RL) can reduce manual supervision, unconstrained exploration in raw hand-action spaces is sample-inefficient and risky for physical hardware. We introduce a latent motion prior module (\\prior{}) that maps recent hand-action histories to a compact, history-conditioned latent prior and decodes continuous latent commands into executable high-dimensional hand targets. Built on this prior, \\method{} is a three-stage real-world dexterous learning framework: it pretrains \\prior{} from demonstrations, trains a visuomotor policy that predicts native arm commands and latent hand-action offsets, and improves the policy with online residual RL in the same latent hand-action space. This shared, decodable interface lets residual exploration make local corrections near demonstrated, contact-consistent hand motions rather than perturbing every finger joint independently. We evaluate \\method{} on four real-robot dexterous manipulation tasks against raw, linear, and discrete hand-action interfaces. Starting from small task-specific demonstration sets, \\method{} achieves a 56.25\\% average IL success rate and raises it to 98.75\\% after online RL, reaching 100\\% final success on three tasks and 95\\% on the remaining task.",
@@ -71525,7 +71525,7 @@
    "version": "v1"
   },
   "2611.10967": {
-   "abstract": "Dexterous manipulation with world action models (WAMs) relies on hand configuration and contact information, yet joint-state and whole-hand tactile observations may be partially or entirely missing. RGB images provide scene context and hand-object geometry but are insufficient to reliably recover these missing modalities. We further observe a correlation between hand state and tactile information. Motivated by this observation, we introduce BAT-WAM, a framework that bridges visual, joint-state, and tactile representations for WAMs. BAT-WAM learns separate codebooks and decoders for the tactile and action streams. An RGB-conditioned continuous latent bridge connects the two streams for bidirectional learning, while visual information serves as continuous context. Under the HTBench evaluation protocol, BAT-WAM reduces the root mean squared error (RMSE) of tactile reconstruction by 34.73% under fully masked conditions and 38.84% under partially masked conditions, relative to an image-conditioned HandTouch checkpoint. For future tactile prediction conditioned on target-time RGB and historical actions, it reduces mean RMSE by 85.56% relative to OpenWAM with HandTouch. Real-robot experiments further show that BAT-WAM consistently outperforms related WAM baselines in dexterous manipulation. Generalization experiments on unseen objects and scenes also demonstrate substantial improvements over baseline models. These findings support joint modeling of visual context, hand state, and touch as a representation approach for multimodal WAMs.",
+   "abstract": "Dexterous manipulation with world action models (WAMs) relies on hand configuration and contact information, yet joint-state and whole-hand tactile observations may be partially or entirely missing. RGB images provide scene context and hand-object geometry but are insufficient to reliably recover these missing modalities. We further observe a correlation between hand state and tactile information. Motivated by this observation, we introduce BAT-WAM, a framework that bridges visual, joint-state, and tactile representations for WAMs. BAT-WAM learns separate codebooks and decoders for the tactile and action streams. An RGB-conditioned continuous latent bridge connects the two streams for bidirectional learning, while visual information serves as continuous context. Under the HTBench evaluation protocol, BAT-WAM reduces the root mean squared error (RMSE) of tactile reconstruction by 34.39% under fully masked conditions and 38.84% under partially masked conditions, relative to an image-conditioned HandTouch checkpoint. For future tactile prediction conditioned on target-time RGB and historical actions, it reduces mean RMSE by 25.59% relative to OpenWAM with HandTouch. Real-robot experiments further show that BAT-WAM consistently outperforms related WAM baselines in dexterous manipulation. Generalization experiments on unseen objects and scenes also demonstrate substantial improvements over baseline models. These findings support joint modeling of visual context, hand state, and touch as a representation approach for multimodal WAMs.",
    "added_at": "2026-11-10 08:47",
    "arxiv_categories": [
     "cs.RO"
@@ -71537,8 +71537,7 @@
     "Yuxiang Gao",
     "Qi Song",
     "Yunlong Wang",
-    "Xiaosong Jia",
-    "Yu-Gang Jiang"
+    "Xiaosong Jia"
    ],
    "code_url": null,
    "comment": "",
@@ -71562,8 +71561,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-11-07",
-   "version": "v1"
+   "updated": "2026-12-03",
+   "version": "v2"
   },
   "2611.11317": {
    "abstract": "Spiking neural networks (SNNs) offer a path to energy-efficient sensing on Internet of Things (IoT) devices. The input encoder shapes that opportunity by changing the cues available for recognition and the work required to process them. We study these choices across wireless, inertial, surface electromyographic, and tactile sensing. For wireless activity recognition, interleaving reduces estimated energy for arithmetic in the network layers, latency from the prepared input window to returned scores, and energy on the graphics processing unit and system-on-chip (GPU/SoC) rail, compared with repeating the full window on Jetson AGX Orin. With the same input size at each SNN time step, repeating a compact input can yield higher mean development accuracy than interleaving. The inertial experiments show that higher accuracy can come at higher device cost. Direct input can also be faster and more accurate than an event encoder while using less energy on the measured rail, even when its estimated energy for arithmetic in the network layers is higher. Level crossings improve grasp recognition on a later day for previously observed users. In tactile slip detection, level crossings shift the balance between missed slips and false alarms, and checkpoint selection can reverse which input offers higher slip recall. We use these findings to outline how edge sensing systems can profile encoders against the signal structure, the errors that matter to the task, and the cost of the full inference pipeline.",
@@ -77330,6 +77329,166 @@
     "Other"
    ],
    "updated": "2026-12-02",
+   "version": "v1"
+  },
+  "2612.04687": {
+   "abstract": "Selective fruit harvesting is a multi-phase task that involves complex perception and motion. The picking process consists of three distinct stages, with different perception modalities for each. During approach the primary modality is visual, while establishing the grasp and the actual picking motion are driven by tactile/force feedback. We propose using learning from demonstration to teach a robot to pick apples with a gripper custom-designed for the task. Because the touch sensing modalities for the robot are different than human ones (air pressure and wrist force-torque) we use a puppeteering approach for collecting demonstrations. We collected over 374 kinesthetic demonstrations using a physical apple proxy that has similar physical characteristics to a real apple pick. We then train three Long Short Term Memory (LSTM) models to predict the End Effector (EEF) twist, one for each phase. The approach phase uses visual (in-hand camera plus time of flight) data, while the grasp and pick phase primarily use force-torque measured at the wrist. We trained the LSTM models on a subset of data, and evaluated the models on the remaining subset. The trained models were then tested by performing novel end-to-end pick sequences. In in-lab trials, we achieved success rates of 95%, 88%, and 97% for the approach, contact, and pick phases, respectively, and 83% for the full harvest cycle",
+   "added_at": "2026-12-04 02:29",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Alejandro Velasquez",
+    "Cindy Grimm",
+    "Joseph R. Davidson"
+   ],
+   "code_url": null,
+   "comment": "9 pages, 8 figures",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.04687",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-02",
+   "scores": {
+    "VTA": 13.8
+   },
+   "seed": false,
+   "title": "Learning from kinodynamic demonstrations for robotic selective fruit harvesting",
+   "topics": [
+    "VTA"
+   ],
+   "updated": "2026-12-02",
+   "version": "v1"
+  },
+  "2612.04796": {
+   "abstract": "Repair tasks differ fundamentally from robotic assembly, requiring fault localization, reverse dependency reasoning, and safe interaction with structurally degraded objects. While recent vision-language models have shown promise for high-level task reasoning, applying them to repair scenarios demands careful integration with perception, dependency modeling, and execution constraints. This paper presents Repair2Skill, a vision-language-action framework for robotic furniture repair that focuses on repair planning and simulation-based execution validation. The system detects damaged furniture components using a lightweight SSDLite-MobileNetV3 detector trained on procedurally generated synthetic damage data, constructs repair-oriented dependency graphs, and generates structured repair plans using a constrained large language model. Repair plans are restricted to a fixed action vocabulary and strict JSON schema to ensure deterministic parsing and feasibility. Generated plans are validated and visualized in a PyBullet simulation environment using kinematic action primitives, enabling interpretable verification of action ordering and dependency resolution without contact-rich physical manipulation. Experimental results demonstrate reliable part-damage association, achieving 76.8% mAP on real images, 100% valid repair plan generation under strict constraints, and stable simulation-based validation across diverse repair scenarios. These results suggest that lightweight, constrained vision-language pipelines can support autonomous repair planning in bounded domains and provide a foundation for future work on physically grounded robotic repair.",
+   "added_at": "2026-12-04 02:29",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Mukesh Mani Tripathi",
+    "Huang Xin",
+    "Qingqing Li"
+   ],
+   "code_url": null,
+   "comment": "9 pages, 8 figures, 5 tables. Published in the AAAI Spring Symposium Series (SSS 2026)",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.04796",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-03",
+   "scores": {},
+   "seed": false,
+   "title": "Repair2Skill: A Vision-Language-Action Framework for Robotic Furniture Repair",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-03",
+   "version": "v1"
+  },
+  "2612.04844": {
+   "abstract": "Learning coordinated and complementary visual-tactile representations is essential for robots to interact with the physical world. Existing multimodal self-supervised learning relies on inter-modal global information alignment or intra-modal semantic structures reconstruction. However, inherent spatial inconsistencies exist between visual and tactile images impede cross-modal semantic alignment, which remains under-explored in existing methods. To address this issue, we present Visual-Tactile masked AutoEncoder (ViTAE) by collaborating masked data modeling with a challenge pretext task, called cross-prompted context prediction. The task takes source modality to predict the target modality conditioned on contextual prompts in latent space, thereby enhancing implicit spatial interaction between vision and touch. ViTAE constructs an architecture with the encoder followed by parallel decoder and predictor branches. For masked data modeling, it extends uni-modal encoder-decoder to multimodal for reconstructing masked raw visual and tactile images. For cross-prompted context prediction, a predictor takes patch latent from the encoder, conditioned on learnable queries and contextual prompts, to predict patches latent of the target modality. Experimental results demonstrate that ViTAE achieves competitive performance on extensive visual-tactile downstream tasks.",
+   "added_at": "2026-12-04 02:29",
+   "arxiv_categories": [
+    "cs.CV"
+   ],
+   "authors": [
+    "Chen Guo",
+    "Ting Zhang",
+    "Aiping Huang",
+    "Yang Cao",
+    "Tiesong Zhao",
+    "Zheng-Jun Zha"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.04844",
+   "modality": "vision",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": [
+     "tactile images"
+    ]
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.CV",
+   "project_url": null,
+   "published": "2026-12-03",
+   "scores": {},
+   "seed": false,
+   "title": "ViTAE: Towards Bridging the Visual-Tactile Gap Through Cross-Prompted Context Prediction",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-03",
+   "version": "v1"
+  },
+  "2612.04906": {
+   "abstract": "Egocentric (EGO) data play a critical role in training robot foundation models. High-quality egocentric data for embodied foundation models can be substantially more useful when paired with accurate hand pose and contact information; such information is currently acquired primarily using sensing gloves. However, sensing gloves alter the visual appearance of the hand, degrading the performance of hand trackers designed for bare hands and thereby reducing hand-tracking accuracy. We present TachinPose-VET, an egocentric 3D hand tracking framework that fuses stereo vision with wrist-local electromagnetic sensing (EMF) and full-hand tactile signals from TachinGlove_Pro-E gloves under optical motion capture (MoCap) supervision. We evaluate four modality configurations on a dataset of 161 synchronized MoCap-supervised sessions using a session-disjoint split. Compared with the EgoHand-based stereo visual baseline, the full model reduces Procrustes-aligned mean per-joint position error (PA-MPJPE) by 27.47%, wrist-relative MPJPE (Rel-MPJPE) by 14.04%, and camera-space absolute MPJPE (Abs-MPJPE) by 4.63%. EMF observations account for most of the articulation improvement, while tactile signals provide additional gains when fused with EMF.",
+   "added_at": "2026-12-04 02:29",
+   "arxiv_categories": [
+    "cs.CV",
+    "cs.RO"
+   ],
+   "authors": [
+    "Baojun Guo",
+    "Yingtian Xu",
+    "Yi Liu",
+    "Liangsong Lu",
+    "Qing Zhu",
+    "Ziqi Zhang",
+    "Siyuan Wang",
+    "Yuan Yin",
+    "Jiancheng Lai"
+   ],
+   "code_url": null,
+   "comment": "10 pages, 6 figures",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.04906",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.CV",
+   "project_url": null,
+   "published": "2026-12-03",
+   "scores": {
+    "VTLA": 3.0
+   },
+   "seed": false,
+   "title": "TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-03",
    "version": "v1"
   }
  }
