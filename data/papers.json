@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-06 21:24",
+ "last_update": "2026-12-07 10:27",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -53235,6 +53235,43 @@
    "updated": "2026-11-17",
    "version": "v3"
   },
+  "2607.25049": {
+   "abstract": "Friction uncertainty changes the disturbance wrenches a robotic hand can resist, yet classical force-closure metrics evaluate grasp quality at a single deterministic friction coefficient and can thus miss grasps that fail under reduced contact friction. We present FIRMGrasp, a friction-aware grasp-quality margin evaluated at the lower-tail Conditional Value-at-Risk mean of a friction prior. A positive margin certifies force closure with at least the prescribed probability, carries an explicit reserve against downward friction perturbations, and links to a differentiable distributional margin under stated regularity conditions. Evaluations across grasp datasets and simulated shake and lift trials on primitive and household objects showed improved grasp ranking over nominal epsilon. In 51 simulated LEAP lifts, adverse-tail-certified grasps retained 70% at friction 0.2 versus 25% for grasps certified only at nominal friction. Across 40 physical lift-and-hold trials on the RealHand A7 arm and L6 hand, all acquired grasps retained the objects throughout the hold period. However, reducing surface friction with polytetrafluoroethylene (PTFE) wrapping produced in-hand slip on the grasp with the lowest risk-adjusted margin.",
+   "added_at": "2026-12-07 10:27",
+   "arxiv_categories": [
+    "cs.RO",
+    "math.OC"
+   ],
+   "authors": [
+    "Clinton Enwerem",
+    "John S. Baras",
+    "Calin Belta"
+   ],
+   "code_url": null,
+   "comment": "8 pages, 8 figures, 5 tables. This version adds physical RealHand A7-L6 hardware validation and updated grasp robustness analysis",
+   "hand": true,
+   "hidden": false,
+   "id": "2607.25049",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-07-27",
+   "scores": {},
+   "seed": false,
+   "title": "FIRMGrasp: A Friction-Informed Risk Margin for Robust Grasp Synthesis",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-03",
+   "version": "v3"
+  },
   "2607.25397": {
    "abstract": "Successfully automating dexterous, long-horizon bimanual manipulation requires frameworks capable of both high-level reasoning and fine-grained execution. Traditional task and motion planning (TAMP), while excellent at symbolic planning, is often brittle in contact-rich operations. Simultaneously, imitation learning (IL), while effective in manipulation tasks with visual feedback, is limited by its low capability in spatial generalization and multi-stage operation. To reconcile their complementary strengths and limitations, we propose DR-LfD (Decomposed and Reorganized Skills Learned from Demonstrations), a framework that integrates visuomotor policies into a TAMP-gated decision-making system. Based on contact relationships, DR-LfD decomposes human demonstrations into atomic skills, which are reproduced as visuomotor policies or object-centric primitives. The initiation, termination, and constraints of the visuomotor policies are carefully modeled and implemented in a TAMP-compatible form, enabling reorganization of skills learned from different sources. DR-LfD transforms the learning problem from one requiring exponential demonstration data over possible skill sequences to one whose demonstration burden scales with the number of distinct skill types, with limited data for each skill. Real-world and simulation benchmarks demonstrate data-efficient skill composition under unseen setups and physical constraints. On two DexMimicGen tasks, DR-LfD with 100 demonstrations outperforms diffusion-based imitation policies with 1000.",
    "added_at": "2026-09-15 17:42",
@@ -63383,7 +63420,7 @@
    "version": "v1"
   },
   "2609.39145": {
-   "abstract": "Unreliable visual inputs can harm task performance and cause potential physical safety risks for vision-language-action (VLA) models. We analyze how $π0.5$ and GR00T models act under input faults such as image blackouts and freezing. We find that blackout and freezing produce distinct physical failure modes even when task-success rates are similarly low: freezing causes more extreme joint behavior, whereas blackout after gripper closure can cause more object drops, most markedly without proprioception. Selective intervention studies reveal that proprioception (current robot state) partly compensates for the removed robot depictions and reduces non-target contact. However, it cannot sufficiently restore task success when wrist-view object information is removed, even when aided by the remaining scene view. We then evaluate two mitigation approaches: camera-blackout training and training-free replacement of faulty visual embeddings. Both improve task success in selected conditions, but can increase unintended contact or disturbance to surrounding objects. Real-robot trials further show that successful execution under camera faults can still involve unintended physical interactions. These findings motivate designing VLA policies that use the robot and object information still available under camera faults to limit hazardous motion.",
+   "abstract": "Unreliable visual inputs can harm task performance and cause potential physical safety risks for vision-language-action (VLA) models. We analyze how $π0.5$ and GR00T models act under input faults such as image blackouts and freezing. We find that blackout and freezing produce distinct physical failure modes even when task-success rates are similarly low: freezing causes more extreme joint behavior, whereas blackout after gripper closure can cause more object drops, most markedly without proprioception. Selective intervention studies reveal that proprioception (current robot state) partly compensates for the removed robot depictions and reduces non-target contact. However, it cannot sufficiently restore task success when wrist-view object information is removed, even when aided by the remaining scene view. We then evaluate camera-blackout training, alone and combined with freeze detection. Blackout training improves task success substantially under blackout but can increase unintended contact; adding freeze detection extends this task-success recovery to freezing and removes most of its extreme joint behavior. Real-robot trials further show that successful execution under camera faults can still involve unintended physical interactions. These findings motivate designing VLA policies that use the robot and object information still available under camera faults to limit hazardous motion.",
    "added_at": "2026-10-01 07:40",
    "arxiv_categories": [
     "cs.RO",
@@ -63417,8 +63454,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-09-30",
-   "version": "v1"
+   "updated": "2026-12-04",
+   "version": "v2"
   },
   "2609.39820": {
    "abstract": "Vision-language-action (VLA) models generalize broadly across robotic manipulation tasks, but complex environments require balancing task success with unintended contact. Runtime shields can correct individual actions, but they leave the underlying policy unchanged, so repeated disagreements may create a persistent policy-shield mismatch that blocks task progress. To address this challenge, we introduce FailBank, a four-stage self-evolving framework that converts runtime feedback into persistent policy improvement. During collection, a fixed CBF-based safety module serves as an observe-only teacher, producing counterfactual corrections while the policy remains in control. Outcome-aware admission then converts useful proposals into corrective targets and retains successful uncorrected actions as quiet anchors for guarded LoRA updates. We evaluate FailBank on the VLA-Arena benchmark across two difficulty levels and two VLA backbones. Compared with the base policies, FailBank improves the joint success-cost operating point. Across the two backbones, FailBank improves task success rate by 8.5 and 6.9 percentage points, while reducing policy-induced cumulative cost by 35.6\\% and 23.8\\%, respectively. Compared with runtime shielding, FailBank raises task success rate by 25.4 and 9.5 percentage points, while maintaining comparable policy-induced cumulative cost. These results show that runtime feedback can serve as persistent policy supervision rather than only as a temporary action constraint.",
@@ -72228,7 +72265,7 @@
    "version": "v1"
   },
   "2611.15981": {
-   "abstract": "Many manipulation tasks require separating adhered, embedded, contaminated, or mechanically constrained targets. We study this setting as removal manipulation, where progress depends on evolving contact states that are only partially observable from vision and kinematics. We introduce DexRemo, a three-finger robotic hand with high-force actuation, modular fingertips, and three-axis fingertip force sensing, together with a nine-scenario real-robot task suite spanning adhesive detachment, surface cleaning and self-cleaning, and occluded retrieval. To make multi-finger force observations easier to fuse, we express fingertip forces in a shared wrist-centered frame, giving force components consistent geometric meaning across fingers and time. Using an Action Chunking Transformer backbone, policies fuse multi-view vision, proprioception, fingertip pose, and force observations to predict closed-loop action chunks from demonstrations. Evaluation uses six core benchmark tasks for controlled fingertip-input and force-frame ablations, plus three extension scenarios for additional held-out coverage. Across these evaluations, the learned policies achieve consistent removal performance, and ablations show that wrist-frame forces, especially with fingertip pose, improve stability and generalization over local-frame force inputs and no-force baselines. Project website: https://dexremo.github.io",
+   "abstract": "Many manipulation tasks require separating adhered, embedded, contaminated, or mechanically constrained targets. We study this setting as removal manipulation, where progress depends on evolving contact states that are only partially observable from vision and kinematics. We introduce DexRemo, a three-finger robotic hand with high-force actuation, modular fingertips, and three-axis fingertip force sensing, together with a nine-scenario real-robot task suite spanning adhesive detachment, surface cleaning and self-cleaning, and occluded retrieval. To make multi-finger force observations easier to fuse, we express fingertip forces in a shared wrist-centered frame, giving force components consistent geometric meaning across fingers and time. Using an Action Chunking Transformer backbone, policies fuse multi-view vision, proprioception, fingertip pose, and force observations to predict closed-loop action chunks from demonstrations. Evaluation uses six core benchmark tasks for controlled fingertip-input and force-frame ablations, plus three extension scenarios for additional held-out coverage. Across the six core tasks, policies using fingertip pose achieved a pooled success rate of 83% with wrist-frame forces, 55% with local-frame forces, and 44% without force input. Project website: https://dexremo.github.io.",
    "added_at": "2026-11-13 08:40",
    "arxiv_categories": [
     "cs.RO",
@@ -72245,7 +72282,7 @@
     "Jihong Zhu"
    ],
    "code_url": null,
-   "comment": "Accepted for publication in IEEE Transactions on Robotics (T-RO), 2026. Project website: https://dexremo.github.io",
+   "comment": "Published in IEEE Transactions on Robotics (T-RO), 2026",
    "hand": true,
    "hidden": false,
    "id": "2611.15981",
@@ -72268,8 +72305,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-11-11",
-   "version": "v1"
+   "updated": "2026-12-03",
+   "version": "v2"
   },
   "2611.17619": {
    "abstract": "Human demonstrations are becoming the main source of data for dexterous manipulation, and real-to-sim-to-real pipelines multiply each demonstration in simulation. These pipelines rebuild the interaction from vision, which recovers how the hand moves. Which fingers touch, when, and how hard remain unobserved, because a hand pose shows where each finger stops on the surface rather than how far it is driven to close. This gap is a force gap: on held-out recordings, a hand policy that imitates the observed pose grips with 0.31x the recorded force, and a policy trained on physics replays of vision-tracked poses grips with 1.55x. TouchTwin closes the gap with measured human touch. Each selected TouchScale recording, captured with head and wrist RGB-D cameras and an 880-taxel glove, is rebuilt in MuJoCo. Coding agents write the objects as physics-tested programs, and a per-subject tactile hand replays the interaction with the recorded touch setting the contact and the closing force of each finger. In simulation, a policy trained on touch-grounded replays grips at 0.99x the recorded force and succeeds in 20/20 trials on held-out recordings and 35/36 unseen perturbations; a contact predictor trained on them misses 13% of real contact frames, against 32% for vision-based replays. Each replay also seeds perturbed demonstrations with simulated contact and force labels, rendered as realistic video in new views and scenes.",
@@ -73718,8 +73755,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-11-23",
-   "version": "v2"
+   "updated": "2026-12-03",
+   "version": "v3"
   },
   "2611.27338": {
    "abstract": "Given a pretrained general latent-conditioned whole-body humanoid controller, say a behavioral foundation model (BFM), how can we elicit complex and contact-rich out-of-distribution behaviors? Raw joint-action exploration enables direct, task-specific adjustments but can disrupt coordination learned by the pretrained controller, whereas latent exploration retains that coordination but is difficult to steer toward desired physical effects. To combine the complementary strengths of these exploration spaces, we propose Latent Jacobian Steer (LJS), which couples sampling in direct joint-action space with the semantics of the learned frozen controller's input latent space. For a task specified through desired physical effects, we sample task-relevant joint-action perturbations and map them through a damped local inverse of the policy Jacobian to obtain candidate latent ($z$) commands. These commands are executed through the frozen pretrained policy, while exploration is directed toward the physical outcomes required by the new task. Candidate outcomes are evaluated in simulation and composed into latent-command sequences that accomplish the task. Ablations show that neither action-space nor latent-space exploration alone provides the same capability as their coupling. Across diverse out-of-distribution tasks, simulation-based searching using this method produces contact-rich behaviors, including hurdling, manipulating articulated objects, and opening doors through non-prehensile contact. Over ten seeds, LJS completes more of each humanoid task than when searching in either space alone. Beyond humanoids, it also steers a goal-conditioned dexterous hand policy through four assembly tasks better than searching in goal space directly.",
@@ -77697,8 +77734,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-03",
-   "version": "v1"
+   "updated": "2026-12-04",
+   "version": "v2"
   },
   "2612.05756": {
    "abstract": "Human-in-the-loop (HIL) reinforcement learning is promising for robotic manipulation, but applying it to dexterous hands remains difficult due to high-dimensional hand control and limited contact-state observability. We propose DexTacHIL-RL, a real-world visuo-tactile HIL-RL framework that represents task-relevant dexterity as progress along a task-specific path of semantic 16-DoF hand configurations. The path is constructed from a small set of key hand states collected through hand-over-hand teaching, allowing both the human operator and the policy to control dexterous motion through a shared one-dimensional progress coordinate. Fingertip tactile sensing provides direct contact information to complement vision and improve learning reliability in contact-rich tasks. Across four real-world contact-rich tasks, DexTacHIL-RL outperforms offline and interactive imitation-learning baselines. Tactile feedback increases average success from 43% to 90% and reduces training time by 26% versus vision only. A controlled user study further shows higher task completion and improved usability, targeting, and fine adjustment with lower physical workload than direct dexterous teleoperation.",
@@ -77866,6 +77903,386 @@
     "Other"
    ],
    "updated": "2026-12-03",
+   "version": "v1"
+  },
+  "2612.06487": {
+   "abstract": "Dexterous manipulation with multi-fingered robotic hands depends on the precise control of contact forces. For torque-controlled hands, achieving the necessary reliability and, especially for learning in simulation, successful sim-to-real transfer relies heavily on accurately calibrated torque sensing. Conventional calibration methodologies, however, are notoriously tedious, often demanding specialized external measurement hardware and partial system disassembly. This paper introduces a novel, autonomous approach that calibrates a complete multi-fingered hand in situ within minutes, simply through pairwise fingertip contacts in multiple configurations. Adding a single external reference measurement then even allows correct metric scaling. The proposed framework exploits the fact that a low-dimensional contact wrench induces a self-consistency constraint on the joint torques of the involved fingers, completely bypassing the need to know the wrench's actual value. Building on this, we present a thorough Bayesian formulation that accounts for sensor and contact-model uncertainty, integrates optional external measurements, and conduct a comprehensive observability analysis. In experiments with the DLR Hand II, our automated procedure achieves a precision on par with the manual benchmark (which requires disassembling the hand) resulting in a force error of only 0.39 N at the fingertip.",
+   "added_at": "2026-12-07 10:27",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Leon Sievers",
+    "Berthold Bäuml"
+   ],
+   "code_url": null,
+   "comment": "Website: https://aidx-lab.org/2026-humanoids-contact/",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.06487",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "joint torque"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://aidx-lab.org/2026-humanoids-contact/",
+   "published": "2026-12-03",
+   "scores": {},
+   "seed": false,
+   "title": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-03",
+   "version": "v1"
+  },
+  "2612.06802": {
+   "abstract": "Flow-matching Vision-Language-Action (VLA) models largely address 3D grounding, fast denoising, and execution cadence in isolation: external 3D modules add latency and complicate short post-training, while few-step denoising hits a Vision-Language Model (VLM) prefill bottleneck under fixed horizons. We propose GRACE-VLA, a unified geometric guidance framework in which a single observation-only 20-step forward-kinematics anchor--learned in 3,000 frozen-VLM steps without depth encoders or flow distillation--jointly guides high-precision contact manipulation, few-step flow generation, and adaptive execution. Injected via a zero-initialized additive residual, this 3D anchor sharpens contact precision and guides few-step denoising from the first Euler step; at inference, a lightweight CPU HorizonRouterMLP reuses the same anchor with the step-1 Euler draft to shorten horizons near contact and lengthen them in free space. Across SmolVLA and $π_{0.5}$, GRACE-VLA ranks first in overall success among five baselines on $π_{0.5}$ RoboMimic with negligible head overhead and improves four-seed Square success by +5.25 pp. On ToolHang's 1.25 mm per-side clearance, zero-shot LIBERO-calibrated HorizonRouterMLP sustains +13.50 pp over fixed $h=10$ across four SmolVLA seeds while cutting VLM calls by over a third, and on default-seed Clean LIBERO $π_{0.5}$ reaches 5.52x speedup and 211.1 Hz amortized throughput at 98.25% success rate (100% on LIBERO-Long) on a single RTX 4090.",
+   "added_at": "2026-12-07 10:27",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "authors": [
+    "Zhuolun Zhong",
+    "Yaolin Wang",
+    "Fengyuan Zuo",
+    "Minquan Zhang",
+    "Runchen Lin",
+    "Qixiang Jiang",
+    "Hao Li"
+   ],
+   "code_url": null,
+   "comment": "17 pages, 7 figures, 12 tables",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.06802",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-04",
+   "scores": {},
+   "seed": false,
+   "title": "GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-04",
+   "version": "v1"
+  },
+  "2612.06860": {
+   "abstract": "Open-ended applications involve tasks and scenarios that cannot be exhaustively specified in advance. Robots must therefore autonomously formulate and jointly execute new motion requirements. Existing vision-language-action (VLA) and world-action models (WAMs) struggle to generalize to motions beyond their training distributions. Robot-Use Agents (RUAs) leveraging vision-language models (VLMs) expand robots' ability to formulate and execute motions. However, their interfaces rely on predefined skills, programmatic control, or specific motion representations, limiting unified specification of objectives and constraints across controlled entities and physical quantities, and continuous adjustment during execution. We propose SpecMotion, an open-ended motion control framework built around parameterized motion specifications (PMS), extending foundation-model generalization to motion control. PMS uses a six-dimensional structure to specify and combine fine-grained behaviors. The unified motion solver coordinates specifications through a common evaluation interface and receding-horizon optimization. Hierarchical motion refinement (HMR) uses per-specification execution residuals to adjust internal solver targets through rule-based compensation and triggers VLM-based reconstruction of specifications and their temporal organization when local adjustments cease to improve execution. Experiments show that SpecMotion enables VLMs to autonomously specify and execute complex control objectives in a zero-shot setting, achieving a goal success rate 43 percentage points higher than the strongest baseline in complex open-ended tasks and demonstrating strong cross-task and cross-scene adaptability on public manipulation benchmarks. Real-robot experiments validate fine-grained contact manipulation, multi-part coordinated control, and support for newly introduced constraints during execution.",
+   "added_at": "2026-12-07 10:27",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Banghai Zhang",
+    "Borui Xu",
+    "Wenyuan Shao",
+    "Xiaoyu Ma",
+    "Hantao Mei",
+    "Lianyu Hu",
+    "Zhanxi Wang",
+    "Yang Liu"
+   ],
+   "code_url": null,
+   "comment": "20 pages, 4 figures, 6 tables",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.06860",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-04",
+   "scores": {},
+   "seed": false,
+   "title": "SpecMotion: Toward Open-Ended Robot Motion Control",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-04",
+   "version": "v1"
+  },
+  "2612.07347": {
+   "abstract": "3D kinematic retargeting transfers human hand motion across robot embodiments, yet tactile signals remain tied to the recording glove. Differences in sensing principles, taxel layouts, and surface coverage make transferring touch from gloves to robot hands difficult. We present TouchHub, a plug-and-play framework that maps human glove touch directly to a robot hand's native taxels without paired contacts or retraining. TouchHub separates hand geometry from sensor response. It registers sensor layouts on a shared MANO surface to localize contacts, uses a self-supervised within-sensor transformer to sharpen contact footprints, and aligns response scales with a monotone calibrator. Using only 3D layouts and unlabeled touch recordings, the frozen model transfers touch across previously unseen, heterogeneous skins, recovering sharp sub-finger contacts while suppressing cross-finger spillover. Across hands with different sensing principles and taxel layouts, retargeted human touch improves closed-loop manipulation even with few robot demonstrations.",
+   "added_at": "2026-12-07 10:27",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "authors": [
+    "Junhao Gong",
+    "Jiawei Lin",
+    "Chenze Yu",
+    "Chuqiao Lyu",
+    "Xiaojun Liang",
+    "Wenbo Ding"
+   ],
+   "code_url": null,
+   "comment": "16 pages, 10 figures. Project page: https://touchhub2027.github.io/",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.07347",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "taxel",
+     "taxels"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://touchhub2027.github.io/",
+   "published": "2026-12-04",
+   "scores": {
+    "VTA": 2.5
+   },
+   "seed": false,
+   "title": "TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-04",
+   "version": "v1"
+  },
+  "2612.07365": {
+   "abstract": "Reliable hand-object contact labels are essential for understanding contact-rich interactions, yet individual modalities are limited by visibility, sensor coverage, and geometric errors. We introduce MT-HOI, a benchmark jointly collecting time-aligned egocentric visual, bimanual tactile, and optical motion capture (mocap) data. MT-HOI comprises approximately 100 hours and 43 million frames across 1,800 episodes, 454 tasks, and 219 objects. Human annotators integrate multimodal evidence to provide frame-level contact ground truth per hand-object pair. The dataset associates annotations with object names and interaction types, covers successful manipulation and simulated failures, and provides event-level semantic annotations. The synchronized observations and annotations support applications including hand-pose estimation and evaluation against mocap-based references, hand-object contact detection, visual-tactile learning and pressure prediction, and manipulation-failure analysis. Data collection is ongoing, and the dataset continues to expand.",
+   "added_at": "2026-12-07 10:27",
+   "arxiv_categories": [
+    "cs.CV",
+    "cs.RO"
+   ],
+   "authors": [
+    "Weijin Lv",
+    "Chaozheng Guo",
+    "Guodong Wang",
+    "Yuqi Jiang",
+    "Yunlong Zhang",
+    "Siyou Tang",
+    "Xichen Zhang",
+    "Huilin Li",
+    "Zhe Xin",
+    "Jiacheng Liu",
+    "Shilong Jin",
+    "Xiangyi Zheng",
+    "You Sun",
+    "Mengxin Pei",
+    "Li Zeng",
+    "Jialun Zhang",
+    "Xinmin Liu",
+    "Junjie Liu",
+    "Yinian Mao"
+   ],
+   "code_url": null,
+   "comment": "15 pages, 9 figures, 2 tables",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.07365",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.CV",
+   "project_url": null,
+   "published": "2026-12-04",
+   "scores": {},
+   "seed": false,
+   "title": "MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-04",
+   "version": "v1"
+  },
+  "2612.07380": {
+   "abstract": "Extended Reality (XR) aims to create digital environments that can be experienced visually, auditorily, and physically through touch. Although prior haptics research has demonstrated techniques for reproducing individual physical properties, current approaches remain difficult to scale to large XR scenes containing many objects with diverse physical characteristics. Capturing real-world haptic properties typically requires specialized instruments, assigning feedback to many virtual objects involves substantial manual effort, and rendering diverse sensations often relies on bulky or limited-purpose hardware. Consequently, XR haptics is often restricted to isolated objects and a narrow range of sensations. In this dissertation, I identify the challenges of scaling XR haptics to support scene-wide, haptically rich experiences and investigate a unified approach to measuring physical properties, generating haptic content, and rendering tactile sensations. I develop techniques that capture object compliance, a fundamental physical property that is difficult to measure in everyday environments, through natural interactions using lightweight wearable sensing, automatically generate scene-wide vibrotactile feedback by combining semantic reasoning with physics-inspired simulation, and expand the capabilities of thin, unobtrusive electrotactile interfaces to support high-resolution compliance and grasping cues. User studies and system evaluations demonstrate the feasibility of these approaches for capturing real-world physical properties, automatically generating contextually and physically appropriate feedback, and rendering high-resolution tactile cues. Overall, this dissertation establishes a foundational pipeline for scalable XR haptics and advances haptics from a niche modality toward a scalable, pervasive layer of the XR ecosystem.",
+   "added_at": "2026-12-07 10:27",
+   "arxiv_categories": [
+    "cs.HC"
+   ],
+   "authors": [
+    "Arata Jingu"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.07380",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.HC",
+   "project_url": null,
+   "published": "2026-12-04",
+   "scores": {},
+   "seed": false,
+   "title": "Towards Scalable XR Haptics: Measuring, Generating, and Rendering Rich Physical Properties Across Diverse Objects",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-04",
+   "version": "v1"
+  },
+  "2612.07406": {
+   "abstract": "Advances in tactile sensing allow robots to estimate normal and shear forces at the fingertips and detect incipient slip during grasping. For fabric recognition, sensing both the fine relief of yarn crossings and loops and their spacing along a scan path remains challenging. We propose a cilia-inspired magnetic tactile sensor that probes fabric texture through active sliding. As the sidewall of a compliant cilium slides over the fabric, the cilium bends and displaces an embedded permanent magnet. A Hall sensor at the base records the resulting changes in the three-axis magnetic field. Our classifier, CERA-Net, uses a learned gate to combine local waveform features from causal temporal convolutions with context from a recurrent encoder. We collected 2,200 robotic scans from 25 fabric specimens, one per class. Using one magnetic field component, CERA-Net achieved 96.82% accuracy on 440 held-out full scans. In offline replay, an early-decision rule reduced mean observation time by 62.3%, from 14.71 to 5.55 s, with 93.86% overall accuracy. These results show that a single sliding cilium provides enough information to distinguish the tested fabrics before the end of most scans.",
+   "added_at": "2026-12-07 10:27",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Yu Sum Chen",
+    "Yanguang Chen",
+    "Chunyu Liu",
+    "Shuohan Chen",
+    "Ruihan Huang",
+    "Hao Ren",
+    "Yajing Shen"
+   ],
+   "code_url": null,
+   "comment": "6 pages, 7 figures, 1 table",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.07406",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "magnetic tactile"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-04",
+   "scores": {},
+   "seed": false,
+   "title": "Robotic Texture Recognition via Active Sliding with a Cilia-Inspired Magnetic Tactile Sensor",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-04",
+   "version": "v1"
+  },
+  "2612.07450": {
+   "abstract": "Vision-language-action (VLA) models provide general-purpose capabilities for robotic manipulation. However, adapting them to downstream sensory configurations does not always benefit from richer inputs: single-view observations can outperform multi-view fusion, while introducing modalities scarce or absent during pretraining, such as tactile sensing, can reduce performance. These results suggest that uniformly processing all sensory tokens may be suboptimal because their relevance to action generation varies across task stages. To address this issue, we propose \\ourmethod (\\textbf{A}ction-Relevant \\textbf{M}ultimodal \\textbf{T}oken Routing via \\textbf{E}xpert \\textbf{C}hoice), a mixture-of-experts framework in which an always-on Shared Expert processes the complete multimodal sequence and an \\emph{Expert-Choice Token Router} selects a subset of tokens for additional expert processing. We further introduce \\emph{Temporal Motion-Saliency Guidance}, which uses temporal motion information to guide ECTR toward motion-salient tokens. % experiments result Experiments on long-horizon and visuo-tactile simulation benchmarks, as well as real-world tasks with a humanoid robot, show that \\ourmethod improves manipulation performance over baseline methods and makes more effective use of tactile sensing in contact-rich manipulation.",
+   "added_at": "2026-12-07 10:27",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Shichao Fan",
+    "Kun Wu",
+    "Zhuo Zhou",
+    "Wenxi Huang",
+    "Ensong Liu",
+    "Xinhua Wang",
+    "Chengshi Shi",
+    "Hongxi Yan",
+    "Yifei Li",
+    "Xiang Cheng",
+    "Zhengping Che",
+    "Qingjie Liu",
+    "Min Wan"
+   ],
+   "code_url": null,
+   "comment": "Accepted to AAAI 2027. Includes supplementary material",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.07450",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-04",
+   "scores": {
+    "Sim": 6.2,
+    "VTLA": 9.5
+   },
+   "seed": false,
+   "title": "AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models",
+   "topics": [
+    "VTLA",
+    "Sim"
+   ],
+   "updated": "2026-12-04",
+   "version": "v1"
+  },
+  "2612.07741": {
+   "abstract": "Transferring human manipulation demonstrations across robot embodiments offers a scalable alternative to collecting robot-specific demonstrations, but differences in contact geometry and actuation make such transfer challenging. We present MorphMPC, a morphology-aware framework that formulates adaptive contact assignment and differentiable contact model predictive control as a bilevel optimization problem. The outer level selects human-to-robot correspondences of contact sites based on closed-loop manipulation performance, while the inner level optimizes robot controls through differentiable contact dynamics. The same contact-implicit MPC formulation supports closed-loop execution on hardware without requiring a simulation-trained policy to be transferred or adapted. We evaluate MorphMPC on 12 simulated manipulation tasks across a four-finger dexterous hand, reduced-finger configurations, and a parallel-jaw gripper. The results show improved task success and tracking accuracy through adaptive contact assignment, particularly when fewer robot fingers are available. Average per-demonstration retargeting time yields an approximately 85x speedup over the RL-based pipeline. Physical experiments achieve 82.5% task success, compared with 47.5% for a fixed-correspondence sampling-based baseline. These results demonstrate the potential to scale human demonstration reuse across robot morphologies within a shared contact-aware control framework.",
+   "added_at": "2026-12-07 10:27",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Chenchang Li",
+    "Wanxin Jin",
+    "Haoyong Yu"
+   ],
+   "code_url": null,
+   "comment": "16 pages, 9 figures",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.07741",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-04",
+   "scores": {},
+   "seed": false,
+   "title": "MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-04",
    "version": "v1"
   }
  }
