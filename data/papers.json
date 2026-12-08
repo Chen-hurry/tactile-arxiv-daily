@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-07 10:27",
+ "last_update": "2026-12-08 03:05",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -76929,7 +76929,7 @@
    "version": "v1"
   },
   "2612.01632": {
-   "abstract": "Useful demonstrations for humanoid learning span diverse scenes and tasks, satisfy physical constraints, and carry dense per-frame annotations. Human videos are a scalable source, typically used by reconstructing and retargeting human and object motion. However, monocular reconstruction errors often leave the robot penetrating surfaces or losing contact, and the problem becomes ill-posed in egocentric views where most of the body is out of sight. We argue that human video is most valuable for what happens (scene, objects, and actions) rather than how pixels move. We present ReEnact, a data engine that re-enacts human videos at the task level instead of reconstructing them. From a first- or third-person video, a coding agent writes a task specification that a physics-aligned compiler synthesizes and repairs into verified whole-body dexterous motion before rendering. Rendering synchronized multi-view images and multimodal annotations from this single motion ensures exact image-label alignment in simulation. Each demonstration is diversified at two label-preserving levels: re-verified specification edits vary objects, layouts, and timing, while depth-conditioned sim-to-real transfer varies visual appearance. Using RGB alone without 3D scene or object priors, ReEnact produces physically feasible demonstrations across household tasks where 4D reconstruction fails, and supports closed-loop humanoid VLA post-training across unseen scenes without teleoperation.",
+   "abstract": "Useful demonstrations for humanoid learning span diverse scenes and tasks, satisfy physical constraints, and carry dense per-frame annotations. Human videos are a scalable source, typically used by reconstructing and retargeting human and object motion. However, monocular reconstruction errors often leave the robot penetrating surfaces or losing contact, and the problem becomes ill-posed in egocentric views where most of the body is out of sight. We argue that human video is most valuable for what happens (scene, objects, and actions) rather than how pixels move. We present ReEnact, a data engine that re-enacts human videos at the task level instead of reconstructing them. From a first- or third-person video, a coding agent writes a task specification that a physics-aligned compiler synthesizes and repairs into verified whole-body dexterous motion before rendering. Rendering synchronized multi-view images and multimodal annotations from this single motion ensures exact image-label alignment in simulation. Each demonstration is diversified at two label-preserving levels: re-verified specification edits vary objects, layouts, and timing, while depth-conditioned sim-to-real transfer varies visual appearance. Using RGB alone without 3D scene or object priors, ReEnact produces physically feasible demonstrations across household tasks where 4D reconstruction fails, and supports closed-loop humanoid VLA post-training across unseen scenes without teleoperation. Project website: https://bigdraw.github.io/ReEnact/",
    "added_at": "2026-12-02 11:54",
    "arxiv_categories": [
     "cs.RO"
@@ -76961,7 +76961,7 @@
    "paxini": false,
    "pinned": false,
    "primary_category": "cs.RO",
-   "project_url": null,
+   "project_url": "https://bigdraw.github.io/ReEnact/",
    "published": "2026-12-01",
    "scores": {},
    "seed": false,
@@ -76969,8 +76969,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-03",
-   "version": "v2"
+   "updated": "2026-12-05",
+   "version": "v3"
   },
   "2612.02194": {
    "abstract": "Dexterous retargeting requires robot hands to reproduce human manipulation despite differences in hand morphology and contact geometry. Kinematic mappings provide robot commands, but preserving the demonstrated object motion often requires further optimization for each trajectory. We present ReDexT, a shared residual policy that adjusts these commands using the execution state and reference motion. Our training combines control augmentation with broader motion coverage to improve generalization to new trajectories. We first perturb successful optimized control sequences while retaining their motion targets, then expand training to additional trajectories using inverse-kinematics commands. On 256 benchmark cases in single-hand simulation, ReDexT achieves 56.12% zero-shot success, compared with 51.72% for ManipTrans and 49.87% for SPIDER. Adapting one policy on the evaluated targets raises success to 81.38% after 10k updates. Single-trajectory adaptation raises unseen-object success from 28.25% to 60.45% in 7.3 minutes per trajectory on average. Ablations identify control augmentation and motion coverage as the main contributors to zero-shot performance. Separately trained policies extend the procedure to four additional robot hands. Project page: https://aim-uofa.github.io/ReDexT/.",
@@ -77298,7 +77298,7 @@
     "Yichun Zheng",
     "Zhaolu Wang",
     "Rongze Tang",
-    "jiacheng xu",
+    "Jiacheng Xu",
     "Xvyuan Liu",
     "Chen Gao",
     "Wei Wu",
@@ -77327,8 +77327,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-03",
-   "version": "v2"
+   "updated": "2026-12-05",
+   "version": "v3"
   },
   "2612.03948": {
    "abstract": "Large-scale human motion datasets offer a scalable path toward general-purpose humanoid robots, but transferring human demonstrations to robot embodiments requires kinematic retargeting for locomotion, dexterous manipulation, and whole-body human-object interaction (HOI). Most existing methods address a single domain and face a trade-off between speed and physical fidelity: fast retargeters ignore contact and collision geometry, whereas contact-aware optimizers run at a few frames per second. We present Efficient and High-Fidelity Motion Retargeting (EMR), a unified kinematic retargeting framework that efficiently solves all three tasks on a CPU. To avoid costly online mesh collision queries, EMR precomputes lightweight geometric proxies to construct compact linearized constraints and prunes them to maintain a fixed computational budget. Across six datasets, two humanoids, and two dexterous hands, EMR runs 8-600x faster than contact-aware baselines on a single CPU thread, cuts foot-penetration frames by 2.5-9.5 percentage points to zero, and, for dexterous manipulation, improves penetration-gated contact rates by 18-30 percentage points over the best contact-agnostic baseline, providing substantially higher-quality references for robot policy learning. Project page: https://rcl-robotics.github.io/emr-project/",
@@ -78283,6 +78283,177 @@
     "Other"
    ],
    "updated": "2026-12-04",
+   "version": "v1"
+  },
+  "2612.08621": {
+   "abstract": "An attacker who alters the weights, the instruction, or the camera images of a vision-language-action (VLA) policy can make the robot drop an object, push with excessive force, or move at excessive speed. The owner cannot certify these components before deployment and must stop the harms at run time. Existing runtime defenses monitor the policy's inputs, internal states, or outputs, all of which such an attacker also influences. We ask whether the robot's own telemetry, which the attacker can change only by moving the robot, suffices to detect these harms in time to prevent them. We propose DETOX, which reads only this telemetry, scores each step against clean steps of the same physical context, and holds the robot when it raises an alarm. We fit it on clean runs and simulated physical faults and calibrate it on clean runs, without attack data. Under a backdoor and an instruction attack in simulation, DETOX alarmed before the onset of 99% of 391 abrupt releases, forceful contacts, and overspeeds, and its hold prevented 93%. Physical context raised the prevented backdoor-triggered releases from 10 to 37 of 63. DETOX alarmed in 0.56% of valid harm-free clean episodes and in 19.8% of all clean episodes, mostly in scenes where an object moved at initialization. On a UR5e arm with a capped opening speed, the online hold kept the grasp in 9 of 10 backdoor-triggered opening commands.",
+   "added_at": "2026-12-08 03:05",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.CR",
+    "cs.LG"
+   ],
+   "authors": [
+    "Sangho Yun",
+    "Minsoo Kim",
+    "Hwanjo Yu"
+   ],
+   "code_url": null,
+   "comment": "6 pages, 2 figures, 2 tables",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.08621",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-05",
+   "scores": {
+    "VTLA": 9.5
+   },
+   "seed": false,
+   "title": "DETOX: Runtime Defense for Vision-Language-Action Models under Attack",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-12-05",
+   "version": "v1"
+  },
+  "2612.08995": {
+   "abstract": "Reliable robot manipulation requires policies to convert visual observations and language instructions into closed-loop actions in dynamic scenes and during object interactions. World Action Models (WAMs) address this challenge by coupling action generation with representations of future world observations. However, such predictive computation can be expensive to repeat throughout a rollout, and its utility may vary across execution stages. Specifically, free-space motion can often be handled by action generation alone, while key intervals involving contact or fine-grained interaction may benefit from explicitly computed future information. We investigate whether this uneven demand for predictive computation can be exploited to achieve a more favorable trade-off between task success and inference cost. We introduce KIWI (Key-Interval World Imagination), a robot policy that decides whether to use world imagination for each action chunk prediction. When enabled, the policy predicts future world representations and uses their keys and values to guide action generation. Otherwise, it skips future prediction and follows a direct-action path to reduce inference cost. On RoboTwin 2.0, KIWI reaches 68.20% average success without additional embodied robot-action pretraining, matching always-on world conditioning of the same checkpoint (67.23%) while reducing the additional latency by 55.0%. KIWI also remains effective for dexterous manipulation on DexJoCo and real-world DexHoldem. More details can be found at our project page: https://baizey.rvosuke.com/kiwi/",
+   "added_at": "2026-12-08 03:05",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "authors": [
+    "Zeyang Bai",
+    "Kaichen Zhou",
+    "Xinhai Chang",
+    "Feng Chen",
+    "Nan Huang",
+    "Mengyu Wang",
+    "Fangneng Zhan"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.08995",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://baizey.rvosuke.com/kiwi/",
+   "published": "2026-12-05",
+   "scores": {},
+   "seed": false,
+   "title": "KIWI: An Adaptive Robot Policy with Key-Interval World Imagination",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-05",
+   "version": "v1"
+  },
+  "2612.09116": {
+   "abstract": "Contact-rich manipulation entails the co-evolution of visual scene changes, local contact evolution, and continuous action execution within a high-dimensional Interaction Evolution Space (IES). However, existing Vision-Tactile-Language-Action (VTLA) policies rely on reactive action prediction from instantaneous observations, suffering from two critical limitations during rapid contact transitions: (1) lack of future contact anticipation to prevent trajectory drift before reactive feedback arrives, (2) absence of historical contact dynamics to disambiguate ongoing force trends from a single static tactile frame. Inspired by human sensorimotor integration, we propose EvoTac-VLA to model action generation within a unified IES. Specifically, we design the Predictive Action Expert, which embeds learnable tactile and visual foresight tokens inside the Action Expert, allowing denoising action tokens to unidirectionally read out future interaction representations under an asymmetric attention mask. To further ground action generation in historical contact dynamics, we introduce a dedicated Tac-Dynamics Understanding Expert that encodes short-term tactile history under 3D force and force-variation supervision to capture contact evolution trends. Extensive simulation and real-world evaluations demonstrate the superiority of EvoTac-VLA, which achieves average success rates of 83.50% on UniVTAC, 70.16% on OpenViTac, and 77.3% across five real-world manipulation tasks, outperforming FTP-1 by 16.83, 9.50, and 25.3 percentage points.",
+   "added_at": "2026-12-08 03:05",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "authors": [
+    "Leyang Wang",
+    "Yi Wang",
+    "Jiahang Bai",
+    "Zixuan Huang",
+    "Peili Ma",
+    "Yongda Chen",
+    "Zhihua Hua",
+    "Ruitao Zhang",
+    "Ze Chen",
+    "Erjin Zhou",
+    "Jikai Wang"
+   ],
+   "code_url": null,
+   "comment": "Project page: https://diopwang.github.io/EvoTac-VLA/",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.09116",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "3d force"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://diopwang.github.io/EvoTac-VLA/",
+   "published": "2026-12-05",
+   "scores": {
+    "VTLA": 23.2
+   },
+   "seed": false,
+   "title": "EvoTac-VLA: Unifying Interaction Foresight and Contact Dynamics Awareness for Visuotactile Manipulation",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-12-05",
+   "version": "v1"
+  },
+  "2612.09138": {
+   "abstract": "A camera-conditioned robot policy can fail in vision-denied scenes, where its camera cannot observe the object it must manipulate, even if that object remains within reach and touch can sense it. We hypothesize that the visual-token space of a frozen policy can serve as an interface for a sense absent from its training. To test this, we propose THING, a method that translates active touch into that visual-token space. A tactile world model fuses contact observations into a per-object belief over latent shape and planar pose, selects contacts by expected information gain, and stops once it resolves the task-relevant objects or spends the contact budget. A touch-to-token renderer then composites encoder tokens of the nearest training shape onto the tokens of the vision-denied scene and refines them, and the policy acts on these rendered tokens in place of its encoder's output. THING trains on meshes, contact data, rendered scenes, and category names of training objects, without task demonstrations or policy updates. In preliminary simulation experiments with 21 frozen policies spanning vision-language-action models, world-action models, imitation policies, reinforcement learning policies, and latent world models with planners, hiding the objects from the camera reduces every policy to below 3% task-averaged success, and THING recovers 47% to 70% of each policy's full-vision success rate. On four retrieval scenes in which every method receives approximate object locations, THING retrieves the named object in 35 of 40 trials on training objects and 25 of 40 on held-out instances, where the strongest of 13 baselines reaches 21 and 8. Without the locations, THING reaches 34 and 27 of 40. These preliminary results are consistent with this hypothesis.",
+   "added_at": "2026-12-08 03:05",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "authors": [
+    "Shahram Najam Syed",
+    "Arthur Jakobsson",
+    "Chien Erh Lin",
+    "Prayuj Sachdev",
+    "Jeffrey Ichnowski"
+   ],
+   "code_url": null,
+   "comment": "13 pages, 4 figures, 6 tables, submitted at RSS 2027",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.09138",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-05",
+   "scores": {
+    "VTLA": 2.5
+   },
+   "seed": false,
+   "title": "THING: Driving Frozen Vision-Based Robot Policies by Active Touch",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-05",
    "version": "v1"
   }
  }

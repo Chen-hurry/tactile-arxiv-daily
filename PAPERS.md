@@ -2,16 +2,16 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-07 10:27 ｜ 共 1876 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-08 03:05 ｜ 共 1880 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
 ## 目录
 
 - [Sim（触觉仿真环境）](#sim) — 78 篇
-- [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 153 篇
+- [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 155 篇
 - [VTA（视觉-触觉-动作策略）](#vta) — 411 篇
-- [Other（其他触觉相关）](#other) — 1282 篇
+- [Other（其他触觉相关）](#other) — 1284 篇
 
 ## Sim
 
@@ -104,6 +104,8 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-05 |  **EvoTac-VLA: Unifying Interaction Foresight and Contact Dynamics Awareness for Visuotactile Manipulation** | Leyang Wang et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.09116) · [Page](https://diopwang.github.io/EvoTac-VLA/) |
+| 2026-12-05 |  **DETOX: Runtime Defense for Vision-Language-Action Models under Attack** | Sangho Yun et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.08621) |
 | 2026-12-04 |  **AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models** | Shichao Fan et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.07450) |
 | 2026-12-03 |  **Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval** | Takuma Tsukakoshi et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.05625) |
 | 2026-12-03 |  **GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement** | Shengqi Xu et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.05631) · [Code](https://github.com/Shengqi77/GuidedVTLA) · [Page](https://shengqi77.github.io/GuidedVTLA-Web/) |
@@ -682,13 +684,15 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-04 |  **Robotic Texture Recognition via Active Sliding with a Cilia-Inspired Magnetic Tactile Sensor** | Yu Sum Chen et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.07406) |
-| 2026-12-04 |  **Towards Scalable XR Haptics: Measuring, Generating, and Rendering Rich Physical Properties Across Diverse Objects** | Arata Jingu | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.07380) |
-| 2026-12-04 |  **MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction** | Weijin Lv et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.07365) |
-| 2026-12-04 | 🖐 **TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining** | Junhao Gong et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.07347) · [Page](https://touchhub2027.github.io/) |
-| 2026-12-04 | 🖐 **MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control** | Chenchang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.07741) |
-| 2026-12-04 |  **SpecMotion: Toward Open-Ended Robot Motion Control** | Banghai Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.06860) |
+| 2026-12-05 |  **THING: Driving Frozen Vision-Based Robot Policies by Active Touch** | Shahram Najam Syed et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.09138) |
+| 2026-12-05 | 🖐 **KIWI: An Adaptive Robot Policy with Key-Interval World Imagination** | Zeyang Bai et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.08995) · [Page](https://baizey.rvosuke.com/kiwi/) |
 | 2026-12-04 |  **GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models** | Zhuolun Zhong et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.06802) |
+| 2026-12-04 |  **SpecMotion: Toward Open-Ended Robot Motion Control** | Banghai Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.06860) |
+| 2026-12-04 | 🖐 **TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining** | Junhao Gong et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.07347) · [Page](https://touchhub2027.github.io/) |
+| 2026-12-04 |  **MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction** | Weijin Lv et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.07365) |
+| 2026-12-04 |  **Towards Scalable XR Haptics: Measuring, Generating, and Rendering Rich Physical Properties Across Diverse Objects** | Arata Jingu | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.07380) |
+| 2026-12-04 |  **Robotic Texture Recognition via Active Sliding with a Cilia-Inspired Magnetic Tactile Sensor** | Yu Sum Chen et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.07406) |
+| 2026-12-04 | 🖐 **MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control** | Chenchang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.07741) |
 | 2026-12-03 |  **Repair2Skill: A Vision-Language-Action Framework for Robotic Furniture Repair** | Mukesh Mani Tripathi et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.04796) |
 | 2026-12-03 |  **ViTAE: Towards Bridging the Visual-Tactile Gap Through Cross-Prompted Context Prediction** | Chen Guo et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.04844) |
 | 2026-12-03 |  **TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing** | Baojun Guo et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.04906) |
@@ -710,7 +714,7 @@
 | 2026-12-01 | 🖐 **3D Manipulation Sketches Make Robot Data Generation Controllable** | Yangtao Chen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.01057) · [Page](https://research.beingbeyond.com/sketch) |
 | 2026-12-01 | 🖐 **DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models** | Dongting Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.01123) · [Page](https://ldt29.github.io/DexIC/) |
 | 2026-12-01 |  **LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions** | Yi An et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.01416) · [Code](https://github.com/chelseaalex/LATCH-VLA) |
-| 2026-12-01 | 🖐 **Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data** | Zhuo Chen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.01632) |
+| 2026-12-01 | 🖐 **Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data** | Zhuo Chen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.01632) · [Page](https://bigdraw.github.io/ReEnact/) |
 | 2026-12-01 | 🖐 **ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting** | Jin-Chuan Shi et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.02194) · [Page](https://aim-uofa.github.io/ReDexT/) |
 | 2026-11-30 |  **QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation** | Zhiming Xu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.40244) · [Page](https://quadarm-vla.github.io/) |
 | 2026-11-30 | 🖐 **GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos** | Angyuan Ma et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2611.40739) |
