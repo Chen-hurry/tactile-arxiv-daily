@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-09 00:12",
+ "last_update": "2026-12-09 13:30",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -73755,8 +73755,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-03",
-   "version": "v3"
+   "updated": "2026-12-07",
+   "version": "v4"
   },
   "2611.27338": {
    "abstract": "Given a pretrained general latent-conditioned whole-body humanoid controller, say a behavioral foundation model (BFM), how can we elicit complex and contact-rich out-of-distribution behaviors? Raw joint-action exploration enables direct, task-specific adjustments but can disrupt coordination learned by the pretrained controller, whereas latent exploration retains that coordination but is difficult to steer toward desired physical effects. To combine the complementary strengths of these exploration spaces, we propose Latent Jacobian Steer (LJS), which couples sampling in direct joint-action space with the semantics of the learned frozen controller's input latent space. For a task specified through desired physical effects, we sample task-relevant joint-action perturbations and map them through a damped local inverse of the policy Jacobian to obtain candidate latent ($z$) commands. These commands are executed through the frozen pretrained policy, while exploration is directed toward the physical outcomes required by the new task. Candidate outcomes are evaluated in simulation and composed into latent-command sequences that accomplish the task. Ablations show that neither action-space nor latent-space exploration alone provides the same capability as their coupling. Across diverse out-of-distribution tasks, simulation-based searching using this method produces contact-rich behaviors, including hurdling, manipulating articulated objects, and opening doors through non-prehensile contact. Over ten seeds, LJS completes more of each humanoid task than when searching in either space alone. Beyond humanoids, it also steers a goal-conditioned dexterous hand policy through four assembly tasks better than searching in goal space directly.",
@@ -77036,7 +77036,7 @@
     "Haoxiang Ma",
     "Junhao Cai",
     "Dong Wei",
-    "Jianwei Niu",
+    "Guixing Chen",
     "Xiaoxu Xu",
     "Yuan Xie",
     "Fengming Shi",
@@ -77074,8 +77074,8 @@
    "topics": [
     "VTLA"
    ],
-   "updated": "2026-12-01",
-   "version": "v1"
+   "updated": "2026-12-08",
+   "version": "v2"
   },
   "2612.02982": {
    "abstract": "Tactile acuity varies across the human fingertip, generally increasing from the proximal finger pad toward the distal tip. Whether this spatial distribution corresponds to fingertip use during object manipulation remains unclear. We examined this relationship by measuring fingertip contact locations as participants picked up stainless-steel spheres of varying diameters from a flat surface. Contact locations were recorded using rubber-band reference markings along the curved fingertip surface and expressed in normalized surface coordinates. Contact locations shifted systematically toward the distal tip for smaller spheres and toward the proximal finger pad for larger spheres. Lateral asymmetries were also observed, including a consistent bias toward the outer side of the thumb relative to the operational local reference center. These patterns were qualitatively consistent with previously reported tactile acuity distributions, indicating a qualitative spatial correspondence between contact behavior and fingertip sensory organization. The findings also provide task-specific guidance for tactile interface coverage: prioritize distal regions for small-object pickup, extend coverage toward the proximal pad for larger objects, and include the outer lateral surface of the thumb.",
@@ -79056,6 +79056,283 @@
     "Other"
    ],
    "updated": "2026-12-07",
+   "version": "v1"
+  },
+  "2612.11989": {
+   "abstract": "Despite significant advances in humanoid locomotion and manipulation, existing benchmarks primarily evaluate individual skills or their sequential compositions, overlooking the demands of whole-body coordination over long horizons. Hand dexterity and tactile perception, both central to human manipulation, also remain underrepresented. To address this gap, we introduce HumanoidDojo, a comprehensive humanoid loco-manipulation benchmark with tasks designed directly from practical workflows to preserve their inherent dependencies and physical constraints. HumanoidDojo consists of four evaluation settings. HumanoidDojo-Main includes 40 tasks across three difficulty levels in four realistic simulated environments, with diverse challenges in long-horizon execution and whole-body coordination. To broaden the scope of evaluation, HumanoidDojo-Dex introduces four whole-body dexterous manipulation tasks using a 20-DoF hand, while HumanoidDojo-Tac investigates the role of tactile feedback across eight tasks. HumanoidDojo-Real further extends evaluation beyond simulation through four real-world tasks. Beyond overall task success, we provide a fine-grained evaluation protocol with stage-wise assessments of task progress. We systematically benchmark representative VLA, WAM and agentic policies, establishing baselines and characterizing the capabilities and limitations of existing approaches. The datasets and source code are publicly available on the project website.",
+   "added_at": "2026-12-09 13:30",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Erxin Guo",
+    "Jiaxu Kang",
+    "Yucheng Huang",
+    "Jiangbo Pei",
+    "Feifan Wen",
+    "Senrong Chen",
+    "Maosheng Sun",
+    "Yujie Wei",
+    "Zerong Guan",
+    "Kaiyang Li",
+    "Xuhua Song",
+    "Wenxun Zheng",
+    "Shangchen Zhou",
+    "Guiping Cao",
+    "Weili Guan",
+    "Ruiheng Zhang",
+    "Xiu Su",
+    "Xiaoxiao Long",
+    "Qiang Zhang",
+    "Sicheng Zhao",
+    "Xiaobo Xia",
+    "Jufeng Yang",
+    "Bo Zhao",
+    "Tongliang Liu",
+    "Liang Lin",
+    "Cewu Lu",
+    "Yihong Gong",
+    "Tianmiao Wang",
+    "Shuo Yang"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.11989",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-07",
+   "scores": {
+    "VTLA": 2.5
+   },
+   "seed": false,
+   "title": "HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-07",
+   "version": "v1"
+  },
+  "2612.12116": {
+   "abstract": "Many manipulation tasks require precise control of contact forces and torques. Most Vision-Language-Action (VLA) models, however, predict pose trajectories and leave contact forces to the low-level controller rather than directly commanding end-effector wrenches. As a consequence, demonstration data is recorded almost exclusively as pose trajectories, and the wrench-annotated data needed to train policies that directly command contact forces remains scarce. To overcome this gap, we present WrenchVLA, the first multi-task VLA that uses an end-effector wrench as its sole action space, together with a novel scheme to train it using only readily available motion demonstrations, without recorded wrench commands. During training, a differentiable robot model predicts the motion produced by a sequence of wrench commands, accounting for measured or reconstructed interaction wrenches. Our dynamics loss compares the poses and velocities induced by the predicted wrench against the demonstration. In preliminary experiments, we demonstrate that WrenchVLA is capable of accurately reproducing the requested wrench behavior on a pressing task in simulation, succeeds in almost all real-robot gear insertion trials, and still remains competitive in simulation benchmarks that require high positional accuracy despite using direct regression that reduces inference time by up to a factor of four",
+   "added_at": "2026-12-09 13:30",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Yannik Blei",
+    "Reihaneh Mirjalili",
+    "Seongjin Bien",
+    "Michael Krawez",
+    "Lukas Rosenberger Schmid",
+    "Wolfram Burgard"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.12116",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-07",
+   "scores": {
+    "VTLA": 5.5
+   },
+   "seed": false,
+   "title": "WrenchVLA: Learning Direct Wrench Control from Motion Demonstrations",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-12-07",
+   "version": "v1"
+  },
+  "2612.12633": {
+   "abstract": "Long-horizon manipulation requires deciding when a local action has made enough progress to transfer control between executors. Building on HexaShell, we introduce a stateful agentic execution harness that coordinates geometric tools and a local vision-language-action (VLA) policy through observation-guided handoffs. A single code-writing planner connects target localization, geometric preparation, VLA contact and extraction, visual review, transport, placement, and outcome verification. A visual Monitor inside the VLA tool separates candidate capture from verified extraction and checks placement readiness before release. Approved release is followed by explicit gripper-opening completion and planner inspection of object support. Handoffs use RGB observations and robot proprioception rather than simulator contact truth. Position memory and adapted task skills provide persistent context and execution guidance. Across 50 RoboCasa tasks with 30 retained episodes per task, the Monitor hybrid achieves 85.60% success with adapted skills and 66.13% without task-specific notes. An overlapping extension to 39 episodes per task yields 85.95% and 66.56%, respectively. In the 30-trial cohort, adapted skills reduce mean VLA calls by 15.5% and control steps by 11.1%. The VLA tool path accounts for most recorded tool-call wall time, including visual checks and opening completion, while geometry contributes more control steps. Existing skills comparisons, tool traces, visual-check records, and token-cost analysis characterize executor cooperation. We report infrastructure-error replacement and state-matching sensitivity, and interpret the results as evidence for the implemented coordination workflow and task-guidance package.",
+   "added_at": "2026-12-09 13:30",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "authors": [
+    "Huacong Xu",
+    "Guang Qi",
+    "Haobo Tan",
+    "Yunyi Ding",
+    "Lihong Wu",
+    "Shumeng Xia",
+    "Yuxuan Xi",
+    "Yitong Li"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.12633",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-08",
+   "scores": {},
+   "seed": false,
+   "title": "Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-08",
+   "version": "v1"
+  },
+  "2612.12760": {
+   "abstract": "In-hand object reorientation is a fundamental yet challenging capability for dexterous robot manipulation. Both vision and tactile sensing can provide complementary information necessary for robust control under uncertainty that generalizes across diverse objects and sensing conditions. In this work, we present ViTacDex, a visuo-tactile policy learning framework for general in-hand object reorientation. Our approach formulates reorientation as a goal-conditioned axis-angle rotation task and adopts a two-stage teacher-student training paradigm to distill a policy for the real-world sensing modalities of vision, tactile sensing, and proprioception. We introduce a visuo-tactile representation that combines partial point cloud observations, partially observable object pose, and dense tactile features, together with domain randomization to model realistic sensing uncertainties such as occlusion and noise. We further integrate an occlusion-aware pose tracking pipeline and learned tactile perception models for real-world deployment. Simulation experiments demonstrate that the proposed visuo-tactile policy outperforms unimodal baselines and remains robust under severe visual degradation. Real-world experiments on a tactile-enabled Allegro hand demonstrate zero-shot transfer across diverse unseen objects and challenging conditions, highlighting the complementary roles of vision and touch to enable precise control under inherently unstable grasp configurations and severe partial observability. Overall, this shows a new level of human-like dexterity with robot hands and points towards more complex manipulations such as dexterous tool use. Project website: https://he-relier.github.io/ViTacDex/.",
+   "added_at": "2026-12-09 13:30",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Max Yang",
+    "Wenhao He",
+    "Chenghua Lu",
+    "Yijiong Lin",
+    "David A. W. Barton",
+    "Nathan F. Lepora"
+   ],
+   "code_url": null,
+   "comment": "17 pages, 10 figures, 7 tables",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.12760",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://he-relier.github.io/ViTacDex/",
+   "published": "2026-12-08",
+   "scores": {
+    "VTA": 45.8
+   },
+   "seed": false,
+   "title": "ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation",
+   "topics": [
+    "VTA"
+   ],
+   "updated": "2026-12-08",
+   "version": "v1"
+  },
+  "2612.13239": {
+   "abstract": "Vision-language-action (VLA) models and world-action models (WAMs) enable versatile manipulation, yet tasks sensitive to physical properties require quantitative information that visual and tactile observations do not directly specify. Large language model (LLM) agents possess physical priors and reasoning capabilities, but need task-relevant property estimates to apply them effectively. Inspired by human exploratory actions, we develop an active physical perception approach that couples controlled visuo-tactile interactions with a shared global Transformer estimator, achieving 98.00% tolerance-based validation accuracy. We present PhysGuide, an agent framework whose harness connects an LLM agent, active perception tools, this estimator, and a shared robot executor. The agent invokes active perception tools, uses the resulting property estimates to select actions, and updates its decisions from execution feedback. We also introduce PhysVarBench to assess different policy paradigms on manipulation tasks with individual and coupled physical dependencies. Its eight simulation tasks support training and evaluation of agent, VLA, and WAM policies, with property-labeled interaction data and synchronized manipulation demonstrations. PhysGuide achieves 68.00% average success on PhysVarBench, outperforming the strongest VLA/WAM baseline by 47.63 percentage points, and achieves 51.25% average success across four real-world tasks, exceeding the strongest baseline by 38.75 percentage points.",
+   "added_at": "2026-12-09 13:30",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Xiyu Zhu",
+    "Yunfan Lou",
+    "Boxian Yao",
+    "Weile Li",
+    "Zinuo Jin",
+    "Xuan Han",
+    "Zhibo Pang"
+   ],
+   "code_url": null,
+   "comment": "19 pages, 8 figures",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.13239",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-08",
+   "scores": {
+    "VTLA": 10.0
+   },
+   "seed": false,
+   "title": "PhysGuide: Steering Robotic Actions through Active Physical Perception",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-12-08",
+   "version": "v1"
+  },
+  "2612.13532": {
+   "abstract": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure. We further propose TouchCompass, a hierarchical visuo-tactile world action modeling paradigm that closes the tactile feedback loop at both the execution and prediction levels. Specifically, touch is integrated across three timescales. A slow visuo-tactile world action model jointly predicts future visual observations, tactile signals, and actions. A fast module corrects current actions with live touch. An intermediate module aggregates live touch and the resulting corrections into an Interaction State that modulates the ongoing denoising of the next chunk. In real-world experiments, TouchCompass achieves an average task score of 73.75, outperforming the strongest baseline by 23 points, and additional pretraining on TouchAtlas further raises it to 79.75. Experiments show robustness to contact perturbations, as well as generalization to unseen objects and initial positions. Project Page (Data, Code & Models): https://bl9cksheep.github.io/touch-in-the-loop/",
+   "added_at": "2026-12-09 13:30",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "authors": [
+    "Moyang Liu",
+    "Chen Gao",
+    "Yuhang Zheng",
+    "Yujie Zang",
+    "Qingda Hu",
+    "Yupeng Zheng",
+    "Yizhou Hong",
+    "Zhiwei Yang",
+    "Shuicheng Yan",
+    "Si Liu",
+    "Wenchao Ding"
+   ],
+   "code_url": null,
+   "comment": "25 pages, 17 figures. Project page: https://bl9cksheep.github.io/touch-in-the-loop/",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.13532",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://bl9cksheep.github.io/touch-in-the-loop/",
+   "published": "2026-12-08",
+   "scores": {
+    "VTLA": 10.0
+   },
+   "seed": false,
+   "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-12-08",
    "version": "v1"
   }
  }
