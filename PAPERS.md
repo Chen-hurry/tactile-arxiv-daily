@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-08 12:17 ｜ 共 1895 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-09 00:12 ｜ 共 1895 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -268,12 +268,12 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-07 | 🖐 **The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception** | Aditya Bhatt et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.11084) · [Page](https://aditya.bhatts.org/TheBlindSkateboarder) |
-| 2026-12-07 | 🖐 **Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation** | Yihang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.10615) |
-| 2026-12-07 |  **ToaSt: Touch as a State for Agentic Robot Manipulation** | Jaewon Youm et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.10533) |
 | 2026-12-07 | 🖐 **DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove** | Jaesung Lee et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.10136) · [Page](https://jaylee00.github.io/Dex-FIT/) |
-| 2026-12-06 | 🖐 **SoundMimic: Tracking Hand Motion and Contact Sound through a Differentiable Acoustic World Model** | Ruochen Hou et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.09444) |
+| 2026-12-07 |  **ToaSt: Touch as a State for Agentic Robot Manipulation** | Jaewon Youm et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.10533) |
+| 2026-12-07 | 🖐 **Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation** | Yihang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.10615) |
+| 2026-12-07 | 🖐 **The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception** | Aditya Bhatt et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.11084) · [Page](https://aditya.bhatts.org/TheBlindSkateboarder) |
 | 2026-12-06 | 🖐 **Hear the Contact: Retargeting Human Hand Motion and Sound to a Dexterous Robot Hand with an Acoustic World Model** | Ruochen Hou et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.09437) |
+| 2026-12-06 | 🖐 **SoundMimic: Tracking Hand Motion and Contact Sound through a Differentiable Acoustic World Model** | Ruochen Hou et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.09444) |
 | 2026-12-03 | 🖐 **DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning** | Ruiqiang Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.05756) |
 | 2026-12-03 |  **SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation** | Zhiyuan Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.06044) · [Page](https://seeingtouch.github.io/) |
 | 2026-12-02 | 🖐 **Learning from kinodynamic demonstrations for robotic selective fruit harvesting** | Alejandro Velasquez et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.04687) |
@@ -692,14 +692,14 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-07 | 🖐 **ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model** | Lifang Liang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.11705) · [Page](https://contactforge.github.io) |
-| 2026-12-07 | 🖐 **AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases** | Yijie Liao et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.10606) |
-| 2026-12-07 | 🖐 **Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove** | Alvin Zhu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.10550) · [Page](https://research.nvidia.com/labs/gear/dex-dagger/) |
 | 2026-12-07 | 🖐 **Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation** | Zhiyuan Xu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.10228) |
-| 2026-12-07 |  **GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation** | Yohan Abeysinghe et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.11564) |
 | 2026-12-07 |  **WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies** | Lurui Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.10297) |
-| 2026-12-06 | 🖐 **ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos** | Beomjun Kim et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.09925) · [Page](https://beomjun02.github.io/conact) |
+| 2026-12-07 | 🖐 **Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove** | Alvin Zhu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.10550) · [Page](https://research.nvidia.com/labs/gear/dex-dagger/) |
+| 2026-12-07 | 🖐 **AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases** | Yijie Liao et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.10606) |
+| 2026-12-07 |  **GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation** | Yohan Abeysinghe et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.11564) |
+| 2026-12-07 | 🖐 **ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model** | Lifang Liang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.11705) · [Page](https://contactforge.github.io) |
 | 2026-12-06 | 🖐 **SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control** | Chongyang Xu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.09664) · [Page](https://chongyang-99.github.io/SparseToBody/) |
+| 2026-12-06 | 🖐 **ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos** | Beomjun Kim et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.09925) · [Page](https://beomjun02.github.io/conact) |
 | 2026-12-05 | 🖐 **KIWI: An Adaptive Robot Policy with Key-Interval World Imagination** | Zeyang Bai et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.08995) · [Page](https://baizey.rvosuke.com/kiwi/) |
 | 2026-12-05 |  **THING: Driving Frozen Vision-Based Robot Policies by Active Touch** | Shahram Najam Syed et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.09138) |
 | 2026-12-04 |  **GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models** | Zhuolun Zhong et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.06802) |
