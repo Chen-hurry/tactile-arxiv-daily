@@ -2,16 +2,16 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-09 13:30 ｜ 共 1901 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-10 04:22 ｜ 共 1905 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
 ## 目录
 
 - [Sim（触觉仿真环境）](#sim) — 78 篇
-- [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 160 篇
-- [VTA（视觉-触觉-动作策略）](#vta) — 418 篇
-- [Other（其他触觉相关）](#other) — 1294 篇
+- [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 161 篇
+- [VTA（视觉-触觉-动作策略）](#vta) — 419 篇
+- [Other（其他触觉相关）](#other) — 1296 篇
 
 ## Sim
 
@@ -104,9 +104,10 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-08 |  **Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation** | Moyang Liu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.13532) · [Page](https://bl9cksheep.github.io/touch-in-the-loop/) |
+| 2026-12-09 | 🖐 **Dataset as Policy: Generalizing Dexterity through Agentic Composition** | Jingliang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.14378) · [Page](https://jingliangli.com/DaP/) |
 | 2026-12-08 |  **PhysGuide: Steering Robotic Actions through Active Physical Perception** | Xiyu Zhu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.13239) |
-| 2026-12-07 |  **ToaSt: Touch as a State for Agentic Robot Manipulation** | Jaewon Youm et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.10533) |
+| 2026-12-08 |  **Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation** | Moyang Liu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.13532) · [Page](https://bl9cksheep.github.io/touch-in-the-loop/) |
+| 2026-12-07 |  **ToaSt: Touch as a State for Agentic Robot Manipulation** | Jaewon Youm et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.10533) · [Page](https://jaewony-agilab.github.io/ToaSt/) |
 | 2026-12-07 |  **WrenchVLA: Learning Direct Wrench Control from Motion Demonstrations** | Yannik Blei et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.12116) |
 | 2026-12-06 | 🖐 **TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models** | Jianyi Zhou et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.09653) |
 | 2026-12-05 |  **DETOX: Runtime Defense for Vision-Language-Action Models under Attack** | Sangho Yun et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.08621) |
@@ -271,9 +272,10 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-09 | 🖐 **TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands** | Jingliang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.14276) · [Page](https://jingliangli.com/TACT/) |
 | 2026-12-08 | 🖐 **ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation** | Max Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.12760) · [Page](https://he-relier.github.io/ViTacDex/) |
 | 2026-12-07 | 🖐 **DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove** | Jaesung Lee et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.10136) · [Page](https://jaylee00.github.io/Dex-FIT/) |
-| 2026-12-07 |  **ToaSt: Touch as a State for Agentic Robot Manipulation** | Jaewon Youm et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.10533) |
+| 2026-12-07 |  **ToaSt: Touch as a State for Agentic Robot Manipulation** | Jaewon Youm et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.10533) · [Page](https://jaewony-agilab.github.io/ToaSt/) |
 | 2026-12-07 | 🖐 **Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation** | Yihang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.10615) |
 | 2026-12-07 | 🖐 **The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception** | Aditya Bhatt et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.11084) · [Page](https://aditya.bhatts.org/TheBlindSkateboarder) |
 | 2026-12-06 | 🖐 **Hear the Contact: Retargeting Human Hand Motion and Sound to a Dexterous Robot Hand with an Acoustic World Model** | Ruochen Hou et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.09437) |
@@ -696,6 +698,7 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-09 | 🖐 **DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand--Object Interactions** | Kai Miao et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.14623) |
 | 2026-12-08 |  **Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation** | Huacong Xu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.12633) |
 | 2026-12-07 | 🖐 **Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation** | Zhiyuan Xu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.10228) |
 | 2026-12-07 |  **WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies** | Lurui Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.10297) |
@@ -715,6 +718,7 @@
 | 2026-12-04 |  **Towards Scalable XR Haptics: Measuring, Generating, and Rendering Rich Physical Properties Across Diverse Objects** | Arata Jingu | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.07380) |
 | 2026-12-04 |  **Robotic Texture Recognition via Active Sliding with a Cilia-Inspired Magnetic Tactile Sensor** | Yu Sum Chen et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.07406) |
 | 2026-12-04 | 🖐 **MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control** | Chenchang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.07741) |
+| 2026-12-04 | 🖐 **Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation** | Mohsen Kaboli | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.13773) |
 | 2026-12-03 |  **Repair2Skill: A Vision-Language-Action Framework for Robotic Furniture Repair** | Mukesh Mani Tripathi et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.04796) |
 | 2026-12-03 |  **ViTAE: Towards Bridging the Visual-Tactile Gap Through Cross-Prompted Context Prediction** | Chen Guo et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.04844) |
 | 2026-12-03 |  **TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing** | Baojun Guo et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.04906) |
