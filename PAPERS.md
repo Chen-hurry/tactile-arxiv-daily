@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-10 04:22 ｜ 共 1905 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-10 15:55 ｜ 共 1906 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -11,7 +11,7 @@
 - [Sim（触觉仿真环境）](#sim) — 78 篇
 - [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 161 篇
 - [VTA（视觉-触觉-动作策略）](#vta) — 419 篇
-- [Other（其他触觉相关）](#other) — 1296 篇
+- [Other（其他触觉相关）](#other) — 1297 篇
 
 ## Sim
 
@@ -699,6 +699,7 @@
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
 | 2026-12-09 | 🖐 **DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand--Object Interactions** | Kai Miao et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.14623) |
+| 2026-12-09 |  **Efficient Real-World RL Post-Training in OOD Environments** | Fan Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.15351) · [Page](https://um-arm-lab.github.io/DEPO/) |
 | 2026-12-08 |  **Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation** | Huacong Xu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.12633) |
 | 2026-12-07 | 🖐 **Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation** | Zhiyuan Xu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.10228) |
 | 2026-12-07 |  **WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies** | Lurui Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.10297) |
