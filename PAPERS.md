@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-11 06:42 ｜ 共 1912 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-11 17:02 ｜ 共 1912 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -699,11 +699,11 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-10 | 🖐 **DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering** | Clinton Enwerem et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.17331) · [Page](https://clintonenwerem.com/dexreach) |
-| 2026-12-10 |  **AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning** | Zhifei Teng et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.16464) |
-| 2026-12-10 | 🖐 **Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations** | Elvis Hsieh et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.17334) · [Page](https://generative-action-synthesis.github.io) |
-| 2026-12-10 | 🖐 **UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction** | Junyu Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.17239) · [Page](https://yuxuan-xue.com/upmimic) |
 | 2026-12-10 |  **GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models** | Haijier Chen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.16438) |
+| 2026-12-10 |  **AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning** | Zhifei Teng et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.16464) |
+| 2026-12-10 | 🖐 **UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction** | Junyu Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.17239) · [Page](https://yuxuan-xue.com/upmimic) |
+| 2026-12-10 | 🖐 **DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering** | Clinton Enwerem et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.17331) · [Page](https://clintonenwerem.com/dexreach) |
+| 2026-12-10 | 🖐 **Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations** | Elvis Hsieh et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.17334) · [Page](https://generative-action-synthesis.github.io) |
 | 2026-12-09 | 🖐 **DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand--Object Interactions** | Kai Miao et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.14623) |
 | 2026-12-09 |  **Efficient Real-World RL Post-Training in OOD Environments** | Fan Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.15351) · [Page](https://um-arm-lab.github.io/DEPO/) |
 | 2026-12-08 |  **Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation** | Huacong Xu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.12633) |
