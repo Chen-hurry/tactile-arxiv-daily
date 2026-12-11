@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-10 15:55",
+ "last_update": "2026-12-11 06:42",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -79539,6 +79539,267 @@
     "Other"
    ],
    "updated": "2026-12-09",
+   "version": "v1"
+  },
+  "2612.16438": {
+   "abstract": "Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision for contact-rich, fine-grained tasks. While recent geometry-aware VLA methods incorporate geometric information into policy learning, they are often tightly coupled to backbone-specific architectures and cannot be easily adapted to different base VLAs. To address this limitation, we introduce GeoRefiner, a geometry-conditioned plug-and-play framework for inference-time action refinement. It leverages task-relevant geometric features to predict residual action corrections and employs a staged training strategy that progressively establishes geometry-aware representations and enables lightweight adaptation to new systems. Extensive experiments across multiple benchmarks and diverse base VLA models demonstrate that GeoRefiner consistently improves performance and can be adapted across architectures with limited additional training.",
+   "added_at": "2026-12-11 06:42",
+   "arxiv_categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "authors": [
+    "Haijier Chen",
+    "Shoujian Zhang",
+    "Xiaoquan Sun",
+    "Bo Chen",
+    "Ziyi Ding",
+    "Jiahui Chen",
+    "Jiarun Zhu",
+    "Huanzhang Hu",
+    "Dongchen Zheng",
+    "Mingqi Yuan",
+    "Jiayu Chen"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.16438",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.CV",
+   "project_url": null,
+   "published": "2026-12-10",
+   "scores": {},
+   "seed": false,
+   "title": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-10",
+   "version": "v1"
+  },
+  "2612.16464": {
+   "abstract": "Simulation scales contact-rich manipulation data, yet prevailing workflows often fix assets and sensors upfront and feed rollouts one-way into training. Simplified assets may omit internal load paths, costly tactile models do not necessarily improve task-state recovery, and data collection may overlook evolving learning needs. We investigate how simulation can efficiently acquire task-relevant physical information and present AssetWeave, an asset-to-data framework that treats simulated assets as configurable physical experiments. AssetWeave constructs parameterized assets to elicit informative mechanical responses, decouples contact physics from sensory readout to characterize information recoverability, and couples a privileged world model with a target learner to adapt subsequent experiments. Experiments show that coupled load paths expose mechanical responses absent from simplified assets, tactile recoverability depends on the target physical variable rather than modeling complexity or resolution alone, and WeaveLab's feedback-guided acquisition improves downstream dynamics prediction and policy generalization under matched interaction budgets, pointing from static data generation toward an adaptive virtual laboratory.",
+   "added_at": "2026-12-11 06:42",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Zhifei Teng",
+    "Bo Feng",
+    "Zong Chen",
+    "Cheng Jiang",
+    "Yong Chen",
+    "Borui Zhang",
+    "Runchen Wei",
+    "Min Li",
+    "Zhouping Yin",
+    "Yiqun Li"
+   ],
+   "code_url": null,
+   "comment": "7 pages, 5 figures, 2 tables",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.16464",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-10",
+   "scores": {
+    "VTA": 2.5
+   },
+   "seed": false,
+   "title": "AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-10",
+   "version": "v1"
+  },
+  "2612.17163": {
+   "abstract": "Robotic reward models replace task-specific hand-crafted rewards by estimating manipulation progress from observations, providing dense feedback for reinforcement learning, trajectory ranking, demonstration filtering, and failure detection. However, existing vision-language reward models typically train on coarse temporal or terminal labels that leave intermediate physical interactions unsupervised, causing RGB-only estimators to conflate elapsed arm motion with genuine goal progress and miss low-motion contact milestones. We present TouchMeter, an event-aware reward model that grounds instruction-conditioned task progress in physical interaction events. We curate 3.84M manipulation records with structured video descriptions, 1.50M event-indexed records, and 5.3M multimodal pretraining windows, extracting interaction keyframes from optical tactile changes when available and normalized gripper transitions otherwise. Through modality-subset pretraining over visual, tactile, and gripper-state streams, our Tactile Bridge Encoder (TBE) captures fine contact physics with touch while preserving an interaction-grounded visual branch for RGB-only inference. Built on a 4B multimodal backbone, TouchMeter fuses frozen TBE tokens with visual history to jointly predict task progress, interaction keyframes, and next-event countdowns. Frozen TBE leads all five tactile perception metrics and UniVTAC policy transfer; under RGB-only inference, TouchMeter attains 0.95 OOD VOC-last and 0.74 OOD Kendall's $τ_a$ on RBM-EVAL and 90.77% Top-1 accuracy on language-video matching, while optical tactile cues yield 3.0-3.8x stronger low-motion grasp gains and consistent offline and online policy improvements on LIBERO and UniVTAC. We will release our models, code, and datasets to support future contact-aware robotic reward modeling.",
+   "added_at": "2026-12-11 06:42",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "authors": [
+    "Zijian Wu",
+    "Mazeyu Ji",
+    "Yuelei Li",
+    "Xinglei Yu",
+    "Qiming Qiu",
+    "Zhongyuan Bao",
+    "Shengzhe Gan",
+    "Haowen Gong",
+    "Xun Cao",
+    "Hao Zhu",
+    "Fangneng Zhan"
+   ],
+   "code_url": null,
+   "comment": "Project Page: https://zijian-wu.github.io/TouchMeter/",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.17163",
+   "modality": "vision",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": [
+     "optical tactile"
+    ]
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://zijian-wu.github.io/TouchMeter/",
+   "published": "2026-12-10",
+   "scores": {
+    "VTA": 8.0
+   },
+   "seed": false,
+   "title": "TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events",
+   "topics": [
+    "VTA"
+   ],
+   "updated": "2026-12-10",
+   "version": "v1"
+  },
+  "2612.17239": {
+   "abstract": "Human-object interaction references from motion capture, video reconstruction, and generative models often contain inaccurate contacts and missing finger articulation. Reusing them on different body shapes introduces further mismatches in reach and contact. We present UpMimic, a unified physics-based framework that learns a single shape-conditioned policy to execute heterogeneous interaction references while repairing these errors during simulation. UpMimic adapts a pretrained body controller through interaction features and bounded reference corrections, while object-relative grasp targets guide hand motion independently of demonstrated finger articulation. A jointly learned preparation phase, pretrack, establishes initial contacts before tracking and receives learning signals from subsequent execution. The framework requires neither subject-specific physical teachers nor separate full-body trajectory optimization for each target shape. Trained directly on diverse, noisy datasets, UpMimic turns unseen text-generated motions and video reconstructions, including interactions with entirely novel objects, into physically plausible interactions complete with functional finger articulation. We show that one policy achieves success rates of 90.1% on held-out captured interactions, with strong zero-shot generalization at 89.7% on novel text-generated motions, and 70.0% on video-reconstructed interactions with unseen objects. To demonstrate applicability beyond the human body, we train the framework for the Unitree G1 humanoid with dexterous hands. These results support unified physical execution and interaction adaptation across motion sources and body shapes.",
+   "added_at": "2026-12-11 06:42",
+   "arxiv_categories": [
+    "cs.CV"
+   ],
+   "authors": [
+    "Junyu Zhang",
+    "Sirui Xu",
+    "Margaret Kostyrko",
+    "Xiaohan Zhang",
+    "Shichen Liu",
+    "Kai Xu",
+    "Yu-Xiong Wang",
+    "Liangyan Gui",
+    "Gerard Pons-Moll",
+    "Yuxuan Xue"
+   ],
+   "code_url": null,
+   "comment": "Project Page: https://yuxuan-xue.com/upmimic",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.17239",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.CV",
+   "project_url": "https://yuxuan-xue.com/upmimic",
+   "published": "2026-12-10",
+   "scores": {},
+   "seed": false,
+   "title": "UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-10",
+   "version": "v1"
+  },
+  "2612.17331": {
+   "abstract": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and withdrawal. Because contact Jacobians and gravity torques vary across the chain, floating-hand load checks can fail after arm inverse kinematics (IK), leaving downstream constraints unverified until trajectories and feedback barriers are evaluated. We present DexReach, a GPU-accelerated, task-driven whole-body grasp, contact-aware motion, and online safety formulation. DexReach runs batched GPU signed-distance closure, arm IK, posture re-closure, and a batched GPU interior-point LP to certify polyhedral task-wrench sets ($3.01\\times$ faster than C++ HiGHS at 3,584 LPs), ranks grasps lexicographically over receptacle-filtered GPU transfers ($15\\times$ faster detours, 0.72 ms/query) and parallel perturbed rollouts, co-optimizes motion and forces in $O(Tn_b^3)$ work via a banded GPU Gauss-Newton solver over $T$ paired-knot blocks of dimension $n_b$, and reuses the shared GPU primitives in an online tilt, barrier, and wrench safety filter. Across 177 objects and four embodiments, DexReach completed 24% to 182% more transfers than decoupled floating-hand selection (10.9% to 14.6% gain), exceeded static capacity ranking by 2.6% to 9.4% and BODex/FRoGGeR by 12.5% to 45.8%, solved 99.2% vs. 87.5% of constrained motion queries (CAMP), lifted 88% vs. 56% of HOPE trials (GraspGen-X), and raised perturbed concurrent bimanual completion from 49.4% to 65.4%. On a physical 26-DoF bimanual robot, DexReach fused depth onboard an 8 GB Jetson Orin NX in 1.51 s, gated displaced grasps via tactile feedback, and completed closed-loop relocation around moving obstacles on an RTX 5070 Ti (4.3 ms solve, 24.3 ms RTT) and 8 GB Orin NX (36.0 ms solve, 54.2 ms RTT).",
+   "added_at": "2026-12-11 06:42",
+   "arxiv_categories": [
+    "cs.RO",
+    "eess.SY",
+    "math.OC"
+   ],
+   "authors": [
+    "Clinton Enwerem",
+    "John S. Baras",
+    "Calin Belta"
+   ],
+   "code_url": null,
+   "comment": "29 pages, 22 figures, 24 tables. Project page: https://clintonenwerem.com/dexreach",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.17331",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://clintonenwerem.com/dexreach",
+   "published": "2026-12-10",
+   "scores": {},
+   "seed": false,
+   "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-10",
+   "version": "v1"
+  },
+  "2612.17334": {
+   "abstract": "For dexterous hands, kinematic demonstrations from motion-capture gloves and DexUMI-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they record only observed hand motion, not the corresponding joint commands. This missing information is crucial during contact, when applying forces to objects or the environment requires joint commands to differ from the hand's observed configuration. Robot teleoperation data directly capture this missing information through the residual between commanded joint targets and observed hand states. In this work, we propose Generative Action Synthesis (GAS), which trains a conditional generative model of these residuals from robot teleoperation data and uses it to synthesize action labels for kinematic-only demonstrations. For each frame, the model uses past and future visual observations together with observed joint states to sample plausible command residuals for relabeling kinematic-only demonstrations. GAS synthesizes useful actions zero-shot across diverse manipulation tasks beyond its training distribution, including mug grasping, towel folding, cap twisting, test tube insertion, USB unplugging, and Rubik's-cube manipulation. With these synthesized actions, we train policies for mug grasping, test tube insertion, cap twisting, and towel folding that achieve high success rates and outperform both naive state-as-action baselines and constant heuristic offsets. These results suggest that robot data can provide supervision for converting action-free kinematic demonstrations into useful training data for robot policies. More videos are available at https://generative-action-synthesis.github.io",
+   "added_at": "2026-12-11 06:42",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Elvis Hsieh",
+    "Wen-Han Hsieh",
+    "Zu Wang",
+    "Jiahe Pan",
+    "André Gonçalves Gomes",
+    "Xiaowen Qiu",
+    "Preston Culbertson",
+    "Zhenjia Xu"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.17334",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://generative-action-synthesis.github.io",
+   "published": "2026-12-10",
+   "scores": {},
+   "seed": false,
+   "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-10",
    "version": "v1"
   }
  }
