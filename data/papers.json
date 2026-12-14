@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-13 14:56",
+ "last_update": "2026-12-14 04:29",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -48658,8 +48658,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-07-15",
-   "version": "v4"
+   "updated": "2026-12-11",
+   "version": "v5"
   },
   "2606.23680": {
    "abstract": "Humanoid loco-manipulation is often simplified into a stop-and-go process: walking to an object, stopping to manipulate it, and then resuming locomotion. It also commonly relies on low degree-of-freedom (DoF) end effectors that behave like an open-close grasp primitive. We introduce CoorDex, a learning pipeline that converts high-dimensional body and dexterous hand control into coordinated latent residual control, enabling high-DoF dexterous loco-manipulation on the move. Starting from simulated whole-body and hand demonstrations, CoorDex trains privileged motion tracking teachers for the humanoid body and dexterous hand, distills them into proprioception-conditioned latent priors, and uses the frozen priors as the action space for downstream residual reinforcement learning. A coordinated latent residual policy composes these priors through shared task context and separate body-hand residual heads, preserving natural whole-body motion while improving finger-level contact reliability. CoorDex enables a Unitree G1 humanoid with a 20-DoF WUJI hand to execute dexterous manipulation while in motion, including non-stop bottle grasping and carrying, fridge door opening on the move, and cube pick-and-turn. Ablations on the walk-grasp-carry task show that joint-space PPO, joint-space hand control, and monolithic latent prediction all fail under the same reward budget, while the latent-prior interface and coordinated residual structure make high-dimensional contact-rich loco-manipulation trainable. Project Page: https://skevinci.github.io/coordex/",
@@ -49280,7 +49280,7 @@
    "version": "v2"
   },
   "2606.27475": {
-   "abstract": "Robots trained on real world data tend to be imprecise, slow, and brittle to perturbations. Improving these policies with reinforcement learning (RL) is an appealing alternative, but this process often requires expensive training in the real world. Performing policy improvement in simulation instead provides a far cheaper alternative, but unconstrained RL in simulation can exploit contact and dynamics mismatches, resulting in unsafe behaviors that do not transfer to hardware. Common forms of regularization can furthermore limit improvement by overconstraining to an imperfect behavior prior. In this work, we propose Support-Constrained Off-Domain REinforcement (SCORE), a real-to-sim-to-real framework that constrains RL in simulation to the support of a generative policy pretrained on real data. We instantiate this constraint through flow steering, restricting SCORE to actions the base policy can already produce, which ensures transferable behaviors while maximizing policy improvement. Improving a policy with SCORE requires minimal effort: it learns from sparse rewards, avoids distillation, and leaves the base policy untouched. Across eight real-world dexterous multi-fingered robotic manipulation tasks, SCORE improves average success rate from 37.8% to 89.9%, compared to 59.5% for the best baseline, and reaches success in 36.8% fewer steps than the base policy. Ultimately, through extensive experiments and ablations, we show that simulation can substantially improve real-world manipulation policies when policy optimization is appropriately constrained, introducing a new paradigm for real-to-sim-to-real policy improvement. Videos and code are available at https://weirdlabuw.github.io/score/.",
+   "abstract": "Robots trained on real world data tend to be imprecise, slow, and brittle to perturbations. Improving these policies with reinforcement learning (RL) is an appealing alternative, but this process often requires expensive training in the real world. Performing policy improvement in simulation instead provides a far cheaper alternative, but unconstrained RL in simulation can exploit contact and dynamics mismatches, resulting in unsafe behaviors that do not transfer to hardware. Common forms of regularization can furthermore limit improvement by overconstraining to an imperfect behavior prior. In this work, we propose Support-Constrained Off-Domain REinforcement (SCORE), a real-to-sim-to-real framework that constrains RL in simulation to stay near the support of a generative policy pretrained on real data. We instantiate this constraint through flow steering, restricting SCORE to explore through modes of the base policy, which ensures transferable behaviors while maximizing policy improvement. Improving a policy with SCORE requires minimal effort: it learns from sparse rewards, avoids distillation, and leaves the base policy untouched. Across eight real-world dexterous multi-fingered robotic manipulation tasks, SCORE improves average success rate from 38.6% to 89.3%, compared to 59.8% for the best baseline, and completes tasks 36.7% faster than the base policy. Ultimately, through extensive experiments and ablations, we show that simulation can substantially improve real-world manipulation policies when policy optimization is appropriately constrained, introducing a new paradigm for real-to-sim-to-real policy improvement. Videos are available at https://weirdlabuw.github.io/score/.",
    "added_at": "2026-09-15 17:42",
    "arxiv_categories": [
     "cs.RO",
@@ -49294,7 +49294,7 @@
     "Abhishek Gupta"
    ],
    "code_url": null,
-   "comment": "35 pages, 23 figures",
+   "comment": "21 pages, 22 figures",
    "hand": true,
    "hidden": false,
    "id": "2606.27475",
@@ -49317,8 +49317,8 @@
    "topics": [
     "VTA"
    ],
-   "updated": "2026-06-25",
-   "version": "v1"
+   "updated": "2026-12-11",
+   "version": "v2"
   },
   "2606.28133": {
    "abstract": "We study whether we can learn novel manipulation skills from human actions to a bi-manual robot with parallel grippers. Human action data is cheap, abundant, and diverse, making it one of the most promising resources for scaling up robot learning. Yet transferring skills from humans to robots remains hard: most prior work treats humans as just another bi-manual 6DoF embodiment, where hand-pose estimates are noisy and the contact patterns of human fingers differ fundamentally from those of a parallel gripper. We argue that learning rotation-inclusive action signals from human data is therefore sub-optimal, and instead propose a bridging action representation: the relative wrist translation within the initial head-camera frame, an action space shared by humans and robots. To handle the potential absence of certain action components in different embodiments, we build a $π_0$-like vision-language-action model with interleaved action tokens and attention masking. On a suite of novel bi-manual manipulation tasks, our bridging action transfers human manipulation knowledge to robots far more effectively than noisy 6DoF human actions and scales with the amount of human data.",
@@ -61302,7 +61302,7 @@
     "Hannah S. Stuart"
    ],
    "code_url": null,
-   "comment": "",
+   "comment": "Accepted at Humanoids 2026",
    "hand": true,
    "hidden": false,
    "id": "2609.27240",
@@ -61323,8 +61323,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-09-23",
-   "version": "v1"
+   "updated": "2026-12-11",
+   "version": "v2"
   },
   "2609.27308": {
    "abstract": "We study coding agents for long-horizon, dexterous robotics and ask whether their solutions can provide scalable supervision for learning general robot policies. To test this, we develop EMBODIEDSWE-BENCH, a simulation benchmark for coding agents spanning contact-rich manipulation, deformable objects, and long-horizon tasks requiring up to half an hour of continuous interaction. We find that frontier coding agents can solve complex long-horizon tasks and transfer prior solutions across both tasks and embodiments. We also design supporting tools that help agents more effectively solve these tasks. However, the resulting solutions require substantial iterative interaction and are typically specialized to individual task instances. We therefore introduce EMBODIEDSWE-GEN, which expands a single solution from coding agent into large diverse trajectories for training a VLA. VLA performance improves with more generated demonstrations, and agent-aided diversification improves generalization to held-out task variations. We also show that a VLA finetuned solely on coding-agent-generated simulation demonstrations completes a long-horizon task on real robot. Together, our framework uses coding agents to solve complex robotics tasks and turn verified solutions into scalable supervision for robot policies.",
@@ -69129,7 +69129,7 @@
     "Xiaonan Huang"
    ],
    "code_url": null,
-   "comment": "",
+   "comment": "Updated license",
    "hand": false,
    "hidden": false,
    "id": "2610.31334",
@@ -69153,8 +69153,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-10-22",
-   "version": "v1"
+   "updated": "2026-12-11",
+   "version": "v2"
   },
   "2610.31472": {
    "abstract": "Tactile sensing provides robots with contact information difficult to obtain from vision alone. Shear force is particularly important for understanding tangential contact, guiding corrective motions, and maintaining grasp stability, yet flexible and low-cost tactile arrays often measure only normal force. We introduce VecTile, a low-cost, 6 mm thin, flexible tactile array capable of three-axis force sensing. VecTile combines a piezoresistive layer with passive silicone nubs that convert normal and shear forces into distinguishable pressure patterns. The sensor can be fabricated in-house without specialized equipment. The complete system costs less than 35 USD for a 4x4 array. We validate the sensing mechanism through finite element analysis and hardware experiments. In controlled single-taxel tests over 1-5 N normal force and up to 1.5 N shear force, VecTile achieves root-mean-square errors of 0.39 N and 0.16 N for normal and shear forces. A VecTile calibrated while flat retains accuracy when curved, while a five-minute manual calibration is sufficient for practical use. Two applications demonstrate its utility. First, shear readings are sensitive enough to stop a sharp scalpel from puncturing a balloon after contact. Second, the sensor substantially improves Diffusion Policy-guided power-plug insertion. All designs and code will be released upon paper acceptance. Project website: https://jiannnh.github.io/VecTile/.",
@@ -78528,8 +78528,8 @@
    "topics": [
     "VTA"
    ],
-   "updated": "2026-12-06",
-   "version": "v1"
+   "updated": "2026-12-11",
+   "version": "v2"
   },
   "2612.09653": {
    "abstract": "Large language and multimodal foundation models have achieved broad generalization by scaling on abundant internet data in unified formats, motivating similar efforts in robotic manipulation. Scaling tactile dexterous manipulation, however, faces a compounded bottleneck: real-robot dexterous and tactile data are costly and scarce, while existing datasets are fragmented across robot embodiments, multi-fingered hands and incompatible tactile sensors. We introduce TouchWAM, a predictive-and-reactive tactile dexterous world action model built on unified cross-embodiment protocols and visual tactile estimation from egocentric human video. Three unified formats standardize the data: a unified tactile latent over tactile images, deformation maps and force signals on shared regions; unified hand slots aligning diverse hands with those regions; and a unified arm frame for delta end-effector motion. A visual tactile estimator predicts palmar contact and intensity from sensorless human video in the same latent, so touch scales with video volume. TouchWAM adds a tactile flow stream to a video-action diffusion backbone to predict future video, actions and tactile latents; a tactile reflex corrects ongoing actions and replans early when measured and predicted touch differ. Pre-trained on 8,048 hours of unified data, TouchWAM outperforms the strongest vision-language-action and world action model baselines on four simulation benchmarks: HandsOn Core-50 (43.0% vs. 29.1%), Bench2Dex (69.3% vs. 65.4%), UniVTAC (93.0% vs. 90.3%) and DexJoCo (80.4% vs. 65.3%). On HandsOn Core-50 and Bench2Dex, it also surpasses robot-use agents based on frontier foundation models. On ten real-world tasks, it reaches 60.1% success (vs. 45.8%). Ablations confirm data scaling, cross-hand/sensor transfer, and gains from touch and the reflex. We release data, checkpoints, infrastructure, format specifications and the encoder.",
@@ -79800,6 +79800,169 @@
     "Other"
    ],
    "updated": "2026-12-10",
+   "version": "v1"
+  },
+  "2612.17795": {
+   "abstract": "Policies trained on wrist-camera observations are coupled to the gripper that collected them and degrade when deployed on another gripper. Proposed remedies hide the end-effector out of the model's attention, erase it from the image, or replace it with the target gripper. Prior works proposing these remedies find narrow cases where they shine. What is missing is a comprehensive evaluation across manipulation domains, diverse embodiments, and gripper transfer methodologies. We thus conduct an empirical study to compare three representative gripper transfer approaches against the unmodified-data control under matched conditions on six manipulation experiments. These experiments span prehensile and non-prehensile contact modes, manipulation domains beyond pick-and-place, and conflicting embodiment-specific manipulation strategies. We also study differing embodiments: grippers with varying finger geometry in the UMI family, human hand to dexterous hand, and varied gripper cameras. Surprisingly, unmodified source data consistently matched or outperformed other strategies under both zero-shot and finetuning conditions. Gripper transfer methods that edit the source data end up destroying fine-grained contact details or introduce artifacts that outweigh the benefits of narrowing the visual gap. Datasets collected on the wrong end-effector improve performance and are a pretraining resource rather than a liability, but current visual adaptation methods cost more than they return.",
+   "added_at": "2026-12-14 04:29",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Jack Goler",
+    "Austin Patel",
+    "Chuer Pan",
+    "Shuran Song"
+   ],
+   "code_url": null,
+   "comment": "13 pages, 10 figures. Project page: https://umi2umi.github.io",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.17795",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://umi2umi.github.io",
+   "published": "2026-12-11",
+   "scores": {},
+   "seed": false,
+   "title": "Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-11",
+   "version": "v1"
+  },
+  "2612.17870": {
+   "abstract": "Executing a predefined task for a human is fundamentally different from interacting continuously with one. Despite advances in vision-language-action (VLA) models, how learned behaviors can be composed and adapted as human intentions and physical conditions evolve during execution remains underexplored. We introduce Gesture-in-the-Loop (GiL), a paradigm in which natural human gestures provide ongoing visual guidance to VLA policies, enabling online interaction switching under semantic dynamics and dynamic interaction matching under physical dynamics. Through atomic-to-compositional learning, unified VLA policies fine-tuned solely on independent atomic demonstrations generalize to interaction sequences and mid-execution switches unseen during fine-tuning, without explicit gesture classifiers or symbolic skill routing. Asynchronous inference and constrained feedforward-PD action-chunk stitching support responsive and continuous execution. We establish GiL-Bench, comprising 2,608 real-robot evaluation units across four VLA backbones and three interaction suites, supported by 3,074 recorded demonstrations. Experiments reveal a competence-adaptability gap: two backbones with identical static grasp success (82.3%) differ by 28.3 percentage points in mid-reach redirection. Across backbones, mean mid-execution gesture-switching success ranges from 81.3% to 95.3%, while reset-free four-gesture composition achieves 70.8%-87.5% success across all 24 tested permutations. Further results demonstrate adaptation to moving hands, direction-dependent contact switching, and improved task completion with asynchronous execution. Together, these findings highlight continuous interactive adaptation as a distinct dimension of VLA competence beyond fixed-goal task success.",
+   "added_at": "2026-12-14 04:29",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Deng Liang",
+    "Jiayin Deng",
+    "Gongxin Yao",
+    "Ji Ge",
+    "Yongsheng Zhao",
+    "Ziyi Yang",
+    "Han Gao",
+    "Lei Zhao",
+    "Baoping Cheng"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.17870",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-11",
+   "scores": {},
+   "seed": false,
+   "title": "Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-11",
+   "version": "v1"
+  },
+  "2612.18126": {
+   "abstract": "Minimally invasive neurosurgery, such as intracerebral hemorrhage (ICH) evacuation, demands slender instruments with distal dexterity, yet few continuum surgical robots (CSRs) combine a millimeter-scale diameter with real-time shape feedback and closed-loop shape control. In this paper, a 2.2 mm hybrid robotic cannula (HRC) with a 0.85 mm working channel is presented, combining a pre-curved tube for follow-the-leader (FTL) motion with a cable-driven notched tip for dexterous manipulation. The cannula is designed with contact-aided notches and 45° cable routing to prevent overstrain and bending-back, and is driven by a compact actuation system. An all-grating-fiber (AGF) shape sensor is integrated, with extended Kalman filter-based curvature estimation, shape reconstruction for an off-centered fiber in an initially curved cannula, and sequential calibration. Using the real-time shape feedback, a task-dependent control framework is proposed, comprising a variable-length shape controller for FTL navigation without configuration-space planning and a hybrid tip-position controller with Gaussian process regression (GPR) compensation for distal manipulation. Experiments showed a mean shape-sensing error below 0.7~mm and FTL shape deviations below 3 mm, while GPR compensation reduced the maximum tip-tracking error by 63% and 32% in free space and a brain phantom, respectively. Teleoperated phantom ICH evacuation demonstrated system feasibility.}",
+   "added_at": "2026-12-14 04:29",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Junyan Yan",
+    "Gang Zhang",
+    "Yiang Lu",
+    "Jibiao Chen",
+    "Yufu Qiu",
+    "Zhenyu Liu",
+    "George Kwok Chu Wong",
+    "Yun-Hui Liu",
+    "Shing Shin Cheng"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.18126",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-11",
+   "scores": {},
+   "seed": false,
+   "title": "Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-11",
+   "version": "v1"
+  },
+  "2612.18760": {
+   "abstract": "Soft robotics are considered one of the most promising approaches towards fully collaborative robotic devices. Soft robotic systems are intrinsically safe due to their compliant nature. Using additive fabrication for the development of soft capacitive sensors, enables high flexibility and individualization capabilities in terms of design and material properties. In this work, we outline the sensorization of stretchable capacitive sensors for proximity and tactile detection. This sensor will represent an essential component of a soft robotic finger in future work. While the functional principle has already been shown previously, here we explore the design space further and perform more in depth test of the influences of the strain on the tactile measurements. The capacitive pad's sensitivity is evaluated by applying normal force on each sensor, where the applied force is ranged between 1N and 16N, with resultant capacitive change of the four tactile sensors between 1pF and 60pF. The capacitive pad's proximity sensor is tested using five different materials, with proximity range of 20mm, with change in capacitance between 0.1pF and 2.4pF. An essential aspect of soft robotics is that also the sensor may be subject to substantial deformations. We demonstrate that our proposed sensor design can withstand large strains of more than 35% while the sensitivity towards sensing normal forces does not significantly change. This demonstrates that the proposed sensor design will be suitable for various soft robotics applications, where large deformations may occur.",
+   "added_at": "2026-12-14 04:29",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Mohammad Alshawabkeh",
+    "Hosam Alagi",
+    "Stefan Escaida Navarro",
+    "Christian Duriez",
+    "Björn Hein",
+    "Hubert Zangl",
+    "Lisa-Marie Faller"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.18760",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "capacitive sens"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-11",
+   "scores": {},
+   "seed": false,
+   "title": "Highly Stretchable Additively Manufactured Capacitive Proximity and Tactile Sensors for Soft Robotic Systems",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-11",
    "version": "v1"
   }
  }

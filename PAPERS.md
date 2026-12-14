@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-13 14:56 ｜ 共 1912 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-14 04:29 ｜ 共 1916 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -11,7 +11,7 @@
 - [Sim（触觉仿真环境）](#sim) — 78 篇
 - [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 161 篇
 - [VTA（视觉-触觉-动作策略）](#vta) — 420 篇
-- [Other（其他触觉相关）](#other) — 1302 篇
+- [Other（其他触觉相关）](#other) — 1306 篇
 
 ## Sim
 
@@ -699,6 +699,10 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-11 |  **Highly Stretchable Additively Manufactured Capacitive Proximity and Tactile Sensors for Soft Robotic Systems** | Mohammad Alshawabkeh et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.18760) |
+| 2026-12-11 | 🖐 **Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery** | Junyan Yan et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.18126) |
+| 2026-12-11 | 🖐 **Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer** | Jack Goler et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.17795) · [Page](https://umi2umi.github.io) |
+| 2026-12-11 |  **Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies** | Deng Liang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.17870) |
 | 2026-12-10 |  **GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models** | Haijier Chen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.16438) |
 | 2026-12-10 |  **AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning** | Zhifei Teng et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.16464) |
 | 2026-12-10 | 🖐 **UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction** | Junyu Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.17239) · [Page](https://yuxuan-xue.com/upmimic) |
