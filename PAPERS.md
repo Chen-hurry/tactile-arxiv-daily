@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-15 10:55 ｜ 共 1926 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-15 20:50 ｜ 共 1926 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -104,8 +104,8 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-14 | 🖐 **VTL-GraphNet: A Graph-based Visual-Tactile-Language Fusion Framework with Derived High-level Semantic Priors** | Liang Li et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.21599) |
 | 2026-12-14 |  **Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs** | Xuyu Fan et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.21396) · [Code](https://github.com/fanxuyu02/CoFD) |
+| 2026-12-14 | 🖐 **VTL-GraphNet: A Graph-based Visual-Tactile-Language Fusion Framework with Derived High-level Semantic Priors** | Liang Li et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.21599) |
 | 2026-12-09 | 🖐 **Dataset as Policy: Generalizing Dexterity through Agentic Composition** | Jingliang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.14378) · [Page](https://jingliangli.com/DaP/) |
 | 2026-12-08 |  **PhysGuide: Steering Robotic Actions through Active Physical Perception** | Xiyu Zhu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.13239) |
 | 2026-12-08 |  **Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation** | Moyang Liu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.13532) · [Page](https://bl9cksheep.github.io/touch-in-the-loop/) |
@@ -705,10 +705,10 @@
 | 2026-12-14 | 🖐 **CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation** | Jia Zuo et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.22294) |
 | 2026-12-14 | 🖐 **SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning** | Yixuan Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.22349) · [Page](https://superdexgen-project.pages.dev/) |
 | 2026-12-13 | 🖐 **EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video** | Junzhe Wu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.20864) |
-| 2026-12-12 |  **AlignTac: Learning Precise Contact Geometry and Pose from Sparse Labels** | I-Hsuan Huang et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.20198) |
 | 2026-12-12 |  **Tactile sensors on Fin-Ray fingers for high-speed, high-accuracy robotic assembly** | Maria Luise Buschmann et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.19742) · [Code](https://github.com/mariabuschmann/Master-s-thesis-Buschmann) · [Page](https://youtube.com/shorts/Vry2bCzNbG0) |
-| 2026-12-12 | 🖐 **Intent-Driven Shared Autonomy Enables In-Hand Manipulation in Dexterous Teleoperation** | Han Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.20185) · [Page](https://hanyangclarence.github.io/said/) |
 | 2026-12-12 | 🖐 **Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation** | Junqi Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.19876) |
+| 2026-12-12 | 🖐 **Intent-Driven Shared Autonomy Enables In-Hand Manipulation in Dexterous Teleoperation** | Han Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.20185) · [Page](https://hanyangclarence.github.io/said/) |
+| 2026-12-12 |  **AlignTac: Learning Precise Contact Geometry and Pose from Sparse Labels** | I-Hsuan Huang et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.20198) |
 | 2026-12-11 | 🖐 **Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer** | Jack Goler et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.17795) · [Page](https://umi2umi.github.io) |
 | 2026-12-11 |  **Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies** | Deng Liang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.17870) |
 | 2026-12-11 | 🖐 **Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery** | Junyan Yan et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.18126) |
