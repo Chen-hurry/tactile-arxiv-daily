@@ -2,16 +2,16 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-14 16:16 ｜ 共 1916 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-15 10:55 ｜ 共 1926 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
 ## 目录
 
 - [Sim（触觉仿真环境）](#sim) — 78 篇
-- [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 161 篇
-- [VTA（视觉-触觉-动作策略）](#vta) — 420 篇
-- [Other（其他触觉相关）](#other) — 1306 篇
+- [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 163 篇
+- [VTA（视觉-触觉-动作策略）](#vta) — 421 篇
+- [Other（其他触觉相关）](#other) — 1313 篇
 
 ## Sim
 
@@ -104,6 +104,8 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-14 | 🖐 **VTL-GraphNet: A Graph-based Visual-Tactile-Language Fusion Framework with Derived High-level Semantic Priors** | Liang Li et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.21599) |
+| 2026-12-14 |  **Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs** | Xuyu Fan et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.21396) · [Code](https://github.com/fanxuyu02/CoFD) |
 | 2026-12-09 | 🖐 **Dataset as Policy: Generalizing Dexterity through Agentic Composition** | Jingliang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.14378) · [Page](https://jingliangli.com/DaP/) |
 | 2026-12-08 |  **PhysGuide: Steering Robotic Actions through Active Physical Perception** | Xiyu Zhu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.13239) |
 | 2026-12-08 |  **Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation** | Moyang Liu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.13532) · [Page](https://bl9cksheep.github.io/touch-in-the-loop/) |
@@ -146,7 +148,7 @@
 | 2026-10-14 |  **ForceBench: Benchmarking Force Integration for Robotic Manipulation** | Xuan Han et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2610.19604) · [Page](https://forcebench-platform.github.io/) |
 | 2026-10-14 | 🖐 **Tactile-Guided Robot Learning: From Representation Learning to Foundation Models** | Kiyanoush Nazari et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2610.20134) · [Page](https://sites.google.com/view/touch-in-robot-learning-review) |
 | 2026-10-14 | 🖐 **TacClaw-Infinity: A Large-Scale Vision-Tactile-Language-Action Dataset for Dexterous Manipulation** | Fucai Zhu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2610.20320) · [Code](https://github.com/tacclaw-infinity/TacClaw-Infinity) · [Page](https://tacclaw-infinity.github.io/) |
-| 2026-10-13 |  **Interaction Latents as Actions for Contact-Rich Manipulation** | Yuhang Zheng et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2610.18855) · [Page](https://mrsecant.github.io/ILA/) |
+| 2026-10-13 |  **ILA: Interaction Latents as Actions for Contact-Rich Manipulation** | Yuhang Zheng et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2610.18855) · [Page](https://mrsecant.github.io/ILA/) |
 | 2026-10-13 | 🖐 **FACT: A Multimodal Force-Action-Track Foundation Model for Human-to-Robot Dexterity** | Zhi Cao et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2610.19155) |
 | 2026-10-10 |  **DEFT-VLA: Stage-Localized Force Specialization for Contact-Rich Robotic Manipulation** | Zan Huang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2610.14854) |
 | 2026-10-07 |  **RLHND: Video Foundation Models as Physically Grounded Hand Trackers for Robot Learning** | Seungjun Moon et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2610.09455) · [Page](https://seungjun-moon.github.io/rlhnd/) |
@@ -272,6 +274,7 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-14 | 🖐 **DexMem: Powering Dexterity with Visual and Tactile Memory** | Haiyang Sun et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.21537) |
 | 2026-12-10 |  **TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events** | Zijian Wu et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.17163) · [Page](https://zijian-wu.github.io/TouchMeter/) |
 | 2026-12-09 | 🖐 **TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands** | Jingliang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.14276) · [Page](https://jingliangli.com/TACT/) |
 | 2026-12-08 | 🖐 **ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation** | Max Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.12760) · [Page](https://he-relier.github.io/ViTacDex/) |
@@ -699,6 +702,13 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-14 | 🖐 **CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation** | Jia Zuo et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.22294) |
+| 2026-12-14 | 🖐 **SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning** | Yixuan Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.22349) · [Page](https://superdexgen-project.pages.dev/) |
+| 2026-12-13 | 🖐 **EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video** | Junzhe Wu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.20864) |
+| 2026-12-12 |  **AlignTac: Learning Precise Contact Geometry and Pose from Sparse Labels** | I-Hsuan Huang et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.20198) |
+| 2026-12-12 |  **Tactile sensors on Fin-Ray fingers for high-speed, high-accuracy robotic assembly** | Maria Luise Buschmann et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.19742) · [Code](https://github.com/mariabuschmann/Master-s-thesis-Buschmann) · [Page](https://youtube.com/shorts/Vry2bCzNbG0) |
+| 2026-12-12 | 🖐 **Intent-Driven Shared Autonomy Enables In-Hand Manipulation in Dexterous Teleoperation** | Han Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.20185) · [Page](https://hanyangclarence.github.io/said/) |
+| 2026-12-12 | 🖐 **Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation** | Junqi Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.19876) |
 | 2026-12-11 | 🖐 **Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer** | Jack Goler et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.17795) · [Page](https://umi2umi.github.io) |
 | 2026-12-11 |  **Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies** | Deng Liang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.17870) |
 | 2026-12-11 | 🖐 **Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery** | Junyan Yan et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.18126) |
@@ -1066,7 +1076,7 @@
 | 2026-08-20 | 🖐 **GOAG: Generative and Object-Agnostic Grasp Planner for Dexterous Robotic Manipulation** | Julien Merand et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2608.19759) · [Page](https://cea-list.github.io/goagweb/) |
 | 2026-08-20 | 🖐 **CoToGrasp: Contact-Topology-Conditioned Dexterous Grasp Synthesis via Canonical Workspace Learning** | Julien Merand et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2608.19776) · [Page](https://cea-list.github.io/cotograspweb/) |
 | 2026-08-20 | 🖐 **Inter-X++: A Comprehensive Benchmark for Multimodal Human-Human Interaction Analysis** | Liang Xu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2608.20312) |
-| 2026-08-20 | 🖐 **Koala Gripper: Co-designing Robotic Grippers and Data-Capture Devices for Scaling Dexterous Manipulation Learning** | Amar Hajj-Ahmad et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2608.20546) · [Page](http://koalagripper.rai-inst.com) |
+| 2026-08-20 | 🖐 **Koala Gripper: Co-designing Robotic Grippers and Data-Capture Devices for Dexterous Manipulation Learning** | Amar Hajj-Ahmad et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2608.20546) · [Page](http://koalagripper.rai-inst.com) |
 | 2026-08-20 |  **Pneumatic Units for Logic-based Sequential Excitation (PULSE) in Wearable Haptic Devices** | Jessica Healey et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2608.20626) |
 | 2026-08-19 |  **VQC-ZTI: Variational Quantum Control for Zero Trust Protection of the Tactile Internet** | Mubassir Serneabat Sudipto et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2608.18572) |
 | 2026-08-19 | 🖐 **Hybrid Feedback Sampling for Sample-Efficient Model Predictive Control** | Chaoyi Pan et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2608.19443) |
