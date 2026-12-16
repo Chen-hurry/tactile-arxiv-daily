@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-16 06:42 ｜ 共 1937 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-16 12:49 ｜ 共 1937 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -104,8 +104,8 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-15 |  **Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors** | Wenrui Xie et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.24864) |
 | 2026-12-15 |  **A Few Minutes of Robot Motion Make Location Words Usable for a VLA** | Zhengcheng Shen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.23524) |
+| 2026-12-15 |  **Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors** | Wenrui Xie et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.24864) |
 | 2026-12-14 |  **Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs** | Xuyu Fan et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.21396) · [Code](https://github.com/fanxuyu02/CoFD) |
 | 2026-12-14 | 🖐 **VTL-GraphNet: A Graph-based Visual-Tactile-Language Fusion Framework with Derived High-level Semantic Priors** | Liang Li et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.21599) |
 | 2026-12-09 | 🖐 **Dataset as Policy: Generalizing Dexterity through Agentic Composition** | Jingliang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.14378) · [Page](https://jingliangli.com/DaP/) |
@@ -276,8 +276,8 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-15 | 🖐 **Object-Centric Tactile Sensing for Human-to-Robot Grasp Interaction** | Yatao Leng et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.24003) |
 | 2026-12-15 |  **UViP: Learning Action-Aligned Sensor Utility for Adaptive Visuotactile Manipulation** | Zihao Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.23979) · [Page](https://ggkiller-air.github.io/UViP-Page/) |
+| 2026-12-15 | 🖐 **Object-Centric Tactile Sensing for Human-to-Robot Grasp Interaction** | Yatao Leng et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.24003) |
 | 2026-12-14 | 🖐 **DexMem: Powering Dexterity with Visual and Tactile Memory** | Haiyang Sun et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.21537) |
 | 2026-12-10 |  **TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events** | Zijian Wu et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.17163) · [Page](https://zijian-wu.github.io/TouchMeter/) |
 | 2026-12-09 | 🖐 **TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands** | Jingliang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.14276) · [Page](https://jingliangli.com/TACT/) |
@@ -706,13 +706,13 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-15 |  **RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures** | Lei Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.24575) · [Code](https://github.com/yanglei18/RoboTouch) · [Page](https://yanglei18.github.io/RoboTouch-Project/) |
-| 2026-12-15 |  **Multimodal tactile dataset of 1,854 garments under motion-controlled robotic sliding** | Takekazu Kitagishi et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.23763) |
-| 2026-12-15 | 🖐 **Hierarchical Policy Learning for Dexterous Manipulation: Status and Future** | Yunsong Zhou et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.24999) · [Page](https://sage-physicalai.github.io/dexmanip_survey.github.io/) |
-| 2026-12-15 | 🖐 **CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement** | Xiangyu Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.23841) |
 | 2026-12-15 | 🖐 **EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry** | Yicheng Ma et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.23722) · [Page](https://envdex.github.io) |
-| 2026-12-15 |  **WeaveVLA: Should Long-Horizon Robot Policies Keep Their Weights Fixed?** | Guodong Du et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.24678) |
+| 2026-12-15 |  **Multimodal tactile dataset of 1,854 garments under motion-controlled robotic sliding** | Takekazu Kitagishi et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.23763) |
+| 2026-12-15 | 🖐 **CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement** | Xiangyu Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.23841) |
+| 2026-12-15 |  **RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures** | Lei Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.24575) · [Code](https://github.com/yanglei18/RoboTouch) · [Page](https://yanglei18.github.io/RoboTouch-Project/) |
 | 2026-12-15 |  **CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly** | Kei Suzuki et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.24612) |
+| 2026-12-15 |  **WeaveVLA: Should Long-Horizon Robot Policies Keep Their Weights Fixed?** | Guodong Du et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.24678) |
+| 2026-12-15 | 🖐 **Hierarchical Policy Learning for Dexterous Manipulation: Status and Future** | Yunsong Zhou et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.24999) · [Page](https://sage-physicalai.github.io/dexmanip_survey.github.io/) |
 | 2026-12-14 | 🖐 **CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation** | Jia Zuo et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.22294) |
 | 2026-12-14 | 🖐 **SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning** | Yixuan Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.22349) · [Page](https://superdexgen-project.pages.dev/) |
 | 2026-12-13 | 🖐 **EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video** | Junzhe Wu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.20864) |
