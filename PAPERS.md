@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-16 21:51 ｜ 共 1937 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-17 07:42 ｜ 共 1942 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -10,8 +10,8 @@
 
 - [Sim（触觉仿真环境）](#sim) — 78 篇
 - [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 165 篇
-- [VTA（视觉-触觉-动作策略）](#vta) — 423 篇
-- [Other（其他触觉相关）](#other) — 1320 篇
+- [VTA（视觉-触觉-动作策略）](#vta) — 425 篇
+- [Other（其他触觉相关）](#other) — 1323 篇
 
 ## Sim
 
@@ -276,6 +276,8 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-16 |  **asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger** | Jinqi Wei et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.26141) |
+| 2026-12-16 | 🖐 **DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation** | Xiangyu Chen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.25982) |
 | 2026-12-15 |  **UViP: Learning Action-Aligned Sensor Utility for Adaptive Visuotactile Manipulation** | Zihao Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.23979) · [Page](https://ggkiller-air.github.io/UViP-Page/) |
 | 2026-12-15 | 🖐 **Object-Centric Tactile Sensing for Human-to-Robot Grasp Interaction** | Yatao Leng et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.24003) |
 | 2026-12-14 | 🖐 **DexMem: Powering Dexterity with Visual and Tactile Memory** | Haiyang Sun et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.21537) |
@@ -706,6 +708,9 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-16 |  **Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact** | Manu Pareek et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.25707) |
+| 2026-12-16 |  **GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation** | GigaBrain Team et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.26856) · [Code](https://github.com/open-gigaai/giga-brain-r0) · [Page](https://gigaai.cc/blog/gigabrain-r0) |
+| 2026-12-16 |  **Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++** | Yixuan Zhou et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.25782) · [Code](https://github.com/IRMVLab/fetchbench-protocol) · [Page](https://irmvlab.github.io/fetchbench-leaderboard/) |
 | 2026-12-15 | 🖐 **EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry** | Yicheng Ma et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.23722) · [Page](https://envdex.github.io) |
 | 2026-12-15 |  **Multimodal tactile dataset of 1,854 garments under motion-controlled robotic sliding** | Takekazu Kitagishi et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.23763) |
 | 2026-12-15 | 🖐 **CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement** | Xiangyu Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.23841) |
