@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-18 07:04 ｜ 共 1949 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-18 18:14 ｜ 共 1949 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -104,9 +104,9 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-17 | 🖐 **WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming** | Ziqian Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.29333) |
 | 2026-12-17 |  **Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting** | Prathap Selvakumar | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.27750) |
 | 2026-12-17 |  **ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation** | Linqi Han et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.28978) · [Code](https://github.com/Linqi-Han/ForceLab) |
+| 2026-12-17 | 🖐 **WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming** | Ziqian Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.29333) |
 | 2026-12-15 |  **A Few Minutes of Robot Motion Make Location Words Usable for a VLA** | Zhengcheng Shen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.23524) |
 | 2026-12-15 |  **Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors** | Wenrui Xie et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.24864) |
 | 2026-12-14 |  **Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs** | Xuyu Fan et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.21396) · [Code](https://github.com/fanxuyu02/CoFD) |
@@ -712,9 +712,9 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-17 | 🖐 **GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?** | Wenhui Huang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.28344) |
 | 2026-12-17 |  **ViViTac: A Gripper with Vision, Vibration, and Tactile Sensing for Operating Hinged Tools** | Junhao Gong et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.28134) |
 | 2026-12-17 | 🖐 **PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models** | Shengyuan Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.28310) |
+| 2026-12-17 | 🖐 **GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?** | Wenhui Huang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.28344) |
 | 2026-12-16 |  **Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact** | Manu Pareek et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.25707) |
 | 2026-12-16 |  **Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++** | Yixuan Zhou et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.25782) · [Code](https://github.com/IRMVLab/fetchbench-protocol) · [Page](https://irmvlab.github.io/fetchbench-leaderboard/) |
 | 2026-12-16 |  **GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation** | GigaBrain Team et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.26856) · [Code](https://github.com/open-gigaai/giga-brain-r0) · [Page](https://gigaai.cc/blog/gigabrain-r0) |
