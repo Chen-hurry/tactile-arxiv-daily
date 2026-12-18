@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-17 18:32",
+ "last_update": "2026-12-18 07:04",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -33516,7 +33516,7 @@
    "version": "v1"
   },
   "2601.10930": {
-   "abstract": "A key challenge in contact-rich dexterous manipulation is the need to jointly reason over global geometry and nonsmooth contact dynamics. End-to-end policies bypass this complexity, but often require large amounts of data and transfer poorly from simulation to reality. We address the limitations with a simple insight: dexterous manipulation is inherently hierarchical--at a high level, a robot decides where to touch (geometry); at a low level it determines how to move the object through contact dynamics. Building on this insight, we propose a hierarchical RL--MPC framework in which a high-level reinforcement learning (RL) policy predicts a contact intention, a novel object-centric interface that specifies (i) an object-surface contact location and (ii) a post-contact object subgoal pose. Conditioned on the contact intention, a low-level contact-implicit model predictive control (MPC) optimizes local contact modes and real-time (re)plans through contact dynamics to generate robot actions that robustly move the object toward each subgoal. We evaluate the framework on non-prehensile tasks, including geometry-generalized pushing across diverse object shapes, pivoting/flipping-based object reorientation, and environment-assisted object repositioning. It achieves high success rate with substantially reduced data (40 times fewer RL decision steps and 2 times fewer control steps in the T-pushing comparison), highly robust performance, and zero-shot sim-to-real transfer.",
+   "abstract": "A key challenge in contact-rich manipulation is the need to jointly reason over global geometry and nonsmooth contact dynamics. End-to-end policies bypass this complexity, but often require large amounts of data and transfer poorly from simulation to reality. We address these limitations with a simple insight: contact-rich manipulation is inherently hierarchical---a robot must first decide where to touch and then how to contact (i.e., where to establish contact on the object before regulating contact modes and forces to achieve manipulation goals). Building on this insight, we propose a hierarchical RL--MPC framework bridged by the contact intention, an object-centric action space that also serves as the interface between the two levels. A high-level reinforcement learning (RL) policy predicts contact intentions, each specifying (i) a contact location on the object surface and (ii) a post-contact object subgoal pose. Conditioned on the contact intention, a low-level contact-implicit model predictive control (MPC) scheme performs real-time replanning through contact dynamics to generate robust robot actions that move the object to each subgoal. We evaluate the framework on geometry-generalized planar pushing and environment-assisted contact tasks (extrinsic dexterity). The results show 30x data efficiency compared to end-to-end RL, and achieve a nearly 90% success rate in sim-to-real transfer.",
    "added_at": "2026-09-15 17:42",
    "arxiv_categories": [
     "cs.RO"
@@ -33529,7 +33529,7 @@
    ],
    "code_url": null,
    "comment": "",
-   "hand": true,
+   "hand": false,
    "hidden": false,
    "id": "2601.10930",
    "modality": "unknown",
@@ -33551,8 +33551,8 @@
    "topics": [
     "VTA"
    ],
-   "updated": "2026-08-19",
-   "version": "v5"
+   "updated": "2026-12-16",
+   "version": "v6"
   },
   "2601.12796": {
    "abstract": "High-fidelity physics simulation is essential for scalable robotic learning, but the sim-to-real gap persists, especially for tasks involving complex, dynamic, and discontinuous interactions like physical contacts. Explicit system identification, which tunes explicit simulator parameters, is often insufficient to align the intricate, high-dimensional, and state-dependent dynamics of the real world. To overcome this, we propose an implicit sim-to-real alignment framework that learns to directly align the simulator's dynamics with contact information. Our method treats the off-the-shelf simulator as a base prior and learns a contact-aware neural dynamics model to refine simulated states using real-world observations. We show that using tactile contact information from robotic hands can effectively model the non-smooth discontinuities inherent in contact-rich tasks, resulting in a neural dynamics model grounded by real-world data. We demonstrate that this learned forward dynamics model improves state prediction accuracy and can be effectively used to predict policy performance and refine policies trained purely in standard simulators, offering a scalable, data-driven approach to sim-to-real alignment.",
@@ -80142,8 +80142,8 @@
     "Hanqing Cui",
     "Yufei Jia"
    ],
-   "code_url": null,
-   "comment": "",
+   "code_url": "https://github.com/EgoHOIR/EgoHOIR",
+   "comment": "Project page: https://egohoir.github.io/; Code: https://github.com/EgoHOIR/EgoHOIR",
    "hand": true,
    "hidden": false,
    "id": "2612.20864",
@@ -80156,7 +80156,7 @@
    "paxini": false,
    "pinned": false,
    "primary_category": "cs.CV",
-   "project_url": null,
+   "project_url": "https://egohoir.github.io/",
    "published": "2026-12-13",
    "scores": {},
    "seed": false,
@@ -80164,8 +80164,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-13",
-   "version": "v1"
+   "updated": "2026-12-17",
+   "version": "v2"
   },
   "2612.21396": {
    "abstract": "Robots rely on force feedback for manipulation when contact is hard to observe. Yet policies interpreting force history in isolation overlook end-effector motion under load. Initial resistance buildup and end-travel jams can generate nearly identical short force trajectories despite requiring opposite actions. For a button-pressing robot, releasing before the click fails the press, while pushing a jammed button risks damaging the mechanism. To address this, we develop a vision-language-action (VLA) policy that relates the force a robot feels to the motion it achieves. Starting at contact onset, the policy jointly encodes wrist force and torque with measured end-effector displacement in its first temporal layer, preserving how load and motion evolve together. For contact regimes where passive observations remain ambiguous, the controller triggers a brief, task-specific probe via observable contact rules, such as unloading and reloading along the contact axis. It stores the resulting response in memory so that the policy can use it even after the probe has left the observation window. We evaluate the policy on five simulated manipulation tasks and analyze held-out trajectories from a Flexiv robot. In simulated wiping, first-layer coupling increases the fraction of time within the target force range by over 41 percentage points on both in-distribution and out-of-distribution tests compared with matched separate encoders. On the Flexiv trajectories, coupled pretraining reduces five-step displacement prediction MSE by 48.7% relative to force-only pretraining. When a simulated button is jammed beyond recovery, the policy with active probing and memory achieves a qualified safe exit in 73.3% of trials, compared with 35.6% for its passive counterpart. Code and models will be released to facilitate future work. https://github.com/fanxuyu02/CoFD",
@@ -80550,8 +80550,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-15",
-   "version": "v1"
+   "updated": "2026-12-17",
+   "version": "v2"
   },
   "2612.23979": {
    "abstract": "Effective visuotactile manipulation requires robots to adaptively exploit vision and touch as contact conditions evolve. However, imitation learning supervises what action to take without explicitly supervising which sensory observations are informative for that action. We introduce UViP, a framework that extracts continuous, signed sensor utility from expert demonstrations without additional annotation. UViP measures how masking each sensor group changes a frozen teacher's loss on the demonstrated action. A student policy predicts these window-level utilities from its observation history and uses them to modulate sensory features and guide attention. On ManiFeel, aligning utility targets with their demonstration windows improves mean success by 7 percentage points over shuffling targets within tasks. Conditioning both feature modulation and attention on predicted utility outperforms conditioning attention alone on all nine tasks. UViP improves mean success across three simulation benchmarks spanning three policy architectures, with gains of 11.4 and 22.5 percentage points over Diffusion Policy on ManiFeel and real-world dual-arm tasks, respectively.",
@@ -80824,7 +80824,6 @@
     "Kaifeng Zhang",
     "Yunzhe Pan",
     "Guanqi He",
-    "Xinyu Chen",
     "Letian Wang",
     "Jianyu Chen",
     "Lixin Xu",
@@ -80863,8 +80862,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-15",
-   "version": "v1"
+   "updated": "2026-12-17",
+   "version": "v2"
   },
   "2612.25707": {
    "abstract": "Fingertip tactile sensors can detect local slip before a grasp fails, but local slip can also occur during successful grasps. We study this distinction in 2,800 simulated MuJoCo episodes across five grippers and seven manipulation tasks. A heuristic tactile shear-lag detector reaches 0.978 AUROC against zero-slip holds and 0.640 when all held grasps are included. On held-out Stribeck test episodes at a 5% target false-positive rate, tactile-wrist concatenation catches 53.4% of failures with 58.0 ms median warning, while FiLM fusion catches 51.7% with 75.0 ms median warning. Warning times describe each method's caught failures. A bounded proportional reflex rescues 41.3% of feasible slips without crushing, versus 38.7% for cost-aware PPO. PPO reduces slip crush from 26.7% to 24.0% and excess grip impulse from 0.82 to 0.69 N s. A separate 60-episode 3D simulation shows a similar evaluation gap and illustrates bounded reflex control without establishing transfer of the trained 1-DoF PPO policy. All experiments are in simulation.",
@@ -81070,6 +81069,312 @@
     "Other"
    ],
    "updated": "2026-12-16",
+   "version": "v1"
+  },
+  "2612.27334": {
+   "abstract": "Evidence on how well robot foundation models generalize, or why they fail, is often inconclusive. Real-world evaluations rarely vary camera viewpoints, object layouts, or task structure independently, and the training data of most large robot models is not available for auditing. Simulation benchmarks are reproducible, but they rarely provide large-scale training data or control over how that data is generated. This paper presents ToyBlocks, a simulation framework for contact-rich and non-prehensile manipulation of semantically annotated blocks, in which one symbolic task specification drives data generation, policy training, and evaluation. ToyBlocks generates verified long-horizon demonstrations without teleoperation by sequencing motion-planned and reinforcement-learned skills with a task and skill planner across hundreds of parallel environments, trains hierarchical and end-to-end policies on the resulting data, and evaluates them with predicate-based measures of success and partial progress. Because the same specification is available at evaluation time, ToyBlocks can withhold parts of the task space by construction and replace either level of a hierarchical policy with an oracle. We use ToyBlocks for five studies. They show that fine-tuned vision-language-action models generalize poorly to withheld workspace regions and stack heights, and that simple changes to the training data recover much of the lost success; that the failures of a hierarchical VLA can be attributed to its planner or to its controller; that a frontier model acting through ToyBlocks skills plans reliably but makes perceptual errors; that video world models predict block interactions better than latent ones; and that policies trained only on ToyBlocks data transfer to a physical robot zero-shot. We release all code, data, models, and training recipes.",
+   "added_at": "2026-12-18 07:04",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "authors": [
+    "Naman Shah",
+    "Yejin Kim",
+    "Rohun Tripathi",
+    "Sumeet Batra",
+    "Xinyu Zhang",
+    "Tobias Jülg",
+    "Jason Lee",
+    "Jordi Salvador",
+    "Stone Tao",
+    "Yichen Wei",
+    "Alvaro Herrasti",
+    "Harikrishnan Seetharaman",
+    "Rose Hendrix",
+    "Benned Hedegaard",
+    "Dongwon Son",
+    "Wilbert Pumacay",
+    "Yiqing Xu",
+    "Winson Han",
+    "Haibo Zhao",
+    "Eli VanderBilt",
+    "Arth Shukla",
+    "Cornelius Braun",
+    "Yi Ru Wang",
+    "Ge Yan",
+    "Jesse Zhang",
+    "Max Argus",
+    "Florian Shkurti",
+    "Dieter Fox"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.27334",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-16",
+   "scores": {},
+   "seed": false,
+   "title": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-16",
+   "version": "v1"
+  },
+  "2612.27750": {
+   "abstract": "A vision-language model (VLM) can name a container from a photo. It cannot see how heavy the container is, and behind an opaque or metal wall it cannot see what is inside. In a nuclear glovebox, a wrong guess can send free liquid to a solid-waste drum or crush a fragile container. We built a robot that treats each VLM statement as a claim to check. It tests the claim with cheap physical probes and hands the container to a human operator when it is still unsure. One particle belief over container type, contents, fill and mass takes in four kinds of evidence: the VLM, a capacitive fingertip that senses contents through the wall, a 3 cm lift that weighs the container, and a sideways shake that makes free liquid slosh. Placement uses an asymmetric Bayes rule with a reject option. Seventeen robots, each one component apart from another, run in MuJoCo on the same 400 held-out scenes, with claims from a real VLM (Qwen3-VL-8B) on rendered images, and are compared with exact paired tests. Most of the safety comes from a strict limit on the solid drum: a robot forced to act on every container drops from 16.5% to 2.0% unsafe endings. Checking the VLM is safer than believing it (1.25% vs 3.5% unsafe, p = 0.004), but it costs autonomy: 77.25% of containers are handed over, nearly all of them metal. The shake works through any wall and lifts the share sorted without help from 21% to 53.5%, including 88 of 200 metal containers. A tabular credit-assignment learner, Visual Causal-chain Bookmarking (VCBM), learns when to probe and where to place from a final score alone. It matches the hand-written rule with fewer tests, and it can learn what quantised raw sensor readings mean without a physics model (44.5% sorted). The sensors are simulated with the same measurement equations the estimator uses, so these accuracies are an upper bound.",
+   "added_at": "2026-12-18 07:04",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.LG"
+   ],
+   "authors": [
+    "Prathap Selvakumar"
+   ],
+   "code_url": null,
+   "comment": "13 pages, 7 figures, 5 tables",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.27750",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-17",
+   "scores": {
+    "VTLA": 6.0
+   },
+   "seed": false,
+   "title": "Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-12-17",
+   "version": "v1"
+  },
+  "2612.28134": {
+   "abstract": "Operating unfixtured hinged tools such as scissors and pliers requires driving rotating handles while tracking tool geometry, lever arm, and stroke progress. This article presents ViViTac, a linear-drive multimodal gripper that actuates hinged tools through compliant fork slots and senses them inside its fingers. Reflective films split each camera frame into two tactile pad views and one visual view, while a PCB-mounted microphone records structure-borne vibration. After pickup, paired visual views identify the tool, and tactile probing estimates handle length for a planar hinge model. During each closure, vibration sensing detects the cut event to stop the stroke and set the next advance and turning center. Across five scissors, ViViTac achieved 98.1% test identification accuracy, 1.11 mm mean absolute error in handle length, and 69/70 cut detections with 0/80 false triggers. Across 50 eight-layer cutting trials per configuration, ViViTac reached 88% success versus at most 18% without vision, tactile probing, or vibration. Handle-length error was 2.55 mm across nine unseen tools, and the same grasp and rotation law drove straight-handled pliers to unscrew a nut.",
+   "added_at": "2026-12-18 07:04",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Junhao Gong",
+    "Hourong Huang",
+    "Chuqiao Lyu",
+    "Shoujie Li",
+    "Xiaojun Liang",
+    "Wenbo Ding"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.28134",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-17",
+   "scores": {},
+   "seed": false,
+   "title": "ViViTac: A Gripper with Vision, Vibration, and Tactile Sensing for Operating Hinged Tools",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-17",
+   "version": "v1"
+  },
+  "2612.28310": {
+   "abstract": "Bimanual piano playing is a demanding test of dexterous manipulation. Reinforcement learning for this task typically trains a separate model-free policy for each piece over millions of environment steps, and the contact physics it acquires remains implicit in a value function tied to that piece's score. Different pieces, however, share the same hand and key dynamics and differ only in the score, which also specifies the reward directly. We introduce PianoDream, a differentiable world-model reinforcement learning method that learns a single score-independent model of these dynamics and turns a score into motion by differentiating its reward through a few predicted steps. Three designs adapt it to contact-rich control: idle fingers are prepared before their notes, short rollouts cover the near-term effects of each action, and state values are learned at real states for the current policy. Across the 12 ETUDE-12 pieces, PianoDream reaches a mean F1 of 0.785, compared with 0.561 for DroQ, scores higher on every piece, and reaches 0.522 after only 64k environment steps, compared with 0.122. One multi-piece PianoDream policy plays ten held-out pieces zero-shot with F1 0.516, compared with 0.270 for DroQ. Our analysis bounds the policy-gradient error by model and critic errors, explaining why a few model steps from real states suffice and why experience transfers across pieces only with reachable goals.",
+   "added_at": "2026-12-18 07:04",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Shengyuan Wang",
+    "Chunjia Zhu",
+    "Fengli Xu",
+    "Wei Wu",
+    "Chen Gao",
+    "Yong Li"
+   ],
+   "code_url": null,
+   "comment": "30 pages, 7 figures, 21 tables",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.28310",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-17",
+   "scores": {},
+   "seed": false,
+   "title": "PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-17",
+   "version": "v1"
+  },
+  "2612.28344": {
+   "abstract": "Recent work has shown that robot-use agents (RUA) can develop policies for gripper-based manipulation through online exploration and recursive self-improvement (RSI). Yet it remains unclear how far RUA can reach in dexterous manipulation across embodiments. A central challenge is that coordinating multiple fingers for stable manipulation requires physical knowledge of each dexterous hand, which varies across embodiments, and inference of contact states that vision alone cannot reliably reveal. To bridge this gap, we present GrimoDex, a physically grounded RUA framework for cross-embodiment dexterous manipulation that follows the code-as-policy (CaP) paradigm. Our key idea is to guide exploration across embodiments with physical knowledge while leveraging tactile feedback to refine policies. GrimoDex combines this knowledge with object-agnostic gestures and robot-agnostic primitives to discover object-centric grasps and accumulate reusable skills across tasks. At test time, the resulting policies run as standalone programs without demonstrations or language model calls. Across all 26 contact-rich bimanual tasks and 12 arm--hand configurations in Bench2Dex, GrimoDex achieves the state-of-the-art success rate of 80.3%, outperforming all the existing vision-language-action models, world action models, and RUA on the leaderboard. Our primary aim, however, is to understand what determines this performance. By tracing policy revisions across trials and conducting targeted ablations, we derive four insights into what enables and limits RUA in dexterous manipulation. At this early stage of RUA research, we hope our findings guide efforts to scale dexterous manipulation for agentic robots with fewer human demonstrations and that our programs can in turn generate demonstrations for cross-embodiment policy learning.",
+   "added_at": "2026-12-18 07:04",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Wenhui Huang",
+    "Tianyu Li",
+    "Yuman Gao",
+    "Daoyuan Zhu",
+    "Jianfei Yang"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.28344",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-17",
+   "scores": {
+    "VTLA": 2.5
+   },
+   "seed": false,
+   "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-17",
+   "version": "v1"
+  },
+  "2612.28978": {
+   "abstract": "Force/torque feedback complements vision and helps robots regulate contact in manipulation. Yet varying observation and control settings across studies hinder comparing policy force integration. We introduce ForceLab, an eight-task simulation benchmark spanning stable holding, contact sensing and regulation, constrained assembly, and sustained sliding contact. It unifies visual, force/torque, and action interfaces with matched demonstrations, training budgets, and evaluation. We compare force encoding and fusion architectures and study the role of force history. On four representative tasks, force-aware mixture-of-experts fusion yields the highest mean success and best contact-process metrics. With a fixed architecture, multi-step force inputs boost eight-task mean success by 11.50 percentage points (pp) over a single step. For Diffusion Policy, a vision-action policy, and GR00T N1.7, a vision-language-action model, this setup raises eight-task mean success by 24.38 and 23.50 pp over force-free baselines, respectively. Our findings guide force-aware policy design, and ForceLab offers a reusable testbed to explore and evaluate force integration under diverse contact conditions. The benchmark and code are publicly available at https://github.com/Linqi-Han/ForceLab.",
+   "added_at": "2026-12-18 07:04",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Linqi Han",
+    "Yifu Yuan",
+    "Yaoting Huang",
+    "Shuoheng Zhang",
+    "Xianze Yao",
+    "Jiarui He",
+    "Chengwen Li",
+    "Pengyi Li",
+    "Hongyao Tang",
+    "Yan Zheng",
+    "Jianye Hao"
+   ],
+   "code_url": "https://github.com/Linqi-Han/ForceLab",
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.28978",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "force/torque"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-17",
+   "scores": {
+    "VTLA": 7.0
+   },
+   "seed": false,
+   "title": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-12-17",
+   "version": "v1"
+  },
+  "2612.29333": {
+   "abstract": "Can a vision-language model (VLM) use its knowledge of a task to control a dexterous hand without being queried at every control step? We introduce WISP (Weight-space Iterative Synthesis of Policies), in which a VLM designs a small neural network and writes its weights from scratch. During each rollout, the network controls the hand using joint and tactile feedback. Between rollouts, the VLM reviews camera images and sensor traces to revise the policy without gradients, demonstrations, rewards, or success labels. In simulation, WISP used at most 32 rollouts per task and achieved success rates within 2.5 percentage points of those of proximal policy optimization on all three tasks, which required tens of thousands of rollouts. On real hardware, WISP developed policies for six tasks in 2--13 rollouts (3.3--20 minutes) per task, with three policies succeeding in all 30 evaluation runs.",
+   "added_at": "2026-12-18 07:04",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Ziqian Wang",
+    "Haoyang Wu",
+    "Fan Yang",
+    "Dmitry Berenson"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.29333",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-17",
+   "scores": {
+    "VTA": 12.0,
+    "VTLA": 6.0
+   },
+   "seed": false,
+   "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+   "topics": [
+    "VTA",
+    "VTLA"
+   ],
+   "updated": "2026-12-17",
    "version": "v1"
   }
  }
