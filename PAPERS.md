@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-21 07:46 ｜ 共 1961 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-21 21:46 ｜ 共 1961 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -281,9 +281,9 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-18 |  **Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use** | Yuka Ariki et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.30865) |
-| 2026-12-18 | 🖐 **TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control** | Zhaoyang Liu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.30622) |
 | 2026-12-18 | 🖐 **Dexterous In-Hand Reorientation via Proprioceptive World Action Model** | Zitong Feng et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.30207) |
+| 2026-12-18 | 🖐 **TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control** | Zhaoyang Liu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.30622) |
+| 2026-12-18 |  **Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use** | Yuka Ariki et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.30865) |
 | 2026-12-17 | 🖐 **WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming** | Ziqian Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.29333) |
 | 2026-12-16 | 🖐 **DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation** | Xiangyu Chen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.25982) |
 | 2026-12-16 |  **asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger** | Jinqi Wei et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.26141) |
@@ -717,12 +717,12 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-18 | 🖐 **UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation** | Zixun Jiao et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.30212) |
-| 2026-12-18 | 🖐 **DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model** | Haoyu Zhao et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.30130) · [Page](https://gulucaptain.github.io/DexSkydive/) |
-| 2026-12-18 | 🖐 **InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation** | Yufei Zhu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.29980) |
 | 2026-12-18 | 🖐 **DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs** | Zhibo Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.29869) |
-| 2026-12-18 |  **The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success** | Kübra Karacan et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.30564) |
 | 2026-12-18 |  **EventVLA: Where Actions Meet the World** | Dian Zhou et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.29910) · [Page](https://augwrite.github.io/EventVLA/) |
+| 2026-12-18 | 🖐 **InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation** | Yufei Zhu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.29980) |
+| 2026-12-18 | 🖐 **DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model** | Haoyu Zhao et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.30130) · [Page](https://gulucaptain.github.io/DexSkydive/) |
+| 2026-12-18 | 🖐 **UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation** | Zixun Jiao et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.30212) |
+| 2026-12-18 |  **The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success** | Kübra Karacan et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.30564) |
 | 2026-12-17 |  **ViViTac: A Gripper with Vision, Vibration, and Tactile Sensing for Operating Hinged Tools** | Junhao Gong et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.28134) |
 | 2026-12-17 | 🖐 **PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models** | Shengyuan Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.28310) |
 | 2026-12-17 | 🖐 **GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?** | Wenhui Huang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.28344) |
