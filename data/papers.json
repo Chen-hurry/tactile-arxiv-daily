@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-22 07:53",
+ "last_update": "2026-12-22 19:58",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -65785,7 +65785,7 @@
    "version": "v2"
   },
   "2610.10855": {
-   "abstract": "Monocular videos of human manipulation provide abundant dexterous demonstrations, yet reconstructing hand-object interaction from a single view and transferring it to robot hands remain difficult, limiting their direct use for robot execution. Prior methods either require task-specific RL training, limiting scalability, or assume clean motion-capture trajectories and thus cannot operate directly on video. We present OmniHOI, a pipeline that turns an RGB video of hand-object interaction into an interaction-faithful trajectory on dexterous hands. The key idea is to enforce physical consistency using the evidence available at each stage: image evidence during reconstruction, contact geometry during retargeting, and dynamics during physics-in-the-loop refinement. Each stage optimizes the corresponding representation directly, correcting errors before they propagate downstream or must be absorbed by a learned policy. Across 150 motion-capture trajectories transferred to each of five dexterous hands with 6 to 22 DoF, we achieve 39-89% success, compared with at most 31% for prior transfer methods. On 60 monocular video clips, we achieve 53% success, compared with 28% for the best prior video-to-robot pipeline. Its trajectories also execute on a real bimanual robot across diverse tasks.",
+   "abstract": "Monocular videos provide abundant demonstrations of dexterous manipulation, yet a robot hand can match the demonstrated finger poses and still fail to lift the object. Many existing pipelines require task-specific policy training or start from clean motion-capture trajectories. We present OmniHOI, a three-stage pipeline that turns a single RGB video into a manipulation trajectory for a dexterous robot hand without task-specific training. Keyframe reconstruction selects frames based on hand motion and uses image and geometric cues to recover hand and object poses and distinguish contact from occlusion. Contact-aware retargeting preserves each finger's contact region on the object while correcting penetrations caused by differences in hand geometry. Physics-in-the-loop trajectory refinement optimizes the robot hand's keyframes in simulation so that its contact forces reproduce the observed object motion. Across 150 motion-capture trajectories transferred to each of five dexterous hands with 6 to 22 DoF, we achieve 39-89% success, compared with at most 31% for prior transfer methods. On 60 monocular video clips, we achieve 53% success, compared with 28% for the best prior video-to-robot pipeline. We also execute OmniHOI trajectories on a real bimanual robot across diverse tasks.",
    "added_at": "2026-10-09 07:56",
    "arxiv_categories": [
     "cs.RO"
@@ -65821,8 +65821,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-10-14",
-   "version": "v2"
+   "updated": "2026-12-21",
+   "version": "v3"
   },
   "2610.11054": {
    "abstract": "Soft pneumatic actuators are widely used in soft robotics. However, their actuation modes are typically fixed by internal chamber designs or reinforcements, making post fabrication reconfiguration difficult. This paper presents a reconfigurable fabric-based pneumatic actuator that enables rapid, tool free, and reusable switching among multiple actuation modes by attaching constraint fabric modules to a buttoned textile sleeve. By rearranging low-stretch constraint parts on a single actuator body, the proposed system realizes four actuation modes isotropic expansion, contraction, bending, and twisting without redesigning or disassembling the actuator.We further introduce an attachable capacitive fabric-based tactile sensor module that can be mounted at arbitrary locations on the actuator surface for task dependent contact sensing. Experiments demonstrated an elongation ratio of 1.2, a maximum bending angle of approximately 60 degrees, and a twisting angle of approximately 90 degrees at 24 kPa, while achieving blocking forces exceeding 10 N across all modes. The tactile sensor exhibited a monotonic, force-dependent increase in capacitance with low hysteresis (approximately 12%) and stable cyclic responses under preload. Finally, we constructed soft robotic arms composed of multiple actuators and demonstrated in situ motion reconfiguration for grasping by changing the attached constraint patterns. These results indicate that the proposed modular constraint and sensing framework improves the functional adaptability of fabric-based soft robots while preserving a simple, robust actuator structure.",
@@ -82232,6 +82232,198 @@
    "title": "MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation",
    "topics": [
     "VTA"
+   ],
+   "updated": "2026-12-21",
+   "version": "v1"
+  },
+  "2612.34891": {
+   "abstract": "Fine-grained manipulation is often decided by millimeters, yet robot agents built on large language models (LLMs) plan mainly from images and observe contact forces only after an action has failed. We introduce FoCo-WAM, a force-enhanced counterfactual world action model that equips an LLM planner with physical foresight before acting. Given a proposed motion, FoCo-WAM predicts how contact forces and physical outcomes (such as jamming, slip, or obstructed motion) will change relative to holding still, so the planner can identify failure modes and refine the action before execution. We pre-train visuo-tactile priors on 1,000 h of human demonstrations and transfer them into a single task-agnostic dual-arm model trained with scale-normalized objectives that prevent action-ignoring shortcuts. At inference time, FoCo-WAM evaluates local action perturbations at low latency, calibrates force scale online to unseen contact stiffnesses, and uses uncertainty gating to regulate when counterfactual guidance modifies a proposed action. Across five contact-rich bimanual tasks in RoboDojo, an LLM agent equipped with FoCo-WAM more than doubles average stage progress over vision alone (20.8 to 42.2 out of 100) and outperforms reactive force feedback (24.1) by 18.1 points; on a physical dual-arm robot, it lifts task success from 30% to 70% over vision alone. We will release our code, pre-trained models, and human visuo-tactile dataset.",
+   "added_at": "2026-12-22 19:58",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Jiachen Zhang",
+    "Kexin Chen",
+    "Wei Cheng",
+    "Junlin Wu",
+    "Binbin Chen",
+    "Yongxiang Tang",
+    "Jingyuan Zhang",
+    "Yuyang Du",
+    "Shentao Qin"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.34891",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-21",
+   "scores": {
+    "VTA": 6.2,
+    "VTLA": 12.0
+   },
+   "seed": false,
+   "title": "FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents",
+   "topics": [
+    "VTLA",
+    "VTA"
+   ],
+   "updated": "2026-12-21",
+   "version": "v1"
+  },
+  "2612.35054": {
+   "abstract": "Which details should a robot remember most precisely? Minimizing action error can lead a vision-language-action policy to preserve the wrong information. On RoboMME's RouteStick task, the public LTM-$π$ policy completed 53 of 128 episodes with one compressed memory and 17 with another. The more successful memory had higher mean action error but lower error when the robot chose its next target at each segment start. We derive closed-loop reverse water-filling by comparing the deviation that survives feedback with the physical margin available at the critical moment. The rule weights squared cue error by $(GJ/τ)^2$, combining action sensitivity $J$, closed-loop gain $G$ and effective tolerance $τ$. When $G/τ$ is constant, the rule recovers action-consistent allocation. With two bytes of memory in a simulated cabinet, favoring route over wrist precision raised contact-free placement by 52.1 percentage points with narrow rails but lowered it by 10.4 points with wider rails and a larger pin. Calibration predicted the highest-scoring split on each fixture before evaluation, while action error favored the wrist on both. When we weighted both codebook learning and encoding by consequence, the ranking also reversed for numerical cues and, on 16 new layouts, for cues read from video. The resulting design rule is to give the next bit to the cue whose error consumes the largest share of the available margin after feedback.",
+   "added_at": "2026-12-22 19:58",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.LG"
+   ],
+   "authors": [
+    "Chongyi Wang",
+    "Jianing Liang",
+    "Jiacheng Qv",
+    "Jiarui Zhu",
+    "Xiaoting Ye",
+    "Hengyang Zhou",
+    "Jianshan Yang",
+    "Yipeng Yu",
+    "Jian Huang"
+   ],
+   "code_url": null,
+   "comment": "12 pages including supplementary material, 4 figures. Chongyi Wang and Jianing Liang contributed equally. Yipeng Yu and Jian Huang jointly supervised this work. Primary corresponding author: Jian Huang",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.35054",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-21",
+   "scores": {},
+   "seed": false,
+   "title": "Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-21",
+   "version": "v1"
+  },
+  "2612.35138": {
+   "abstract": "We study how a single agent coordinates locomotion and manipulation on simulated bipedal humanoids and wheeled robots. Given onboard observations, GPT-6.3 Astra issues direct commands or writes programs that respond to sensor feedback. Across 10 simulation benchmarks, the agent passed 72 of 145 tasks (49.66%) with one seed per task and no vision-language-action policy. We used benchmark task predicates under local budgets and termination rules that differ from published protocols. Programs accounted for 96.0% of tool calls. In 5,315 action receipts, we found evidence contradicting at least one expected effect in 30 successful episodes. Conversely, 52 unsuccessful episodes included a verified effect. In a separate LocoMan study without programs or task skills, the model passed 3 of 6 trials with a balance controller. We compare successful transport with failed grasps to examine when contact timing, visual feedback and whole-body support matter.",
+   "added_at": "2026-12-22 19:58",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "authors": [
+    "Jun Xue",
+    "Wei Zhang"
+   ],
+   "code_url": null,
+   "comment": "Technical report, v1. 12 pages, 5 figures, 7 tables",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.35138",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-21",
+   "scores": {},
+   "seed": false,
+   "title": "A Cross-Embodiment Agent for Humanoid Loco-Manipulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-21",
+   "version": "v1"
+  },
+  "2612.35449": {
+   "abstract": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a general-purpose VLM for semantic reasoning and an embodied foundation model for reactive physical control, and instantiate the latter as a Dexterous World-Language-Action (DexWLA) model. We design DexWLA around three core capabilities: (i) multi-granularity instruction following with diverse linguistic and visual prompts, (ii) heterogeneous data integration, from egocentric videos to teleoperated tactile recordings, and (iii) omni-world modeling with privileged information about physical dynamics across modalities. We also develop an agentic harness to connect DexWLA with the VLM through multimodal prompts and a critic, for real-time human-robot interaction and closed-loop recovery. As we scale egocentric video pre-training to 32k hours, DexWLA shows a more favorable scaling law on dexterous hand tasks than on parallel-jaw gripper tasks, with success rate gains 2.4x as large under matched downstream supervision. In simulation, DexWLA achieves state-of-the-art results on MoMaInf Kitchen10 with the 22-DoF Sharpa W01 hand, as well as Bench2Dex, DexJoCo, and RoboCasa-GR1. On the real-world Sharpa North platform, DexWLA runs at 25 Hz, achieves 65% zero-shot success rate on 10 diverse tasks, and outperforms the strongest baselines by up to 35% on 6 contact-rich tasks after fine-tuning. Our agentic system reacts to user interruptions in 146.6 ms on average. In a puzzle game with external disturbances, it completes 92.1% of puzzles, whereas a Code as Policy baseline completes only 55.6%.",
+   "added_at": "2026-12-22 19:58",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "authors": [
+    "Sharpa",
+    ":",
+    "Shuai Chen",
+    "Yiming Chen",
+    "Yiyang Chen",
+    "Zhongxi Chen",
+    "Zhijie Deng",
+    "Xiaoyang Du",
+    "Haotian He",
+    "Xiao Huang",
+    "Jiachun Jin",
+    "Jiacheng Li",
+    "Yaping Li",
+    "Zhanhui Lin",
+    "Xiangcheng Liu",
+    "Zhihong Liu",
+    "Haonan Wang",
+    "Yiqing Wang",
+    "Xiaoqian Wu",
+    "Ziheng Xi",
+    "Xiao Xia",
+    "Wei Xiao",
+    "Congsheng Xu",
+    "Yi Yang",
+    "Mingzhe Ye",
+    "Wenchao Yue",
+    "Qi Zhang",
+    "Zhisheng Zheng",
+    "Jianbo Zhou",
+    "Zetong Zhou"
+   ],
+   "code_url": null,
+   "comment": "54 pages, 34 figures, 8 tables. Project page: https://dexwla.github.io",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.35449",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://dexwla.github.io",
+   "published": "2026-12-21",
+   "scores": {
+    "VTA": 6.2,
+    "VTLA": 16.0
+   },
+   "seed": false,
+   "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+   "topics": [
+    "VTLA"
    ],
    "updated": "2026-12-21",
    "version": "v1"
