@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-21 21:46",
+ "last_update": "2026-12-22 07:53",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -47933,6 +47933,60 @@
    "updated": "2026-06-16",
    "version": "v1"
   },
+  "2606.17511": {
+   "abstract": "Collecting high-quality robot demonstrations in the real world is labor-intensive, costly, and difficult to scale. We introduce MagicSim, a full-stack simulation infrastructure that offers a path to infinite data for embodied AI through efficient, scalable, automated data collection. MagicSim can automatically generate long-horizon dexterous streams of multi-level, verified robot trajectories without human or real-world demonstrations. It integrates rendering and multiphysics simulation with low-level robot control, motion planning, reusable skills, and high-level task reasoning in a single pipeline. MagicSim scales data collection in diverse virtual worlds without requiring physical robots or dedicated facilities. Heterogeneous parallelism lets robots perform different tasks in distinct scenes under a shared physics clock. With asynchronous collection, each environment verifies outcomes, saves successful trajectories, and resets without waiting for longer tasks to finish. Reset and replay enable low-cost retries and counterfactual comparisons from the same initial state. MagicSim supports tasks ranging from contact-rich assembly with parallel grippers, in-hand manipulation with dexterous hands, and mobile and loco-manipulation for home assistance to interaction between robots and human avatars, and reliable and fast execution in bio and industrial scenarios. Each trajectory pairs actions in the robot's native control space with synchronized visual observations and proprioceptive states, optionally enriched with tactile feedback and vision-language annotations. These trajectories provide direct supervision for vision-language-action and world action models and can support the mid-training of general-purpose models. Aligned depth maps, object poses, contact forces, and optical flow further support spatial understanding, physical reasoning, and video generation.",
+   "added_at": "2026-12-22 07:53",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+   ],
+   "authors": [
+    "Haoran Lu",
+    "Songling Liu",
+    "Mutian Shen",
+    "Yu Xiao",
+    "Yiqi Lyu",
+    "Yihao Tao",
+    "Yanxin Peng",
+    "Shuyang Yu",
+    "Shang Wu",
+    "Chuye Hong",
+    "Guo Ye",
+    "Yue Chen",
+    "Jianshu Zhang",
+    "Ruihai Wu",
+    "Wei Zhan",
+    "Zhaoran Wang",
+    "Han Liu"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2606.17511",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-06-16",
+   "scores": {
+    "VTLA": 2.5
+   },
+   "seed": false,
+   "title": "MagicSim: A Path to Infinite Data for Embodied AI",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-19",
+   "version": "v3"
+  },
   "2606.18092": {
    "abstract": "Cross-end-effector grasp generation seeks a unified model that generalizes across objects and across embodiments ranging from parallel grippers to dexterous end effectors. Existing grasp generators are typically designed for a fixed embodiment or encode embodiment identity with a static descriptor, which weakens transfer when topology, actuation coupling, and contact geometry differ substantially. We present EAGG, an embodiment-aligned grasp generator that represents each embodiment with a topology-aware end-effector graph and an embodiment-specific low-dimensional end-effector control space. A frozen end-effector-cognition backbone converts the current articulated state into geometry-aware tokens that act as a reusable morphology prior, and iterative geometry injection refreshes these tokens throughout sampling so that conditioning remains synchronized with the evolving end-effector geometry. On the MultiGripperGrasp benchmark, EAGG reaches 56.17% average success across six training end effectors, remaining within 1.10 percentage points of specialized training while preserving transfer to finetuning and zero-shot end effectors. Iterative geometry injection further reduces the pooled median contact distance from 0.239 cm to 0.189 cm. These results show that cross-end-effector grasp generation is strengthened by aligning embodiment structure inside a shared generator rather than suppressing embodiment differences. Code is available at https://github.com/wanhaoniu/EAGG.",
    "added_at": "2026-09-15 17:42",
@@ -56678,8 +56732,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-09-29",
-   "version": "v2"
+   "updated": "2026-12-21",
+   "version": "v3"
   },
   "2608.25872": {
    "abstract": "Contact-rich manipulation requires precise interaction feedback. While vision-centric imitation learning is prevalent, external visual observations provide indirect and ambiguous cues about contact states, particularly under occlusion or subtle object--gripper interactions; dedicated tactile or force sensors can provide rich contact information but introduce additional hardware complexity, calibration requirements, and deployment costs. To bridge this gap, we propose VISTA-Policy, an imitation learning paradigm that utilizes the Visual Deformation Field (VDF), a 3D displacement representation of a compliant gripper, as high-dimensional visuo-physical feedback. The framework integrates: 1) a Physics-Aware Encoding Engine for real-time VDF decoding; 2) an Energy Aggregation Denoising Mechanism to isolate true interaction signals; and 3) a Deformation-Augmented Policy Network with incremental gripper actions for precise closed-loop correction. Extensive evaluations on Cross-Scale Object Grasping, Cap Unscrewing, and Calligraphy Writing demonstrate that VISTA-Policy outperforms the strong pure-vision baseline 3D Diffusion Policy and the tactile baseline. VISTA-Policy further demonstrates substantial out-of-distribution generalization to unseen object scales and robustness against dynamic disturbances, offering a durable and cost-effective route toward general-purpose fine-grained manipulation in unstructured environments. Project videos and supplementary materials are available at: https://sites.google.com/view/vista-policy.",
@@ -62971,6 +63025,42 @@
    "updated": "2026-09-28",
    "version": "v1"
   },
+  "2609.36454": {
+   "abstract": "We study hand-object interaction (HOI) reconstruction from monocular RGB videos, where partial observations can produce geometrically inaccurate and mechanically inconsistent trajectories. Existing methods primarily enforce visual and geometric consistency, leaving interaction dynamics insufficiently constrained. We propose DYNAMICHOI, a physics-aware HOI reconstruction framework combining geometry-grounded diffusion refinement with coupled hand-object dynamics. Our framework spatially grounds visual features in 3D geometry and introduces dynamics-level supervision through articulated hand inverse dynamics and rigid-object Newton-Euler dynamics. We further model their contact-mediated coupling through approximate force transfer and a probabilistic prior over active hand actuation. Experiments on three HOI datasets demonstrate improved hand and object reconstruction, contact consistency, and simulated grasp stability. The reconstructed trajectories also benefit dexterous robotic manipulation and egocentric world-model generation, demonstrating their value beyond reconstruction.",
+   "added_at": "2026-12-22 07:53",
+   "arxiv_categories": [
+    "cs.CV"
+   ],
+   "authors": [
+    "Wenliang Guo",
+    "Zhanbo Huang",
+    "Yu Kong"
+   ],
+   "code_url": null,
+   "comment": "Page: https://wenliangguo.github.io/HOI-Reconstruction-Page/",
+   "hand": true,
+   "hidden": false,
+   "id": "2609.36454",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.CV",
+   "project_url": "https://wenliangguo.github.io/HOI-Reconstruction-Page/",
+   "published": "2026-09-29",
+   "scores": {},
+   "seed": false,
+   "title": "DynamicHOI: Coupled Dynamics for Physics-aware HOI Reconstruction",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-18",
+   "version": "v2"
+  },
   "2609.36558": {
    "abstract": "Integrating tackiness sensation into the artificial skin of humanoid robots significantly enhances their cognitive and operational capabilities. However existing tactile sensors face challenges in decoupling of the multimodal signal and stability. Here we present a surface-soft tactile sensor that incorporates a Hall effect sensor and a soft magnetic composite within a robust elastic framework. The sensor surface indents under pressure and bulges prominently when retracted from sticky surfaces dynamically altering the Hall sensor-magnet distance. This generates whole-process-traceable and baseline-separated signals enabling real-time differentiation between pressure and pull-off force. This single-sensing-element design facilitates bimodal sensing at the same contact spot while eliminate stress cross-talk enhancing both accuracy and sensitivity. The fusion of a robust framework and magneto-mechanical sensing mechanism equips the sensor with exceptional reliability and excellent signal baseline stability. This tactile sensor holds substantial potential for advancing robotic capabilities in evaluating adhesive properties monitoring rubber aging precisely handling lightweight objects and cognizing natural objects surface characteristics.",
    "added_at": "2026-09-30 07:16",
@@ -64857,7 +64947,7 @@
     "Shuran Song"
    ],
    "code_url": null,
-   "comment": "15 pages, 12 figures. Project page: https://eigendexplore.github.io/",
+   "comment": "17 pages, 16 figures. Project page: https://eigendexplore.github.io/",
    "hand": true,
    "hidden": false,
    "id": "2610.07681",
@@ -64878,8 +64968,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-10-13",
-   "version": "v2"
+   "updated": "2026-12-20",
+   "version": "v3"
   },
   "2610.07692": {
    "abstract": "Human video offers a scalable source of experience for dexterous robot learning, but obtaining motion and tactile supervision while preserving bare hand interaction remains challenging. We present ExoBridge, a framework that leverages human limb coupling to learn a bridging function from bare hand video to the motion and tactile state of a sensorized exoskeleton. Our central idea is to use coordinated bimanual behavior to connect an uninstrumented visual source with a measured manipulation interface. During collection, one hand remains bare and provides visual observations, while the opposite hand wears the exoskeleton and supplies synchronized motion and tactile measurements. These paired demonstrations train a temporal visual model to predict fingertip contact, continuous tactile intensity, and relative encoder motion from bare hand video alone. The exoskeleton defines an intermediate state space whose motion coordinates are linked to a dexterous robot hand through existing calibration. Evaluation on 1,215 demonstrations across four manipulation tasks uses held out collection sessions and yields a pooled any contact AUROC of 0.916 and a Pearson correlation of 0.790 for tactile intensity. The learned bridge also predicts relative changes in exoskeleton configuration from bare hand video. These results demonstrate that human limb coupling can turn exoskeleton measurements into supervision for bare hand video, establishing a learned bridge between human visual demonstrations and a robot oriented manipulation interface.",
@@ -75859,7 +75949,7 @@
    "version": "v1"
   },
   "2611.39251": {
-   "abstract": "Dexterous robots usually learn deformable, contact-rich tasks from teleoperated demonstrations, and the resulting policy works only where the data reached. Robot agents built on large language models need no such data, but they accumulate skills that overfit to the task they were found on. We argue that an agent is all you need for dexterous manipulation if it learns as people do, by abstracting physical schemas from embodied experience instead of collecting skills. We present STRING, a system in which a schema-based robot agent gains this experience in STRING World, a multiphysics engine we built from scratch. STRING World gives each class of material its own solver, from elastic solids and thin shells to fracturing, granular and liquid matter, strings with audio, and air, and simulates them together with the robot in one scene, covering more kinds of matter than simulators such as MuJoCo and Isaac Sim. It returns the physical quantities it computes, such as contact reactions and solver state, to the agent as observables. From one human demonstration, the agent rehearses the task in STRING World and abstracts physical schemas, whose roles, relations, phases and force ranges are predicates over the observables. The schemas and their subgoals carry from simulation to reality, where the robot reproduces the task from a real-time 3D reconstruction of the scene, with no teleoperation data or policy network. On a bimanual dexterous robot, STRING reaches 50.0% average success over ten tasks, from knotting a rope to flying a paper plane with a hair dryer, against 2.5% for the best general-purpose agent given the same demonstration and STRING World. On the four hardest tasks it reaches 43.8%, against 27.5% for the best fine-tuned policy.",
+   "abstract": "Dexterous robots usually learn deformable, contact-rich tasks from teleoperated demonstrations, and the resulting policy works only where the data reached. Robot agents built on large language models need no such data, but they accumulate skills that overfit to the task they were found on. We argue that an agent is all you need for dexterous manipulation if it learns as people do, by abstracting physical schemas from embodied experience instead of collecting skills. We present STRING, a system in which a schema-based robot agent gains this experience in STRING World, a multiphysics engine we built from scratch. STRING World gives each class of material its own solver, from elastic solids and thin shells to fracturing, granular and liquid matter, strings with audio, and air, and simulates them together with the robot in one scene, covering more kinds of matter than simulators such as MuJoCo and Isaac Sim. It returns the physical quantities it computes, such as contact reactions and solver state, to the agent as observables. From one human demonstration, the agent rehearses the task in STRING World and abstracts physical schemas, whose roles, relations, phases and force ranges are predicates over the observables. The schemas and their subgoals carry from simulation to reality, where the robot reproduces the task from a real-time 3D reconstruction of the scene, with no teleoperation data or policy network. On a bimanual dexterous robot, STRING reaches 50.0% average success over ten tasks, from knotting a rope to flying a paper plane with a hair dryer, against 2.5% for the best general-purpose agent given the same demonstration and STRING World. On the four hardest tasks it reaches 43.8%, against 27.5% for the best fine-tuned policy. Project page: https://string-1-0.github.io/",
    "added_at": "2026-12-01 04:00",
    "arxiv_categories": [
     "cs.RO",
@@ -75892,7 +75982,7 @@
    "paxini": false,
    "pinned": false,
    "primary_category": "cs.RO",
-   "project_url": null,
+   "project_url": "https://string-1-0.github.io/",
    "published": "2026-11-29",
    "scores": {
     "VTLA": 2.5
@@ -75902,8 +75992,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-11-29",
-   "version": "v1"
+   "updated": "2026-12-19",
+   "version": "v2"
   },
   "2611.39453": {
    "abstract": "Robo-use agents can accumulate reusable skills, but learning dexterous manipulation from scratch is costly. Egocentric human videos offer interaction priors whose transfer requires interactive scene reconstruction and cross-embodiment motion adaptation. We present Demo2Skill, a Real-to-sim-to-real framework that converts demonstrations into executable trajectories and callable skills. Agentic code-based Real2Sim grounds a parameterized scene in video, then refines its geometry and dynamics through multi-view comparison and MuJoCo tests, retaining verified modeling procedures. Agent-driven dexterous trajectory synthesis organizes operations, transfers hand motion to the robot, and refines contact through simulation while preserving task goals. Dexterous skill acquisition adapts verified programs across varied object geometries and uses successful rollouts for vision-language-action policy training. Experiments show improved reconstruction and task execution, direct physical robot transfer, policy transfer from simulation, and skill reuse by a robo-use agent.",
@@ -78999,7 +79089,7 @@
     "Dinesh Manocha"
    ],
    "code_url": null,
-   "comment": "",
+   "comment": "8 pages; updated with author affiliation and project page: https://yohanabeysinghe.github.io/GEAR-Nav/",
    "hand": false,
    "hidden": false,
    "id": "2612.11564",
@@ -79012,7 +79102,7 @@
    "paxini": false,
    "pinned": false,
    "primary_category": "cs.RO",
-   "project_url": null,
+   "project_url": "https://yohanabeysinghe.github.io/GEAR-Nav/",
    "published": "2026-12-07",
    "scores": {},
    "seed": false,
@@ -79020,8 +79110,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-07",
-   "version": "v1"
+   "updated": "2026-12-19",
+   "version": "v2"
   },
   "2612.11705": {
    "abstract": "Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition. Our key insight is that diverse demonstrations share underlying hand-object contact dynamics that can be leveraged to amortize skill learning. Motivated by this insight, we propose ContactForge, a framework that enables knowledge sharing across demonstration-specific policies through a shared contact-centric differentiable world model. By explicitly forecasting contact evolution, the world model captures reusable hand-object dynamics from interactions collected across policies. Each policy, in turn, is independently optimized by backpropagating through imagined trajectories in the shared model, thereby benefiting from experience acquired by other policies. This design decouples reusable physical knowledge from demonstration-specific control strategies, facilitating subsequent skill acquisition. Experiments on 100 pick-and-place and 60 in-hand rotation trajectories demonstrate that ContactForge reduces the computational cost of dexterous skill acquisition, with more pronounced benefits in complex, contact-rich manipulation tasks. Furthermore, reusing learned contact dynamics substantially accelerates policy learning for unseen demonstrations compared to training from scratch. These results highlight shared contact dynamics as a promising foundation for scalable human-to-robot dexterous skill transfer.",
@@ -81746,7 +81836,7 @@
    "version": "v1"
   },
   "2612.30564": {
-   "abstract": "A new instance of a known process therefore needs no retraining. We define success as unit acceptance in production: the complete process, within tolerance, ended by the robot itself without intervention, retry, or reset. Under this definition, one model per process, a fixed process graph with one completion detector per event, succeeded in 92% of 125 trials on 16 specimens of six contact-rich processes. Teaching took 7.4 minutes of robot recordings per basic operation on average. Three fine-tuned frontier vision-language-action models, scored against the same criterion, seated no plug in 60 trials. Engineered interaction capabilities thus become reusable across the tested specimens when their progression is governed by taught physical completion evidence. Teaching a robot what success feels like closes the loop between the expert and the deployed robot.",
+   "abstract": "Industrial societies risk losing the physical expertise of their skilled workers as they retire. Robots could keep this expertise alive, but how an expert can store a physical process in a machine remains open. Most robot learning systems tie contact-rich behavior to one policy or task instance, so a new instance calls for more data or fine-tuning. They also leave out the expert's craft: the felt sense that contact is made, a feature found, or a part seated. We propose that reusable physical expertise needs an explicit representation of the process: its interaction regimes, the transitions between them, and the tactile history that times each transition. The Teachable Robot realizes this idea. The expert guides it through a process on one teaching specimen, in a few recorded demonstrations per basic operation, and marks what success feels like. The robot keeps this felt success as the tactile event that ends each basic operation. A planner sets the process structure, and a deterministic execution layer passes from one basic operation to the next when the tactile process memory recognizes completion. A new instance of a known process therefore needs no retraining. We define success as unit acceptance in production: the complete process, within tolerance, ended by the robot itself without intervention, retry, or reset. Under this definition, one model per process succeeded in 92% of 125 trials on 16 specimens of six contact-rich processes. Teaching took 7.4 min of robot recordings per basic operation on average. Three fine-tuned frontier vision-language-action models, scored against the same criterion, seated no plug in 60 trials. Engineered interaction capabilities thus become reusable across specimens when their progression is governed by taught physical completion evidence. Teaching a robot what success feels like closes the loop between the expert and the deployed robot.",
    "added_at": "2026-12-21 07:46",
    "arxiv_categories": [
     "cs.RO"
@@ -81780,8 +81870,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-18",
-   "version": "v1"
+   "updated": "2026-12-21",
+   "version": "v2"
   },
   "2612.30622": {
    "abstract": "Recent advances in model-based reinforcement learning (MBRL) have enabled robots to track complex motions with high precision. However, extending this success to dexterous hand-object tracking remains challenging due to its inherently contact-rich dynamics. Even subtle changes in finger actions can trigger abrupt contact transitions, making it difficult for world models to accurately capture the sensitivity of object motion to control inputs and potentially leading to unreliable gradients for policy optimization. To address this challenge, we propose TacMimic, an MBRL algorithm that learns dexterous hand-object tracking policies through a tactile-aware differentiable world model. We find that tactile signals, particularly local contact force vectors, help the world model more accurately capture the sensitivity of object motion to control inputs. Motivated by this finding, we design a structured tactile encoder that integrates regional contact features across fingers and the palm. The world model jointly predicts motion and contact forces, recursively propagating predicted contact states through imagined rollouts for policy optimization. Crucially, TacMimic leverages tactile information exclusively during training, eliminating the need for tactile sensing at deployment. We evaluate TacMimic on a challenging continuous pen-spinning task in both simulation and the real world. Experimental results demonstrate that TacMimic outperforms a leading MBRL baseline, reducing the mean object center position error by 52.5% and the mean axis angular error by 39.9% across 17 initial placements in simulation. Further analysis reveals that TacMimic achieves more accurate one-step motion predictions and action Jacobian estimates. In a zero-shot deployment on a Wuji Hand~2, TacMimic successfully completes 23 consecutive rotations without any tactile feedback.",
@@ -81859,6 +81949,291 @@
     "VTA"
    ],
    "updated": "2026-12-18",
+   "version": "v1"
+  },
+  "2612.31969": {
+   "abstract": "In contact-rich manipulation, forces and torques are the fundamental drivers of contact dynamics, dictating how objects move and react to manipulation. Yet most world models today forgo the grounding that comes from predicting plausible force/torque (F/T) traces alongside their predicted robot trajectories. Addressing this gap, we present a Bin Dynamics Model, BDM, for robotic bin stowing via different space-creating sweep motions. Conditioned solely on pre-contact information (an RGB-D image, item segmentation, and the planned blade sweep), a single flow-matching velocity field jointly generates two latent streams: a physics latent that decodes to the full F/T trace and end-effector trajectory, and a vision latent that predicts the DINO embeddings of the post-contact scene. Evaluated on real-robot cycles, BDM reduces trajectory CRPS by ~75% (0.009 vs. 0.036) over the strongest generative action-model baseline and trajectory RMSE by ~26% (0.025 vs. 0.034 m) over the strongest baseline overall. Lightweight heads on the predicted latents further drive downstream tasks such as predicting the space created after a sweep, reaching sub-centimeter accuracy compared to a task-specific regression baseline.",
+   "added_at": "2026-12-22 07:53",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.LG"
+   ],
+   "authors": [
+    "Shivani Kamtikar",
+    "Ninad Khargonkar",
+    "Joao Marcos Correia Marques",
+    "Aditya Mehrotra",
+    "Mudit Agrawal",
+    "Harpreet Sawhney"
+   ],
+   "code_url": null,
+   "comment": "ICLR 2027",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.31969",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "f/t",
+     "force/torque"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-19",
+   "scores": {},
+   "seed": false,
+   "title": "I Feel How You See: A Dynamics Model for Predicting Forces and Kinematics for High-Touch Robotic Manipulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-19",
+   "version": "v1"
+  },
+  "2612.32233": {
+   "abstract": "Robust robotic grasping and manipulation in unstructured environments require more than passive perception of object geometry. While vision provides global information about objects and their surroundings, physical properties such as friction, compliance, mass distribution and contact dynamics often become observable only through purposeful physical interaction. This chapter presents a comprehensive perspective on embodied visuo-tactile intelligence, encompassing tactile sensing technologies, tactile signal processing, multimodal perception, geometric reconstruction, pose estimation, cross-modal learning and physical property inference. Particular emphasis is placed on predictive perception and active learning, through which robots acquire informative sensory observations, anticipate the consequences of their actions and adapt their manipulation strategies under uncertainty. An action-conditioned probabilistic formulation establishes the relationship between sensory observations, physical interactions, latent object states and action selection. Classical geometric and mechanics-based approaches are examined alongside emerging tactile foundation models and visuo-tactile world models. Their capabilities and limitations are discussed in the context of grasp stabilization, slip prevention, dexterous manipulation, precision assembly and the manipulation of rigid, articulated and deformable objects. The chapter highlights the importance of physical observability, cross-modal complementarity, predictive modeling and closed-loop sensorimotor adaptation as foundations for developing robust, generalizable and physically grounded robotic intelligence.",
+   "added_at": "2026-12-22 07:53",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Mohsen Kaboli"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.32233",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-19",
+   "scores": {
+    "VTA": 2.5,
+    "VTLA": 2.5
+   },
+   "seed": false,
+   "title": "Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-19",
+   "version": "v1"
+  },
+  "2612.32297": {
+   "abstract": "The value of a tactile world model lies in its ability to anticipate the physical consequences of an action while those consequences can still be altered. This review examines action-conditioned contact prediction in robotic grasping and manipulation, relating the prediction problem to mechanical observability, interactive estimation, sensor dynamics and feedback control. Unlike a tactile representation or a reactive contact estimator, a world model must describe how contact evolves under an intended interaction. Its prediction accuracy, however, does not establish a corresponding improvement in manipulation. A structured analysis of 36 experimental comparison groups from 27 primary reports comprises 26 physical, seven offline and three simulation groups. Eight physical comparisons examine specific predictive pathways, forecast horizons or contact-dependent objectives. They establish benefits under particular experimental conditions but do not establish superiority over independently optimized tactile feedback at matched sensing, training and execution resources. The evidence is examined across grasp acquisition and stabilization, in-hand manipulation, non-prehensile interactions and whole-body contact. Particular attention is given to the distinction between mechanical property identification, forecast validity and the consequences of prediction-guided decisions. The review develops criteria for establishing the contribution of tactile world models to stable, accurate and physically constrained manipulation, with implications for active data acquisition, cross-embodiment transfer and multirate control.",
+   "added_at": "2026-12-22 07:53",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Mohsen Kaboli"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.32297",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-19",
+   "scores": {
+    "VTA": 10.0
+   },
+   "seed": false,
+   "title": "Tactile World Models for Robotic Grasping and Manipulation",
+   "topics": [
+    "VTA"
+   ],
+   "updated": "2026-12-19",
+   "version": "v1"
+  },
+  "2612.32395": {
+   "abstract": "Despite recent advances in multimodal large language models (MLLMs) and coding agents, complex dexterous manipulation remains challenging due to intricate contact dynamics and multi-finger coordination. We introduce EvoDex, a self-evolving agent framework that integrates within-task refinement and across-task capability evolution. Within tasks, EvoDex leverages contact-grounded dexterous reasoning and physics-guided action imagination to plan and refine manipulation strategies. Through autonomous exploration, it transforms self-diagnosed capability gaps into targeted practice and progressively accumulates manipulation skills and physical knowledge through interaction and verification. Experiments on DexJoCo, Bench2Dex, and HandsOn demonstrate its effectiveness across foundation models. Notably, EvoDex achieves 81.8% success on DexJoCo (Rand-Full), while the cost-efficient DeepSeek-V4.1-Flash achieves 65.5%, outperforming the Base Agent by 38.2 percentage points after 16 exploration rounds. Further experiments demonstrate progressive skill accumulation, complex in-hand manipulation, and 78.3% success across three real-world tasks. These results highlight the potential of self-evolving agents to acquire dexterous manipulation capabilities through physical interaction. The project page is available at https://matrix0721.github.io/Evodex_page/",
+   "added_at": "2026-12-22 07:53",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Jiadong Pan",
+    "Juncheng Mu",
+    "Boyi Li"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.32395",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://matrix0721.github.io/Evodex_page/",
+   "published": "2026-12-19",
+   "scores": {},
+   "seed": false,
+   "title": "EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-19",
+   "version": "v1"
+  },
+  "2612.33271": {
+   "abstract": "When people pick up an object, the material they see shapes where the hand goes and how firmly it closes, without conscious thought. Vision-language-action (VLA) models inherit knowledge of materials from their vision-language model (VLM), yet every object is gripped with the same default force. The knowledge stays in words about whole objects, whereas a grasp needs it for each part and as a force. We present MatVLA, which delivers material knowledge to action without retraining the policy. We build a dataset of 2,742 objects with 5,772 automatically labeled parts and train adapters and heads on the VLM inside the VLA to predict the material and fragility of every part and the mass of the object. The predictions give each part a window of safe grip forces. This force map guides the flow-matching sampler toward the part with the widest window and keeps the grip force within it, while a short lift measures the load from joint torques alone and updates the window. On our benchmark of 160 RoboCasa scenes with fragile, slippery, narrow-window, and look-alike objects, MatVLA raises the damage-free success of a frozen $π_{0.5}$ from 18.1% to 61.9%, against 32.5% for the strongest of eight baselines, and ranks first on all four sets.",
+   "added_at": "2026-12-22 07:53",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "authors": [
+    "Minjoo Kim",
+    "Chaewon Park",
+    "Seongbeen Lee",
+    "Subin Kim",
+    "Gina Yoon",
+    "Soohyun Park",
+    "Joo Yong Sim",
+    "Kibeom Hong"
+   ],
+   "code_url": null,
+   "comment": "11 pages, 4 figures, 3 tables",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.33271",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "joint torque"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-20",
+   "scores": {
+    "VTLA": 14.0
+   },
+   "seed": false,
+   "title": "MatVLA: Material Knowledge to Action in Vision-Language-Action Models",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-12-20",
+   "version": "v1"
+  },
+  "2612.33876": {
+   "abstract": "Progress toward intelligent matter requires closing the sense-compute-act loop: materials must autonomously transform environmental inputs into behavior while allowing that behavior to be reprogrammed without redesigning their structure. Processor-free machines can respond directly to contact, but their responses are typically encoded in their physical architecture. Physical reservoir computing (PRC) offers a route to reprogrammability by harnessing the intrinsic nonlinear dynamics of a fixed physical system, with the desired computational function specified by a trainable linear readout. In robotics, PRC has been used to control internally defined targets such as gaits, while applications in mechanical metamaterials have focused on inference tasks. Its use to transform environmental interactions directly into a programmable control policy, however, remains largely unexplored. Here, we first show that a mechanical metamaterial with a few embedded sensors and a linear readout acts as a distributed tactile sensor. We then integrate such a metamaterial with a three-wheeled mobile platform to realize a machine that senses contact through structural deformation and uses that deformation to compute a nonlinear control response, enabling autonomous, programmable navigation. In our closed-loop architecture, the metamaterial provides the nonlinear transformation, while an onboard analog circuit implements the linear readout using a few variable resistors. The readout gains are trained offline and deployed in hardware, allowing the robot to operate without a digital processor in the feedback loop. This approach connects mechanical metamaterials and robotics by using the machine body to perform distributed sensing and nonlinear information processing, coupled to a compact, reprogrammable analog controller.",
+   "added_at": "2026-12-22 07:53",
+   "arxiv_categories": [
+    "physics.app-ph",
+    "cond-mat.soft"
+   ],
+   "authors": [
+    "Giovanni Bordiga",
+    "Cyrill Bösch",
+    "Connor M. McCann",
+    "Michelle C. Yuen",
+    "Benjamin Y. Brown",
+    "Sina Jafarzadeh",
+    "Francesco Mottes",
+    "Ryan P. Adams",
+    "Conor J. Walsh",
+    "Robert J. Wood",
+    "Michael P. Brenner",
+    "Katia Bertoldi"
+   ],
+   "code_url": null,
+   "comment": "8 pages, 5 figures",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.33876",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "physics.app-ph",
+   "project_url": null,
+   "published": "2026-12-21",
+   "scores": {
+    "VTA": 2.5
+   },
+   "seed": false,
+   "title": "Mechanical metamaterials enable analog reprogrammable robotic navigation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-21",
+   "version": "v1"
+  },
+  "2612.34555": {
+   "abstract": "Monocular video-driven humanoid imitation typically chains human pose estimation, motion retargeting, and motion tracking. Because the first two stages optimize separate objectives open-loop and only the tracker observes robot execution, estimation and retargeting errors compound along the chain and cap physical stability, while multi-frame optimization over future video adds seconds of latency. We propose MirrorMan, an end-to-end framework that closes the loop over the entire video-to-action chain under one system-level objective -- the consistency between executed robot motion and the true human -- while demoting pose estimation and retargeting from hard targets to guiding priors. Specifically, a video encoder maps frozen visual motion features directly into a compact motion token for a pretrained motion controller and receives closed-loop analytic gradients through a learned differentiable world model alongside motion-token prior distillation. To resolve monocular foot-ground ambiguity and subtle upper-body attenuation without deployment tactile sensors, we introduce asymmetric pressure-guided contact and fine-motion optimization during training using synchronized plantar pressure carpets and torso-relative upper-limb supervision. Adapted to causal streams, frame drops, control delays, and onboard IMU yaw and root feedback, MirrorMan reduces falls by 2.6-14x over two-stage cascades, surpasses pure prior distillation and general-purpose offline cascades while running causally at 30 frames/s (0.26 s lag), and deploys zero-shot on a Unitree G1 with one RGB camera and a laptop GPU. Project page: https://yeelou.github.io/MirrorMan-web",
+   "added_at": "2026-12-22 07:53",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Yi Lu",
+    "Tianyu Xiong",
+    "Qiu Shen",
+    "Xun Cao"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.34555",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://yeelou.github.io/MirrorMan-web",
+   "published": "2026-12-21",
+   "scores": {
+    "VTA": 7.0
+   },
+   "seed": false,
+   "title": "MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation",
+   "topics": [
+    "VTA"
+   ],
+   "updated": "2026-12-21",
    "version": "v1"
   }
  }
