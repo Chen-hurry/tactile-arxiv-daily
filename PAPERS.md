@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-23 07:45 ｜ 共 1983 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-23 19:39 ｜ 共 1983 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -285,9 +285,9 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-22 |  **TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation** | Jiawen Wen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.37035) · [Page](https://jeffry-wen.github.io/TouchICL-Project-Page/) |
-| 2026-12-22 |  **CAFT: Unified Tactile Encoding with Contact-Anchored Force over Time** | Yan Yang et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.36765) |
 | 2026-12-22 |  **4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation** | Haoming Li et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.36281) · [Page](https://haoming99.github.io/4DTac) |
+| 2026-12-22 |  **CAFT: Unified Tactile Encoding with Contact-Anchored Force over Time** | Yan Yang et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.36765) |
+| 2026-12-22 |  **TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation** | Jiawen Wen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.37035) · [Page](https://jeffry-wen.github.io/TouchICL-Project-Page/) |
 | 2026-12-22 | 🖐 **Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video** | Hojune Kim et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.37691) · [Page](https://hojjunekim.github.io/kit) |
 | 2026-12-21 |  **MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation** | Yi Lu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.34555) · [Page](https://yeelou.github.io/MirrorMan-web) |
 | 2026-12-21 |  **FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents** | Jiachen Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.34891) |
@@ -729,10 +729,10 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-22 | 🖐 **DexDual: Coordination-Aware and Contact-Guided Action Generation for High-DoF Bimanual Dexterous Manipulation** | Di Wu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.36161) |
+| 2026-12-22 | 🖐 **Grasp2Use: Human-Guided Grasp Scoring for Reinforcement Learning in Functional Tool Manipulation** | Zhangcong She et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.36388) |
 | 2026-12-22 | 🖐 **Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation** | Yifan Yang et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.37032) |
 | 2026-12-22 | 🖐 **Linker-IRIS: Imagined References for Interaction Synthesis** | Tongyu Wei et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.37123) |
-| 2026-12-22 | 🖐 **Grasp2Use: Human-Guided Grasp Scoring for Reinforcement Learning in Functional Tool Manipulation** | Zhangcong She et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.36388) |
-| 2026-12-22 | 🖐 **DexDual: Coordination-Aware and Contact-Guided Action Generation for High-DoF Bimanual Dexterous Manipulation** | Di Wu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.36161) |
 | 2026-12-21 |  **Mechanical metamaterials enable analog reprogrammable robotic navigation** | Giovanni Bordiga et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.33876) |
 | 2026-12-21 |  **Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies** | Chongyi Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.35054) |
 | 2026-12-21 |  **A Cross-Embodiment Agent for Humanoid Loco-Manipulation** | Jun Xue et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.35138) |
