@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-24 07:48 ｜ 共 1988 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-24 19:36 ｜ 共 1988 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -286,10 +286,10 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-23 | 🖐 **Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses** | Lennart Röstel et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.39744) |
-| 2026-12-23 | 🖐 **TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation** | Xingting Li et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.39639) · [Page](https://tacspace2026.github.io) |
-| 2026-12-23 |  **PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning** | Haoran Qin et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.39576) · [Page](https://peppasaur.github.io/PrintTac/) |
 | 2026-12-23 | 🖐 **DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success** | Langyong Shi et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.38303) |
+| 2026-12-23 |  **PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning** | Haoran Qin et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.39576) · [Page](https://peppasaur.github.io/PrintTac/) |
+| 2026-12-23 | 🖐 **TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation** | Xingting Li et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.39639) · [Page](https://tacspace2026.github.io) |
+| 2026-12-23 | 🖐 **Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses** | Lennart Röstel et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.39744) |
 | 2026-12-22 |  **4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation** | Haoming Li et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.36281) · [Page](https://haoming99.github.io/4DTac) |
 | 2026-12-22 |  **CAFT: Unified Tactile Encoding with Contact-Anchored Force over Time** | Yan Yang et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.36765) |
 | 2026-12-22 |  **TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation** | Jiawen Wen et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.37035) · [Page](https://jeffry-wen.github.io/TouchICL-Project-Page/) |
