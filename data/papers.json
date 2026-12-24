@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-23 19:39",
+ "last_update": "2026-12-24 07:48",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -70915,10 +70915,8 @@
     "cs.LG"
    ],
    "authors": [
-    "Binglin",
-    "Wang",
-    "Xiaole",
-    "Jiang",
+    "Binglin Andre Wang",
+    "Xiaole Alex Jiang",
     "Zicheng Teng",
     "Xinqi Liu",
     "Yunzhu Li",
@@ -70952,8 +70950,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-11-02",
-   "version": "v1"
+   "updated": "2026-12-22",
+   "version": "v2"
   },
   "2611.04424": {
    "abstract": "Humanoid robots operating in cluttered environments must react to unexpected contacts before the first impact peak, which arrives within tens of milliseconds. Learned whole-body policies running at 50 Hz introduce a policy-cycle delay and may suppress a protective withdrawal as a tracking error. To address these challenges, we propose ARC (Ascending Reflex Control), a bottom-up framework that integrates instantaneous tactile reflexes with learned whole-body control. ARC consists of two components: an instantaneous reflex pathway and bottom-up reflex integration. The reflex pathway detects hazardous contacts from full-body tactile sensing, solves a whole-body withdrawal pose, and delivers it directly to the motors within 10 ms. Bottom-up reflex integration combines reflex-in-the-loop policy learning, reflex-transparent policy alignment, and reflex-informed policy adaptation to sustain the withdrawal, maintain balance, and complete longer-horizon recovery. We deploy ARC on a Unitree G1 and evaluate three categories of hazardous contact. Compared with an otherwise identical reflex delayed by 20 ms, ARC reduces the first force peak by 34.1% and reduces the contact impulse from 0.2632 N s to 0.1225 N s (a 2.15x ratio). We further demonstrate protected motion tracking, teleoperation, and vision-free obstacle traversal guided by foot tactile sensing. Project page: https://minusmodulo.github.io/reflexarc-website/",
@@ -82819,6 +82817,231 @@
     "VTA"
    ],
    "updated": "2026-12-22",
+   "version": "v1"
+  },
+  "2612.38303": {
+   "abstract": "A robot can prevent an object from falling either by gripping it tightly from the start or by tightening its grip when tactile sensors detect slippage. Task success alone cannot distinguish between these strategies. We introduce DexGauge, a simulation benchmark for evaluating vision-tactile-language-action policies in dexterous manipulation. Seven tasks cover single-hand control, bimanual coordination, and manipulation of deformable objects. We provide 700 scripted demonstrations for two hand designs, LinkerHand L20 and O6. An independent evaluator tracks task progress and detects constraint violations through measurements of contact forces, object motion, and deformation. Across all 11 controllers on the O6 leaderboard, only cup stacking and ball grasping yielded successful trials, leaving success rates unable to distinguish controllers on the remaining five tasks. To examine how policies rely on touch, we conduct paired trials from identical initial states with tactile feedback intact or removed. In ten paired handover trials, an imitation policy never completed the transfer. With tactile feedback, the receiving hand secured the box in every trial. Without it, the two hands never supported the box together. In 20 paired slip recovery trials, removing tactile feedback increased the number of trials reaching every stage from 13 to 15. However, the number of trials with excessive initial grip force also rose from five to 20. The controller passed no trials after tactile feedback was removed, whereas a controller trained without touch passed four. These findings demonstrate how DexGauge reveals differences in manipulation strategies that task success alone cannot capture.",
+   "added_at": "2026-12-24 07:48",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Langyong Shi",
+    "Pengfei Wang",
+    "Runru Zhang",
+    "Chengjin Pi",
+    "Yulong Zhao",
+    "Zhengxu Hou",
+    "Shuo Gao",
+    "Wenli Li",
+    "Lingfei Liao",
+    "Qiangang Zhu",
+    "Wei Cheng",
+    "Chaojie Dong",
+    "Xinyi Quan",
+    "Zixin Ye",
+    "Yongchao Huang",
+    "Chunle Gao",
+    "Yi He",
+    "Yuhang Li",
+    "Tongyu Wei",
+    "Zhiyu Sun",
+    "Huaxia Xia",
+    "Xiaoxiao Hu"
+   ],
+   "code_url": null,
+   "comment": "42 pages, 14 figures, 28 tables",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.38303",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-23",
+   "scores": {
+    "VTA": 10.0,
+    "VTLA": 10.0
+   },
+   "seed": false,
+   "title": "DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success",
+   "topics": [
+    "VTLA",
+    "VTA"
+   ],
+   "updated": "2026-12-23",
+   "version": "v1"
+  },
+  "2612.39492": {
+   "abstract": "Dexterous in-hand manipulation policies enable robots to reorient objects without setting them down, a skill needed in everyday tasks such as flipping a pencil to use its eraser. Many existing methods rely on model-free reinforcement learning, but training a policy this way can take hours even for a single object. We present FastWhirl, a pipeline for fast and stable policy learning that uses a differentiable hand-object world model to trace how finger commands affect object motion over several steps. Rapid changes in contact can cause gradients to explode, so we recompute finger positions and velocities relative to the object's surface and clip gradients at each predicted step. To improve generalization to unseen objects, we train the policy with two world models and give more weight to the lower predicted return. On a single NVIDIA RTX 5090, FastWhirl reaches a 90% goal success rate in simulation after 28.7 minutes of single-object training and 3.09 hours of multi-object training. Our universal policy transfers zero-shot from simulation to a physical robotic hand and reliably reorients objects of different shapes.",
+   "added_at": "2026-12-24 07:48",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Jiaju Yin",
+    "Ke Zhang",
+    "Jie Tan",
+    "Lixin Xu",
+    "Renjing Xu"
+   ],
+   "code_url": null,
+   "comment": "9 pages, 9 figures, 6 tables. Project page: https://fastwhirl.github.io/",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.39492",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://fastwhirl.github.io/",
+   "published": "2026-12-23",
+   "scores": {},
+   "seed": false,
+   "title": "FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-23",
+   "version": "v1"
+  },
+  "2612.39576": {
+   "abstract": "While tactile feedback is critical for contact-rich manipulation, scaling tactile robot learning remains bottlenecked by hardware costs, fabrication complexity, and sensor-to-sensor domain gaps that hinder data reuse. We present PrintTac, a low-cost (under USD 35), DIY-reproducible tactile fingertip designed for consistent, scalable multimodal data collection. By coupling an off-the-shelf magnetometer board with a monolithic 3D-printed compliant mechanism, PrintTac replaces cast elastomers with a reproducible flexure, eliminating elastomer mixing, casting, and curing. It can be assembled in five minutes without per-device recalibration and features a modular, quickly replaceable contact tip. Permanent magnets on the rigid contact plate undergo shared 6-DoF rigid-body motion, captured as magnetic-field measurements by three-axis magnetometers. Force-estimation benchmarks show that models trained on a single sensor transfer directly to independently fabricated instances with minimal error. We further integrate PrintTac into an untethered UMI data-collection system that synchronizes tactile signals, visual streams, and ARKit poses onboard a smartphone over Wi-Fi, eliminating the need for a host PC. Real-robot experiments on insertion, grasping, and surface-interaction tasks show that PrintTac-conditioned policies consistently outperform vision-only baselines trained on the same demonstrations. Videos, code, and a hardware guide are available at https://peppasaur.github.io/PrintTac/.",
+   "added_at": "2026-12-24 07:48",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Haoran Qin",
+    "Yunzhi Wu",
+    "Minghui Lin",
+    "Shu Wang",
+    "Anpei Chen"
+   ],
+   "code_url": null,
+   "comment": "8 pages, 8 figures, 1 table. Project page at https://peppasaur.github.io/PrintTac/",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.39576",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "magnetometer"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://peppasaur.github.io/PrintTac/",
+   "published": "2026-12-23",
+   "scores": {
+    "VTA": 5.0
+   },
+   "seed": false,
+   "title": "PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning",
+   "topics": [
+    "VTA"
+   ],
+   "updated": "2026-12-23",
+   "version": "v1"
+  },
+  "2612.39639": {
+   "abstract": "Contact-rich dexterous manipulation requires accurate geometric alignment and fine-grained multi-finger force regulation, yet single-view 3D policies suffer from hand self-occlusion and lack direct contact feedback. Existing visual-tactile methods often omit full 3D hand morphology or pool visual and tactile features globally, failing to link fingertip forces with local object geometry. We present TacSpace, a language-conditioned, hand-anchored 3D visual-tactile policy framework. Using forward kinematics, TacSpace samples the articulated hand surface into both the RGB-D scene cloud and three-axis fingertip tactile cloud in a shared robot-base frame, completing occluded hand geometry while establishing shared 3D anchors for spatially aligned scene and tactile encoding. It then fuses language, robot state, and global observations into a base condition to query local visual-tactile features at these anchors, and injects the retrieved features via a gated residual into flow-matching action generation, coupling finger-level contact feedback with nearby object surfaces. Across six real-world contact-rich tasks, a single multi-task TacSpace policy achieves a 77.8% mean success rate, outperforming the strongest baseline by 13.4 percentage points and generalizing across zero-shot and few-shot out-of-distribution variations. Ablations and counterfactual analyses confirm higher 3D hand-target accuracy and stable contact-phase predictions under occlusion. Project page and videos are available at https://tacspace2026.github.io.",
+   "added_at": "2026-12-24 07:48",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Xingting Li",
+    "Yifan Han",
+    "Yue Yuan",
+    "Wei Hou",
+    "Han Liu",
+    "Congsheng Xu",
+    "Chuqiao Lyu",
+    "Shoujie Li",
+    "Wenbo Ding"
+   ],
+   "code_url": null,
+   "comment": "12 pages, 11 figures. Project page: https://tacspace2026.github.io",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.39639",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "fingertip force"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://tacspace2026.github.io",
+   "published": "2026-12-23",
+   "scores": {
+    "VTA": 9.2
+   },
+   "seed": false,
+   "title": "TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation",
+   "topics": [
+    "VTA"
+   ],
+   "updated": "2026-12-23",
+   "version": "v1"
+  },
+  "2612.39744": {
+   "abstract": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. Our agent combines a learned particle-filter state estimator with a reinforcement learning policy conditioned on the full particle belief, both trained jointly from shared experience in simulation. Training is made efficient by a scalable off-policy actor-critic variant that exploits privileged information without imitation, and by a flow-matching particle filter trained from single-step objectives. Information-seeking behaviour emerges from the task reward alone, where the policy seeks disambiguating contacts while the belief is uncertain. The agent reaches a success rate of 92% in simulation and transfers zero-shot to a torque-controlled humanoid hand, reorienting challenging objects with success rates of 76% to 95%.",
+   "added_at": "2026-12-24 07:48",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI"
+   ],
+   "authors": [
+    "Lennart Röstel",
+    "Johannes Pitz",
+    "Leon Sievers",
+    "Berthold Bäuml"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.39744",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-23",
+   "scores": {
+    "VTA": 13.8
+   },
+   "seed": false,
+   "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+   "topics": [
+    "VTA"
+   ],
+   "updated": "2026-12-23",
    "version": "v1"
   }
  }
