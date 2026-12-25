@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-24 19:36",
+ "last_update": "2026-12-25 07:59",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -53749,8 +53749,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-07",
-   "version": "v2"
+   "updated": "2026-12-24",
+   "version": "v3"
   },
   "2608.01102": {
    "abstract": "In contact-rich manipulation, visual observations primarily guide motion in free space, whereas tactile observations become particularly informative during contact. However, standard Transformer-based visuo-tactile policies typically rely on either token concatenation or learnable gating. These approaches lack explicit contact-aware priors, making it difficult to efficiently learn effective cross-modal representations from demonstrations. To address this limitation, we propose CAAT, a lightweight contact-aware framework that explicitly incorporates contact priors through attention scaling and dynamic tactile masking. Specifically, CAAT emphasizes visual information before contact and tactile information during contact. It also suppresses static background tokens by comparing the current tactile observation with a non-contact reference. CAAT can be integrated into commonly used Transformer-based policies without modifying their action decoders. In simulation, integrating CAAT with ACT improves the average success rate by 18.0 percentage points over direct visuo-tactile fusion and by 10.0 percentage points over gated fusion. In real-world experiments using a visuo-tactile UMI platform, CAAT achieves an average success rate of 60.0% across ACT, Diffusion Policy, and $π_0$, outperforming the strongest baseline by an average of 21.1 percentage points. These results demonstrate that explicit contact priors and dynamic tactile masking are effective in improving visuo-tactile policy learning and task performance of diverse policy architectures. https://mrjiangjm.github.io/caat/",
@@ -65628,6 +65628,7 @@
     "Shiguo Lian",
     "Shunlin Lu",
     "Shihao Zhao",
+    "Richang Hong",
     "Ziyi Ye",
     "Zuxuan Wu",
     "Yu-Gang Jiang"
@@ -65656,8 +65657,8 @@
    "topics": [
     "VTLA"
    ],
-   "updated": "2026-10-07",
-   "version": "v1"
+   "updated": "2026-12-24",
+   "version": "v2"
   },
   "2610.10510": {
    "abstract": "Tactile sim-to-real learning must bridge simulated contact and device-specific sensor responses while preserving information needed for control. We propose a factorized tactile representation and control framework that maps normal force and contact patch to an effective contact response recoverable from sensor readings. The response is separated into contact geometry, force distribution, and temporal contact change, with representation-specific encoding and randomization. A Tactile Gated Policy preserves these representations separately through control and operates over all mask configurations without retraining. We evaluate the approach through response reconstruction, spatial alignment, force regulation, and contact-rich adversarial peg insertion in simulation and the real world, enabling the utility and transfer reliability of different tactile representations to be assessed independently. The approach achieves <1 mm contact localization, 1.69 N force-tracking error on unseen geometries, and a 35% improvement in real-world adversarial peg insertion over the unfactorized response, with different tactile representations benefiting different interactions.",
@@ -77914,7 +77915,7 @@
    "version": "v1"
   },
   "2612.06199": {
-   "abstract": "Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact. We introduce Toccata, a generalist dexterous hand-object tracking policy learned through physics simulation gradients from a learned world model (Toccata-WM) or a differentiable simulator (Toccata-Sim). Rollouts start from states along the reference, so the hand needs no gradient before touch; through contact, a learned world model smooths gradients and a differentiable simulator clips their extremes. We further introduce a phase-resolved gradient diagnostic and a randomized-dynamics evaluation on 1,944 trajectories. Experiments show world-model gradients aligned with the simulator in every contact phase; both variants exceed PPO's success at a fraction of its compute, and Toccata-WM does so with up to 28x less compute, fine-tunes 72x faster and generalizes zero-shot better with more data. See our project page at https://toccata-dex.github.io.",
+   "abstract": "Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact. We introduce Toccata, a generalist dexterous hand-object tracking policy learned through physics simulation gradients from a learned world model (Toccata-WM) or a differentiable simulator (Toccata-Sim). Rollouts start from states along the reference, so the hand needs no gradient before touch; through contact, a learned world model smooths gradients, while per-sample clipping bounds the extremes of exact simulator gradients. We further introduce a phase-resolved gradient diagnostic and a randomized-dynamics evaluation on 1,944 trajectories. Experiments show world-model gradients aligned with the simulator in every contact phase; both variants exceed PPO's success at a fraction of its compute, and Toccata-WM does so with up to 28x less compute, fine-tunes 72x faster and generalizes zero-shot better with more data. See our project page at https://toccata-dex.github.io.",
    "added_at": "2026-12-04 21:32",
    "arxiv_categories": [
     "cs.RO"
@@ -77933,7 +77934,7 @@
     "Wei Zhang"
    ],
    "code_url": null,
-   "comment": "8 pages, 6 figures, 4 tables. Project page: https://toccata-dex.github.io",
+   "comment": "8 pages, 6 figures, 4 tables. Project page: https://toccata-dex.github.io. v3: credits $\\nabla$Mimic (arXiv:2610.41654) as the source of Toccata-Sim's policy update and a modified NablaEngine (arXiv:2612.14423) for its simulator gradients, both omitted in v2; adds $\\nabla$PO (arXiv:2611.39503). Results unchanged",
    "hand": true,
    "hidden": false,
    "id": "2612.06199",
@@ -77956,8 +77957,8 @@
    "topics": [
     "VTA"
    ],
-   "updated": "2026-12-22",
-   "version": "v2"
+   "updated": "2026-12-24",
+   "version": "v3"
   },
   "2612.06252": {
    "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code, the data and the training recipe to maximize policy success. The agents autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks reaches 98.0% with Agentic Data Curation, compared with 39.7% with the benchmarks' published data and training recipes on the nine tasks that provide them, and some policies trained in simulation can transfer to real robots zero-shot. All code, data and policy checkpoints are open-sourced at https://xinyuezhu.com/agentic-data-curation/",
@@ -82644,8 +82645,8 @@
    "topics": [
     "Other"
    ],
-   "updated": "2026-12-22",
-   "version": "v1"
+   "updated": "2026-12-24",
+   "version": "v2"
   },
   "2612.37035": {
    "abstract": "Frontier vision-language models (VLMs) with native visuo-tactile understanding have catalyzed robot-use agents (RUAs) for contact-rich manipulation, yet translating this perceptual capability into efficient, reliable closed-loop control remains challenging under rapid physical contact dynamics. While existing tactile in-context learning (ICL) RUAs append touch as passive input tokens, they still face three coupled bottlenecks: context-density mismatch, reasoning granularity mismatch, and limited contact responsiveness and adaptability. To resolve these architectural bottlenecks, we propose TouchICL, a training-free framework that organizes tactile experience by three physical roles. Our approach integrates three coordinated components: (1) Contact-Aware Context Construction (CCC), which segments demonstrations around tactile transitions to preserve key contact information and cut demonstration token overhead; (2) Adaptive Reasoning Granularity (ARG), which leverages contact-aware demonstrations alongside live observations to adapt action granularity, reducing redundant VLM calls while preserving contact precision; and (3) Reactive Interruption and Self-Evolving Tactile Skills, which pairs local high-frequency tactile monitoring against full demonstrations to interrupt anomalies mid-chunk with a self-evolving tactile skill library for active probing and recovery. Extensive evaluations on GPT-6 Astra across UniVTAC, OpenViTac, TacMind, and real-world tasks show that TouchICL consistently outperforms existing tactile ICL baselines in success rate, inference efficiency, and physical reliability.",
@@ -83042,6 +83043,426 @@
     "VTA"
    ],
    "updated": "2026-12-23",
+   "version": "v1"
+  },
+  "2612.40330": {
+   "abstract": "Robotic manipulation in industrial practice, such as disassembly of end-of-life (EoL) products, must handle product variation and perform precise, contact-rich operations. Vision-language-action (VLA) policies perform well in familiar scenes, but they generalize poorly to unseen products and configurations. While frontier models such as GPT-6.2 Astra can generalize and control robots directly, they are slow, costly, and inaccurate for high-precision tasks. Recent work uses frontier models to harness other post-trained policies or applies recursive self-improvement (RSI) to advance direct control, but mainly on daily-life tasks in simulation and with multimodal information, such as depth and force sensing. We introduce STARS*, a staged agentic system that brings this self-improvement directly to precise manipulation in an industrial task, motherboard disassembly on a real robot, without simulation. Practicing on one source board, STARS* uses GPT-6.2 Astra to progressively write and recursively revise a library of notes in words and routines in code. The library builds spatial understanding from only RGB views and the robot state, guided by measured pose errors, while the contact-rich code-based skill for each component kind is generated from one human demonstration. Claude Fable 5.2 audits the whole RSI process for information leakage before the library is frozen. A new Astra with the frozen library then brings the gripper to the start pose of the code-based skill within millimeter tolerances. STARS* reaches the start pose in 100% of approaches on the source board and in 64.6% on five unseen boards, while spending 50% fewer tokens per successful task than direct control by the same model.",
+   "added_at": "2026-12-25 07:59",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Chang Liu",
+    "Sibo Tian",
+    "Jiuzhou Lei",
+    "Xiao Liang",
+    "Minghui Zheng"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.40330",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-24",
+   "scores": {
+    "VTLA": 5.0
+   },
+   "seed": false,
+   "title": "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-12-24",
+   "version": "v1"
+  },
+  "2612.40345": {
+   "abstract": "Vision Transformers (ViTs) are increasingly used for processing touch. A standard ViT processes an image as a sequence of patch tokens; however, not every patch contains useful tactile information. This motivates our work: can we accelerate ViTs by pruning uninformative tokens? To this end, we propose Tactile Token Pruning (TTP) for tactile ViTs. By subtracting the no-contact reference from the current image and applying Otsu's method, TTP automatically determines which tokens to prune or retain before the first transformer block. This avoids manually chosen thresholds or retention rates. We evaluate our approach on four tactile downstream tasks and across multiple ViT model sizes. Experimental results show that up to 88% of the input tokens can be pruned while largely retaining task performance, substantially reducing computation and end-to-end inference latency. On an NVIDIA Jetson AGX Xavier, TTP achieves an inference speedup of $3.5\\times$ on the largest evaluated ViT backbone compared with a standard, unpruned ViT. We envision touch processing in future robotic systems becoming increasingly local and decentralized, with TTP providing a step toward more efficient on-device tactile computation. Code is available at: https://github.com/lasr-lab/tactile-token-pruning",
+   "added_at": "2026-12-25 07:59",
+   "arxiv_categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.RO"
+   ],
+   "authors": [
+    "Max Haufe",
+    "Christian Mayr",
+    "Roberto Calandra"
+   ],
+   "code_url": "https://github.com/lasr-lab/tactile-token-pruning",
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.40345",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.AI",
+   "project_url": null,
+   "published": "2026-12-23",
+   "scores": {},
+   "seed": false,
+   "title": "Fast Touch Processing via Tactile Token Pruning",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-23",
+   "version": "v1"
+  },
+  "2612.40558": {
+   "abstract": "Adapting pretrained vision-language-action (VLA) models to contact-rich manipulation with limited tactile demonstrations remains challenging. Action-level supervision provides only indirect guidance on how tactile features should modify the policy's predictions. We introduce Surrogate-Guided Tactile Residual Learning (SuTaR), a post-training method that constructs explicit supervision for tactile residuals. SuTaR reuses a frozen pretrained tactile encoder and integrates its features through lightweight adapters that add contact-conditioned residuals to intermediate action-expert features. During training, a response surrogate predicts how candidate residual modifications change the policy's flow-velocity prediction and guides a search for modifications that reduce prediction error. The current policy verifies the selected candidates, and only residuals from candidates that reduce the error become supervision targets for the adapters. The surrogate is used only during training; deployment runs the adapted policy directly. Across six UniVTAC simulation tasks, SuTaR achieves mean success rates of 72.0% with GR00T and 69.0% with SmolVLA, improving over the corresponding baselines by 24.7 and 41.8 percentage points, respectively. Across three real-robot tasks, SuTaR achieves 62.7% mean success, compared with 49.3% for tactile residual adaptation trained without surrogate guidance and 26.7% for GR00T.",
+   "added_at": "2026-12-25 07:59",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Bo Yin",
+    "Jingyun Chang",
+    "Yifan Chen",
+    "Kaiyou Song"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.40558",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-24",
+   "scores": {
+    "VTLA": 9.5
+   },
+   "seed": false,
+   "title": "SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-12-24",
+   "version": "v1"
+  },
+  "2612.40583": {
+   "abstract": "Physics-based retargeting turns human demonstrations into physically feasible robot interactions, enabling scalable data generation for dexterous manipulation. To address the high-dimensional, nonconvex optimization problem of contact-rich hand-object interactions, existing methods have introduced increasingly complex training mechanisms, such as dynamics curricula and various forms of contact supervision, that reshape or augment the problem. But are these mechanisms truly necessary, or even beneficial? To examine this question, this abstract revisits what makes retargeting difficult to solve. We identify two aspects that can largely be addressed before reinforcement learning (RL): preserving hand-object spatial relationships across embodiments and determining the actions needed to track the resulting motion under robot dynamics. Addressing both provides favorable starting points for RL in state and action spaces, respectively, yet existing methods tend to focus on the former. Guided by this insight, we develop from the ground up a streamlined retargeting framework, LeanRetarget, that builds on well-designed kinematic and actuator-aware action references, leaving RL to focus on contact interactions and feedback corrections without elaborate training mechanisms. We evaluate it on 50 diverse and challenging hand-object interaction sequences from the DexRetargetBench benchmark. Despite its simplicity, LeanRetarget achieves a 100% success rate, substantially outperforms existing methods in tracking accuracy and action quality, and is 10x faster than the RL baselines. Our findings suggest that improving the starting point for learning can make the underlying problem substantially easier to solve, offering a simpler and more effective alternative to adding complexity to the learning process itself.",
+   "added_at": "2026-12-25 07:59",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Mingrui Yu",
+    "Yufei Jia",
+    "Hao-Fang Cheng",
+    "Changhao Wang",
+    "Yongpeng Jiang",
+    "Shuqi Zhao",
+    "Yixiao Wang",
+    "Masayoshi Tomizuka"
+   ],
+   "code_url": null,
+   "comment": "Project page: https://lean-retarget.github.io/",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.40583",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://lean-retarget.github.io/",
+   "published": "2026-12-24",
+   "scores": {},
+   "seed": false,
+   "title": "LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-24",
+   "version": "v1"
+  },
+  "2612.40608": {
+   "abstract": "Generalist bimanual manipulation faces a sharp trade-off between deliberative vision-language planners, which verify long-horizon plans and millimeter tolerances at high prefill cost, and reactive action models (spanning vision-language-action, world action, and visuomotor policies), which execute compliant contact fluently yet drift across tight clearances and sequential stages. We extend the Auriga harness into a four-layer hierarchical control architecture that composes frozen System 2 planners with frozen System 1 action models through three weight-decoupled interfaces: structured conditioning with epoch memory, runtime supervision with idle-arm clamping and calibrated confidence gating, and parameter-free boundary trajectory refinement. We instantiate this stack in simulation with Auriga-Atom, a bimanual atomic action model paired with a closed-form Trajectory Refiner and a read-only confidence Judge, alongside RoboAtomic, a six-dimensional benchmark of 12 action models where Auriga-Atom ranks first (45.97 vs. 38.95 for WALL-OSS). Across 16 active RoboDojo manipulation tasks (800 aligned episodes per system), Auriga + Auriga-Atom achieves 52.3% completion (418/800, Score 58.04) versus 49.5% (396/800, Score 55.51) for System 2 alone while cutting total tokens by 14.1% and uncached input tokens by 15.5%, outperforming four unscored external action models under the same conditioning and supervision harness (47.3%-49.1%). Five operating presets over frozen weights span 22.5% (0k tokens, N=800) to 52.3% (N=800), and in an independent gate-disabled probe (N=45) substituting a stronger frozen planner lifts coupled completion from 53.3% to 88.9% (vs. 80.0% for the upgraded planner alone) without retraining Auriga-Atom.",
+   "added_at": "2026-12-25 07:59",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Chengcheng Wang",
+    "Yuheng Shi",
+    "Jinjing Zhao",
+    "Yutong Wang",
+    "Siyu Xu",
+    "Chenghao Xia",
+    "Yuechuan Ma",
+    "Wenbo Wang",
+    "Yanxiang Ma",
+    "Zijian Wang",
+    "Minjing Dong",
+    "Xiu Su",
+    "Yunke Wang",
+    "Chengbin Du",
+    "Tao Huang",
+    "Jianyuan Guo",
+    "Chang Xu"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.40608",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-24",
+   "scores": {},
+   "seed": false,
+   "title": "Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-24",
+   "version": "v1"
+  },
+  "2612.40755": {
+   "abstract": "This work presents a 28nm tactile-to-control processor for low-latency reaction with scalable dexterous-hand sensing, supporting vision-based and taxel-array inputs. It features morphology-aware pruning for 1kHz contact monitoring, reconfigurable streaming-to-sparse dataflow reducing on-chip buffering by 3.3$\\times$, and QP-based force control with linear-scale latency. The prototype achieves a 4.6ms, 1.4mJ tactile-to-control reaction at 0.9V/520MHz, delivering 62$\\times$ higher energy efficiency than a flagship AI MCU.",
+   "added_at": "2026-12-25 07:59",
+   "arxiv_categories": [
+    "cs.AR",
+    "cs.RO"
+   ],
+   "authors": [
+    "Shuyuan Zhang",
+    "Zizhu Chen",
+    "Tengxun Ye",
+    "Yuan Yin",
+    "Yixuan Li",
+    "Hanqing Lu",
+    "Keyu Guo",
+    "Huazhong Yang",
+    "Yongpan Liu",
+    "Jiancheng Lai",
+    "Hongyang Jia"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.40755",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "taxel"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.AR",
+   "project_url": null,
+   "published": "2026-12-24",
+   "scores": {},
+   "seed": false,
+   "title": "A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-24",
+   "version": "v1"
+  },
+  "2612.40783": {
+   "abstract": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception. During execution, a shared Blackboard records the goal, key observations, decision, actions, and verification outcome of each subtask, forwarding compact state cues instead of multi-image histories. After each episode, a retrospective review traces across these records to distill planning shortfalls into text lessons and guide a tool maker to consolidate or repair perception tools. Across three real-robot tasks, three co-evolution rounds improve overall success by 40 percentage points and reduce amortized tokens per successful trial by 44.3% over a text-memory baseline. Once frozen, the evolved stores maintain robustness under camera and object shifts, transfer zero-shot to unseen visuotactile tasks, and raise Qwen3.8 Flash Next success by 60 percentage points on contact-rich insertion. Furthermore, structured Blackboard handoff reduces context input tokens by over 80% without losing failure-attribution or occluded-state accuracy. These findings indicate that coupling symbolic strategic memory with programmatic perception allows embodied agents to accumulate and generalize manipulation skills without parameter updates.",
+   "added_at": "2026-12-25 07:59",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Weiyao Zhang",
+    "Guojin Zhong",
+    "Yue Han",
+    "Qirong Wen",
+    "Yunbo Tao",
+    "Shikun Yang",
+    "Conghan Yue",
+    "Xingsong Ye",
+    "Zhineng Chen"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.40783",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-24",
+   "scores": {},
+   "seed": false,
+   "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-24",
+   "version": "v1"
+  },
+  "2612.40788": {
+   "abstract": "Learning dexterous manipulation from human videos is important for scaling robot skills. A common approach estimates the hand and object poses from a monocular video and learns the task with reinforcement learning (RL) in simulation. However, the estimated poses are inevitably noisy, and residual errors can remain even after reference refinement. We observe that the reference errors that affect task success change at contact: an error of the whole hand slows down learning before contact, and an error of the fingers can break the grasp after contact. Based on this observation, we present DexTrust, a residual RL framework that decides which part of the reference to trust, and when. A tactile contact gate detects contact from fingertip forces. Before contact, the reward follows the hand-object distance in simulation, and after contact, it follows the motion of the reference object. DexTrust further corrects the bias of the reference online and restarts episodes from pre-contact states that the policy has reached. On DexYCB and TACO, DexTrust outperforms existing methods on three dexterous hands, and on ACE-Data-0 it remains robust as the reference quality decreases. It trains each policy in about half an hour on a single GPU. Project page: https://haoxuanxu1024.github.io/DexTrust/",
+   "added_at": "2026-12-25 07:59",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Haoxuan Xu",
+    "Yinghao Liu",
+    "Chengfeng Zhao",
+    "Haoran Xu",
+    "Yao Sun",
+    "Liang Pan",
+    "Yuan Liu"
+   ],
+   "code_url": null,
+   "comment": "Project page: https://haoxuanxu1024.github.io/DexTrust/",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.40788",
+   "modality": "numeric",
+   "modality_keywords": {
+    "numeric": [
+     "fingertip force"
+    ],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://haoxuanxu1024.github.io/DexTrust/",
+   "published": "2026-12-24",
+   "scores": {
+    "VTA": 8.0
+   },
+   "seed": false,
+   "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
+   "topics": [
+    "VTA"
+   ],
+   "updated": "2026-12-24",
+   "version": "v1"
+  },
+  "2612.41132": {
+   "abstract": "Dexterous trajectories learned by reinforcement learning in simulation often fail on the real robot because of small contact and alignment errors. They are easy to see but hard to turn into corrections of a high-dimensional joint trajectory. We present COLD, which corrects such trajectories with a large language model and human feedback, without retraining the policy. In each iteration, the robot replays the current trajectory open loop, and the operator says in one or two sentences what went wrong. The model analyzes the recorded video, point clouds, and joint data, finds the cause, and outputs a checked change of the trajectory. We demonstrate COLD on a long-horizon, contact-rich assembly task with a 7-DoF arm and a 16-DoF hand: the robot grasps a table leg, aligns and inserts it, releases and repositions the hand, and screws the leg in. Success is difficult because a small error in one stage can make all later stages fail. Seven edits, with a total of 40 real runs, extended the trajectory from grasping and carrying to the full 52 s task. Within two of these edits, insertion improved from 0/5 to 3/3 runs. The robot first completed the whole task 2 h 24 min after the first trial, turning the leg by about 460 degrees and leaving it 3.6 degrees from vertical. These results demonstrate the broad potential of large language models for solving the sim-to-real problem of reinforcement learning in long-horizon dexterous manipulation.",
+   "added_at": "2026-12-25 07:59",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Xing Liu",
+    "Jun Wan",
+    "Haochen Liu",
+    "Zhenyu Zou",
+    "Yunlong Dong"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.41132",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-24",
+   "scores": {},
+   "seed": false,
+   "title": "COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-24",
+   "version": "v1"
+  },
+  "2612.41243": {
+   "abstract": "YanLing turns language requests and human demonstrations into whole-body humanoid skills. It represents each interaction through contacts between the robot and moving surfaces. These contacts guide dexterous retargeting, let a single demonstration support multiple approaches and layouts, and provide targets for object-conditioned control. Across 47 object types in GRAB, YanLing completes 84.5% of guided tabletop replays (153 of 181). On 400 layout requests, contact-aware search and trajectory refinement produce 325 motor demonstrations that pass independent free-base replay, 6.5 times the yield of direct command transfer. In 204 paired trials with a pedal bin displaced by 4 cm, the controller opens the lid beyond one radian in 98.0% of trials with object feedback and 21.6% without it. On a physical Unitree G1, we demonstrate coordinated reaching, grasping and stepping in refrigerator opening, can retrieval and paper disposal.",
+   "added_at": "2026-12-25 07:59",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Minghua Liu",
+    "Bingqing Zhao",
+    "Han Yu",
+    "Yuchen Huang",
+    "Yifan Wang",
+    "LingTak Chung",
+    "Jintao Xu",
+    "Xinzhou Wang"
+   ],
+   "code_url": "https://github.com/ForgeAI-Robotics/YanLing",
+   "comment": "32 pages. Project page https://forgeai-robotics.github.io/YanLing/ . Code https://github.com/ForgeAI-Robotics/YanLing",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.41243",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://forgeai-robotics.github.io/YanLing/",
+   "published": "2026-12-24",
+   "scores": {},
+   "seed": false,
+   "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-24",
    "version": "v1"
   }
  }
