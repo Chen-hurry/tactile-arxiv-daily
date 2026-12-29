@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-29 08:46 ｜ 共 2009 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-29 20:54 ｜ 共 2009 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -742,11 +742,11 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-28 | 🖐 **EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid** | Junhang Wei et al. | 🔀 混合 | [arXiv](https://arxiv.org/abs/2612.44148) |
 | 2026-12-28 |  **TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose** | Zhuoyu Wu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.44071) · [Code](https://github.com/ReaganWu/TouchOrPose) · [Page](https://reaganwu.github.io/TouchOrPose) |
-| 2026-12-28 | 🖐 **Motion Retargeting for Physical AI: The Data Translation Layer from Biological Motion to Robot Skill** | Chengxu Zhou et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.44714) |
+| 2026-12-28 | 🖐 **EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid** | Junhang Wei et al. | 🔀 混合 | [arXiv](https://arxiv.org/abs/2612.44148) |
 | 2026-12-28 | 🖐 **Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting** | Juhan Park et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.44305) |
 | 2026-12-28 |  **RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation** | Hai Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.44596) · [Page](https://blog.yanghai.xyz/RoboNCAP-Project/) |
+| 2026-12-28 | 🖐 **Motion Retargeting for Physical AI: The Data Translation Layer from Biological Motion to Robot Skill** | Chengxu Zhou et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.44714) |
 | 2026-12-26 |  **MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents** | Hengyu Shi et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.43021) · [Code](https://github.com/HumyuShi/MidRobo) · [Page](https://humyushi.github.io/MidRobo/) |
 | 2026-12-24 | 🖐 **LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?** | Mingrui Yu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.40583) · [Page](https://lean-retarget.github.io/) |
 | 2026-12-24 |  **Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation** | Chengcheng Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.40608) |
