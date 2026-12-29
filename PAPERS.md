@@ -2,16 +2,16 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-28 23:27 ｜ 共 1998 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-29 08:46 ｜ 共 2009 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
 ## 目录
 
 - [Sim（触觉仿真环境）](#sim) — 79 篇
-- [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 176 篇
-- [VTA（视觉-触觉-动作策略）](#vta) — 442 篇
-- [Other（其他触觉相关）](#other) — 1354 篇
+- [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 178 篇
+- [VTA（视觉-触觉-动作策略）](#vta) — 445 篇
+- [Other（其他触觉相关）](#other) — 1360 篇
 
 ## Sim
 
@@ -105,6 +105,8 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-27 |  **FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models** | Jiawei Gu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.43532) |
+| 2026-12-25 | 🖐 **DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement** | Changhong He et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.41909) |
 | 2026-12-24 |  **STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model** | Chang Liu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.40330) |
 | 2026-12-24 |  **SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models** | Bo Yin et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.40558) |
 | 2026-12-23 | 🖐 **DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success** | Langyong Shi et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.38303) |
@@ -288,6 +290,9 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-28 | 🖐 **MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents** | Yang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.44851) |
+| 2026-12-27 | 🖐 **DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling** | Yibiao Hu et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.43260) · [Page](https://hybdxxw.github.io/DexTacMimic/) |
+| 2026-12-26 | 🖐 **Feel2Improve: Understanding RL Refinement of Visuotactile Diffusion Policies** | Temitope Ibrahim Amosa et al. | 📷 视觉型 | [arXiv](https://arxiv.org/abs/2612.42851) |
 | 2026-12-24 | 🖐 **DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos** | Haoxuan Xu et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.40788) · [Page](https://haoxuanxu1024.github.io/DexTrust/) |
 | 2026-12-23 | 🖐 **DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success** | Langyong Shi et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.38303) |
 | 2026-12-23 |  **PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning** | Haoran Qin et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.39576) · [Page](https://peppasaur.github.io/PrintTac/) |
@@ -737,6 +742,12 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-28 | 🖐 **EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid** | Junhang Wei et al. | 🔀 混合 | [arXiv](https://arxiv.org/abs/2612.44148) |
+| 2026-12-28 |  **TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose** | Zhuoyu Wu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.44071) · [Code](https://github.com/ReaganWu/TouchOrPose) · [Page](https://reaganwu.github.io/TouchOrPose) |
+| 2026-12-28 | 🖐 **Motion Retargeting for Physical AI: The Data Translation Layer from Biological Motion to Robot Skill** | Chengxu Zhou et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.44714) |
+| 2026-12-28 | 🖐 **Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting** | Juhan Park et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.44305) |
+| 2026-12-28 |  **RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation** | Hai Yang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.44596) · [Page](https://blog.yanghai.xyz/RoboNCAP-Project/) |
+| 2026-12-26 |  **MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents** | Hengyu Shi et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.43021) · [Code](https://github.com/HumyuShi/MidRobo) · [Page](https://humyushi.github.io/MidRobo/) |
 | 2026-12-24 | 🖐 **LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?** | Mingrui Yu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.40583) · [Page](https://lean-retarget.github.io/) |
 | 2026-12-24 |  **Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation** | Chengcheng Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.40608) |
 | 2026-12-24 | 🖐 **A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing** | Shuyuan Zhang et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.40755) |
@@ -748,7 +759,7 @@
 | 2026-12-22 | 🖐 **DexDual: Coordination-Aware and Contact-Guided Action Generation for High-DoF Bimanual Dexterous Manipulation** | Di Wu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.36161) |
 | 2026-12-22 | 🖐 **Grasp2Use: Human-Guided Grasp Scoring for Reinforcement Learning in Functional Tool Manipulation** | Zhangcong She et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.36388) |
 | 2026-12-22 | 🖐 **Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation** | Yifan Yang et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.37032) |
-| 2026-12-22 | 🖐 **Linker-IRIS: Imagined References for Interaction Synthesis** | Tongyu Wei et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.37123) |
+| 2026-12-22 | 🖐 **Linker-DREAM: Drafted Reference keyframes for Embodied Action Mapping** | Tongyu Wei et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.37123) |
 | 2026-12-21 |  **Mechanical metamaterials enable analog reprogrammable robotic navigation** | Giovanni Bordiga et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.33876) |
 | 2026-12-21 |  **Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies** | Chongyi Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.35054) |
 | 2026-12-21 |  **A Cross-Embodiment Agent for Humanoid Loco-Manipulation** | Jun Xue et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.35138) |
