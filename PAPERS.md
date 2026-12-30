@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-30 08:27 ｜ 共 2015 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2026-12-30 20:20 ｜ 共 2015 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -744,10 +744,10 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-29 | 🖐 **Unlocking reliable dexterous manipulation from real-world online learning through a soft hand** | Longyan Wu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.47051) · [Page](https://opendrivelab.com/SoftSkill) |
-| 2026-12-29 | 🖐 **Energy-based modelling of a coupled tendon-driven robot finger with locking friction: identification from built-in sensors and prediction of contact behaviour on the Shadow Dexterous Hand** | Rajmeet Singh et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.46347) |
 | 2026-12-29 | 🖐 **A Hydraulic Robotic Catheter with Embodied Contact Sensing for Endoluminal Navigation** | Tinghua Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.45861) |
+| 2026-12-29 | 🖐 **Energy-based modelling of a coupled tendon-driven robot finger with locking friction: identification from built-in sensors and prediction of contact behaviour on the Shadow Dexterous Hand** | Rajmeet Singh et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.46347) |
 | 2026-12-29 |  **RegICL: In-Context Robot Learning with Region-Level Retrieval** | Ningwei Bai et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.46574) |
+| 2026-12-29 | 🖐 **Unlocking reliable dexterous manipulation from real-world online learning through a soft hand** | Longyan Wu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.47051) · [Page](https://opendrivelab.com/SoftSkill) |
 | 2026-12-28 |  **TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose** | Zhuoyu Wu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.44071) · [Code](https://github.com/ReaganWu/TouchOrPose) · [Page](https://reaganwu.github.io/TouchOrPose) |
 | 2026-12-28 | 🖐 **EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid** | Junhang Wei et al. | 🔀 混合 | [arXiv](https://arxiv.org/abs/2612.44148) |
 | 2026-12-28 | 🖐 **Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting** | Juhan Park et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.44305) |
