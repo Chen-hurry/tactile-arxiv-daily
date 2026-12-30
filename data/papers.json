@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-29 20:54",
+ "last_update": "2026-12-30 08:27",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -82240,7 +82240,7 @@
    "version": "v1"
   },
   "2612.34891": {
-   "abstract": "Fine-grained manipulation is often decided by millimeters, yet robot agents built on large language models (LLMs) plan mainly from images and observe contact forces only after an action has failed. We introduce FoCo-WAM, a force-enhanced counterfactual world action model that equips an LLM planner with physical foresight before acting. Given a proposed motion, FoCo-WAM predicts how contact forces and physical outcomes (such as jamming, slip, or obstructed motion) will change relative to holding still, so the planner can identify failure modes and refine the action before execution. We pre-train visuo-tactile priors on 1,000 h of human demonstrations and transfer them into a single task-agnostic dual-arm model trained with scale-normalized objectives that prevent action-ignoring shortcuts. At inference time, FoCo-WAM evaluates local action perturbations at low latency, calibrates force scale online to unseen contact stiffnesses, and uses uncertainty gating to regulate when counterfactual guidance modifies a proposed action. Across five contact-rich bimanual tasks in RoboDojo, an LLM agent equipped with FoCo-WAM more than doubles average stage progress over vision alone (20.8 to 42.2 out of 100) and outperforms reactive force feedback (24.1) by 18.1 points; on a physical dual-arm robot, it lifts task success from 30% to 70% over vision alone. We will release our code, pre-trained models, and human visuo-tactile dataset.",
+   "abstract": "Fine-grained manipulation is often decided by millimeters, yet robot-use agents built on large language models (LLMs) plan mainly from images and observe contact forces only after an action has failed. We introduce PreAct, a counterfactual physical reasoning tool built on a force-enhanced world action model that equips an LLM planner with physical foresight before acting. Given a proposed motion, PreAct predicts how contact forces and physical outcomes (such as jamming, slip, or obstructed motion) will change relative to holding still, so the planner can identify failure modes and refine the action before execution. We pre-train visuo-tactile priors on 1,000 h of human demonstrations and transfer them into a single task-agnostic dual-arm model trained with scale-normalized objectives that prevent action-ignoring shortcuts. At inference time, PreAct evaluates local action perturbations at low latency, calibrates force scale online to unseen contact stiffnesses, and uses uncertainty gating to regulate when counterfactual guidance modifies a proposed action. Across five contact-rich bimanual tasks in RoboDojo, an LLM agent equipped with PreAct more than doubles average stage progress over vision alone (20.8 to 42.2 out of 100) and outperforms reactive force feedback (24.1) by 18.1 points; on a physical dual-arm robot, it lifts task success from 30% to 70% over vision alone. We will release our code, pre-trained models, and human visuo-tactile dataset.",
    "added_at": "2026-12-22 19:58",
    "arxiv_categories": [
     "cs.RO"
@@ -82274,16 +82274,16 @@
    "published": "2026-12-21",
    "scores": {
     "VTA": 6.2,
-    "VTLA": 12.0
+    "VTLA": 8.0
    },
    "seed": false,
-   "title": "FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents",
+   "title": "PreAct: Augmenting Robot-Use Agents with a Counterfactual Physical Reasoning Tool",
    "topics": [
     "VTLA",
     "VTA"
    ],
-   "updated": "2026-12-21",
-   "version": "v1"
+   "updated": "2026-12-29",
+   "version": "v2"
   },
   "2612.35054": {
    "abstract": "Which details should a robot remember most precisely? Minimizing action error can lead a vision-language-action policy to preserve the wrong information. On RoboMME's RouteStick task, the public LTM-$π$ policy completed 53 of 128 episodes with one compressed memory and 17 with another. The more successful memory had higher mean action error but lower error when the robot chose its next target at each segment start. We derive closed-loop reverse water-filling by comparing the deviation that survives feedback with the physical margin available at the critical moment. The rule weights squared cue error by $(GJ/τ)^2$, combining action sensitivity $J$, closed-loop gain $G$ and effective tolerance $τ$. When $G/τ$ is constant, the rule recovers action-consistent allocation. With two bytes of memory in a simulated cabinet, favoring route over wrist precision raised contact-free placement by 52.1 percentage points with narrow rails but lowered it by 10.4 points with wider rails and a larger pin. Calibration predicted the highest-scoring split on each fixture before evaluation, while action error favored the wrist on both. When we weighted both codebook learning and encoding by consequence, the ranking also reversed for numerical cues and, on 16 new layouts, for cues read from video. The resulting design rule is to give the next bit to the cue whose error consumes the largest share of the available margin after feedback.",
@@ -83944,6 +83944,260 @@
     "VTA"
    ],
    "updated": "2026-12-28",
+   "version": "v1"
+  },
+  "2612.45861": {
+   "abstract": "Dexterous navigation in narrow and tortuous anatomical pathways requires both active steering and the perception of mechanical interactions with surrounding tissues. However, integrating these capabilities within slender robotic catheters remains challenging due to the limited space available for additional sensing and actuation components. Here, we present a hydraulic robotic catheter that integrates active distal steering and embodied contact sensing within a single hydraulic circuit. The catheter incorporates a dual-material bending actuator with an asymmetric stiffness distribution and a centrally located hydraulic chamber. Fluid injection generates directional bending, whereas contact-induced deformation during subsequent advancement produces measurable pressure changes after the steering input is released. This bidirectional fluid-structure coupling enables contact sensing without dedicated distal sensors. The fabricated 3-mm-diameter actuator achieved a maximum mean bending angle of 176.6°. Navigation experiments in a bronchial phantom demonstrated active branch selection and contact monitoring, with a pressure increase of 0.28 kPa observed during local actuator buckling. These results highlight the potential of embodied contact sensing for compact robotic catheters in endoluminal navigation.",
+   "added_at": "2026-12-30 08:27",
+   "arxiv_categories": [
+    "cs.RO",
+    "eess.SY"
+   ],
+   "authors": [
+    "Tinghua Zhang",
+    "Zihan Jia",
+    "Zhiying Li",
+    "Zewen Niu",
+    "Ruiyang Zhang",
+    "Bingyan Fang",
+    "Yifeng Li",
+    "Jarinyagon Chantawannakul",
+    "Wu Yuan"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.45861",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-29",
+   "scores": {},
+   "seed": false,
+   "title": "A Hydraulic Robotic Catheter with Embodied Contact Sensing for Endoluminal Navigation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-29",
+   "version": "v1"
+  },
+  "2612.46047": {
+   "abstract": "Contact-rich robotic manipulation depends on touch to resolve contact states that vision alone may fail to reveal. Yet tactile information should not influence control uniformly. Persistent tactile context can represent contact state and interaction progress, whereas tactile-driven local action refinement should be applied selectively. We present TCR-ARM, a vision-language-action policy that realizes this distinction through two tactile interfaces derived from a shared encoder. Compact tactile representations support future latent prediction and provide persistent VLM context for action generation, while spatially dense tactile features adaptively update wrist visual tokens through a learned gate to support local action refinement. Training with both routes always enabled does not explicitly train context to support control without refinement. We therefore introduce route-aware tactile pretraining (RAT), which samples no-tactile, context-only, and full-tactile routes to train tactile context representations with and without tactile-driven action refinement, retaining context whenever refinement is enabled. After pretraining on 1,500 hours of tactile manipulation data and post-training with 100 demonstrations per task, TCR-ARM achieves 70.3% average success across six real-world contact-rich robotic manipulation tasks, outperforming the strongest evaluated baseline by 15.9 percentage points. RAT further improves average success by 10.9 percentage points over full-tactile-only training.",
+   "added_at": "2026-12-30 08:27",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Shilin Zhu",
+    "Xincheng Yang",
+    "Haonan Jiang",
+    "Hang Sheng",
+    "Jingyi Wu",
+    "Boyan Li",
+    "Qingdong Xu",
+    "Chengpeng Quan",
+    "Zhengxue Cheng",
+    "Daolin Ma"
+   ],
+   "code_url": null,
+   "comment": "Accepted at ICLR 2027",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.46047",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-29",
+   "scores": {
+    "VTLA": 5.0
+   },
+   "seed": false,
+   "title": "TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation",
+   "topics": [
+    "VTLA"
+   ],
+   "updated": "2026-12-29",
+   "version": "v1"
+  },
+  "2612.46176": {
+   "abstract": "Contact-rich manipulation with highly compliant tools, such as wiping a surface with a sponge, challenges classical variable impedance control: the tool has nonlinear, hysteretic dynamics that are hard to model precisely. Reinforcement learning requires far more physical trials to tune gains. We adapt impedance online from a budget of 400 physical trials. A compact frozen surrogate reward model maps measured tactile states and candidate stiffness/damping gains to a bounded interaction-quality score. At each stroke boundary, a trust-region step along the model's analytic gradient updates gains for the next stroke, yielding smooth, bounded gain trajectories. A warm start combining a brief physical probe and model search handles expected context shifts, while online updates respond to abrupt changes. On an unseen low-friction surface, the controller recovers near-optimal compliance within roughly six strokes. On a high-friction surface far outside the training range, under identical reward and safety constraints, our bounded update keeps peak normal force about half that of Bayesian optimization and policy learning, which push the manipulator toward the 50 N cutoff. All methods optimize the same physical reward; the difference lies in their update rules. A bounded local gradient step on the fixed reward model keeps gains near the tested region and avoids out-of-distribution extrapolation. By contrast, exploration in acquisition functions and policy extrapolation drive gains toward untested extremes when surface properties change. This mechanism is validated on hardware and calibrated numerical simulations. Compared with trust-region Bayesian optimization, our surrogate achieves comparable performance and safety at much lower computational cost: a constant-time gradient step of about 0.3 ms instead of Gaussian-process refitting whose cost grows cubically with data size.",
+   "added_at": "2026-12-30 08:27",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Ziqi Wang",
+    "Bruce Qing Tang",
+    "Lingbo Feng",
+    "Chang Liu",
+    "Zhibo Pang"
+   ],
+   "code_url": null,
+   "comment": "Accepted at AAAI 2027. This is the author's version, not the official published version",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.46176",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-29",
+   "scores": {
+    "VTA": 7.5
+   },
+   "seed": false,
+   "title": "Online Impedance Adaptation for Contact-Rich Manipulation via Diferentiable Reward Gradients",
+   "topics": [
+    "VTA"
+   ],
+   "updated": "2026-12-29",
+   "version": "v1"
+  },
+  "2612.46347": {
+   "abstract": "The article addresses a general modelling and simulation problem: simulators of dexterous robot hands use ideal joint actuators and omit the tendon transmission and dry friction that govern slow, contact-rich motion, which widens the gap between simulation and hardware. We build a multi-domain, energy-consistent bond graph simulation model of a tendon-driven finger of the Shadow Dexterous Hand, joining electrical drives, elastic tendons, link dynamics, contact and friction in one framework. A locking friction element made from standard bond graph elements reproduces the Dahl model without switching logic and can be reused in other bond graph models. The model is identified with low-cost equipment and validated on real hardware, including a contact behaviour that it predicts without refitting. We also quantify what the common ideal-actuator simplification costs (11 degrees of joint error and 44% of the contact force). The work therefore fits the journal's applications section, contributing modelling methodology and simulation validation relevant to the design, training and testing of mechatronic and robotic systems.",
+   "added_at": "2026-12-30 08:27",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Rajmeet Singh",
+    "Manveen Kaur",
+    "Shahpour Alirezaee"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.46347",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-29",
+   "scores": {},
+   "seed": false,
+   "title": "Energy-based modelling of a coupled tendon-driven robot finger with locking friction: identification from built-in sensors and prediction of contact behaviour on the Shadow Dexterous Hand",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-29",
+   "version": "v1"
+  },
+  "2612.46574": {
+   "abstract": "In-context robot policies adapt to new tasks by conditioning on retrieved demonstrations, without parameter updates. Whole-image retrieval, however, does not indicate which object to manipulate or where it is. We present RegICL, which adds object bounding boxes to a retrieval-augmented vision-language-action policy in two ways: box-aware retrieval ranks demonstrations by image and box distance, and text boxes give the object locations in the policy input. We evaluate on held-out tasks in LIBERO and in position-randomised scenes with duplicate targets and similar distractors. With ground-truth boxes, RegICL raises success over an image-only baseline from 1.9% to 15.5% in scenes with seven or eight objects and from 10.0% to 24.3% in scenes with four. Text boxes bring most of this gain, and box-aware retrieval helps the policy contact the correct object first. RegICL outperforms fine-tuning only in the more cluttered scenes, and boxes do not improve success in fixed layouts.",
+   "added_at": "2026-12-30 08:27",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV",
+    "cs.LG"
+   ],
+   "authors": [
+    "Ningwei Bai",
+    "Zonghao Yan",
+    "Jiarui Li",
+    "Liuhaichen Yang",
+    "Bojun Long",
+    "Hanbo Ma",
+    "Yi Dong",
+    "Zezhi Tang"
+   ],
+   "code_url": null,
+   "comment": "16 pages, 6 figures",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.46574",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-29",
+   "scores": {},
+   "seed": false,
+   "title": "RegICL: In-Context Robot Learning with Region-Level Retrieval",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-29",
+   "version": "v1"
+  },
+  "2612.47051": {
+   "abstract": "Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world reinforcement learning. Inspired by the joint synergies and soft-tissue compliance of the human hand, we develop SoftSkill. A soft hand adaptively accommodates diverse geometries and contact conditions, enabling primitive-based multifinger control. A policy learned from demonstrations guides task execution, while stage-specific reinforcement learning refines critical contact motions. Primitive-based control required 72% fewer grasping demonstrations than joint-by-joint control. Following online adaptation, SoftSkill achieved 100% grasping success in the original environment (30/30) and six new environments (180/180), remaining robust to physical perturbations. Beyond grasping, SoftSkill reliably completed bookmark-aware page turning (30/30) and safely handled dynamic interactions with water during ingredient rinsing. Project resources are available at https://opendrivelab.com/SoftSkill.",
+   "added_at": "2026-12-30 08:27",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Longyan Wu",
+    "Jieji Ren",
+    "Jun Jiang",
+    "Chenghang Jiang",
+    "Xinyu Yang",
+    "Junxi Zhou",
+    "Ziye Wang",
+    "Bangjun Wang",
+    "Ran Huang",
+    "Ningbin Zhang",
+    "Zhenjie Yang",
+    "Hongyang Li",
+    "Guoying Gu"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": true,
+   "hidden": false,
+   "id": "2612.47051",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": "https://opendrivelab.com/SoftSkill",
+   "published": "2026-12-29",
+   "scores": {},
+   "seed": false,
+   "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-29",
    "version": "v1"
   }
  }
