@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-30 20:20",
+ "last_update": "2026-12-31 08:30",
  "papers": {
   "1710.05512": {
    "abstract": "A successful grasp requires careful balancing of the contact forces. Deducing whether a particular grasp will be successful from indirect measurements, such as vision, is therefore quite challenging, and direct sensing of contacts through touch sensing provides an appealing avenue toward more successful and consistent robotic grasping. However, in order to fully evaluate the value of touch sensing for grasp outcome prediction, we must understand how touch sensing can influence outcome prediction accuracy when combined with other modalities. Doing so using conventional model-based techniques is exceptionally difficult. In this work, we investigate the question of whether touch sensing aids in predicting grasp outcomes within a multimodal sensing framework that combines vision and touch. To that end, we collected more than 9,000 grasping trials using a two-finger gripper equipped with GelSight high-resolution tactile sensors on each finger, and evaluated visuo- tactile deep neural network models to directly predict grasp outcomes from either modality individually, and from both modalities together. Our experimental results indicate that incorporating tactile readings substantially improve grasping performance.",
@@ -83920,7 +83920,7 @@
     "Chao Yang"
    ],
    "code_url": null,
-   "comment": "23 pages, 5 figures, 12 tables",
+   "comment": "23 pages, 5 figures, 12 tables. Project page: https://mxiteam.github.io/MXI-Heft/",
    "hand": true,
    "hidden": false,
    "id": "2612.44851",
@@ -83933,7 +83933,7 @@
    "paxini": false,
    "pinned": false,
    "primary_category": "cs.RO",
-   "project_url": null,
+   "project_url": "https://mxiteam.github.io/MXI-Heft/",
    "published": "2026-12-28",
    "scores": {
     "VTA": 12.5
@@ -83943,8 +83943,8 @@
    "topics": [
     "VTA"
    ],
-   "updated": "2026-12-28",
-   "version": "v1"
+   "updated": "2026-12-30",
+   "version": "v2"
   },
   "2612.45861": {
    "abstract": "Dexterous navigation in narrow and tortuous anatomical pathways requires both active steering and the perception of mechanical interactions with surrounding tissues. However, integrating these capabilities within slender robotic catheters remains challenging due to the limited space available for additional sensing and actuation components. Here, we present a hydraulic robotic catheter that integrates active distal steering and embodied contact sensing within a single hydraulic circuit. The catheter incorporates a dual-material bending actuator with an asymmetric stiffness distribution and a centrally located hydraulic chamber. Fluid injection generates directional bending, whereas contact-induced deformation during subsequent advancement produces measurable pressure changes after the steering input is released. This bidirectional fluid-structure coupling enables contact sensing without dedicated distal sensors. The fabricated 3-mm-diameter actuator achieved a maximum mean bending angle of 176.6°. Navigation experiments in a bronchial phantom demonstrated active branch selection and contact monitoring, with a pressure increase of 0.28 kPa observed during local actuator buckling. These results highlight the potential of embodied contact sensing for compact robotic catheters in endoluminal navigation.",
@@ -84198,6 +84198,172 @@
     "Other"
    ],
    "updated": "2026-12-29",
+   "version": "v1"
+  },
+  "2612.47340": {
+   "abstract": "Vision-language-action (VLA) flow policies trained solely on clean white-table demonstrations degrade sharply under unseen textures, coupled lighting, 3D clutter, and shifted support heights. Adapting a chunked flow policy from clean data alone leaves four failure modes unresolved: constant source height and white tabletops yield zero height-sensitivity gradient or local stereo disparity information; regressing altered views onto uncoupled action targets collapses conditional action variance; independent Gaussian draws across overlapping chunks create seam discrepancies while standardized 6D rotation coordinates penalize redundant Gram-Schmidt directions; and persistent tracking bias contributes quadratically to pre-contact error covariance. We present HY-VLA-Geo, a source-only bimanual flow and control framework that keeps the VLM architecture unchanged. HY-VLA-Geo combines training-only metric 3D losses with minimum-perturbation stereo support-height transport, 10-step Euler trajectory distillation across tabletop appearance and verified 3D clutter, shared-noise cross-chunk alignment, and event-triggered pre-contact horizon switching. On the 50-task RoboTwin 2.0 Clean2Random benchmark (2,500 shared target states, no target-domain demonstrations), HY-VLA-Geo raises success from 66.40% for our aligned baseline (60.40% unaligned) to 79.08% (+12.68 pp, cluster 95% CI [+9.44, +16.24] pp, improving 42/50 tasks). Evaluated with a physical $\\mathrm{SE}(3)$ tool-sphere pose metric and shared-state pre-contact replays, the sampled trajectory draw accounts for 43.1% of outcome variance across all 300 states and 73.6% on history-matched forks.",
+   "added_at": "2026-12-31 08:30",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.CV",
+    "cs.LG"
+   ],
+   "authors": [
+    "Shaokai Wu",
+    "Yong Deng",
+    "Zeyu Huang",
+    "Yubo Dong",
+    "Yue Ding",
+    "He Zhang",
+    "Hongtao Lu"
+   ],
+   "code_url": null,
+   "comment": "33 pages (8-page main text, 4-page impact statement and references, 21-page appendix), 7 figures, 22 tables, 2 algorithms. Preprint",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.47340",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-29",
+   "scores": {},
+   "seed": false,
+   "title": "What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-29",
+   "version": "v1"
+  },
+  "2612.47654": {
+   "abstract": "Whole-body humanoid loco-manipulation from head-only egocentric RGB requires coordinating bipedal balance, bimanual reaching, and multi-finger contact over 180 s (50 Hz) without wrist cameras or privileged poses. Frontier humanoid VLAs often rely on large-scale external robot pretraining (e.g., >100,000 h in Xiaomi-Robotics-1) or auxiliary world-model bridges, leaving open how far a single-GPU policy with zero external robot pretraining can reach. We present Dobot Robotics, a standalone vision-language flow-matching policy initialized solely from general-purpose Qwen3.5-4B (0 h external robot pretraining) and fine-tuned on official HumanoidDojo demonstrations (50 demos/task; Main-44: 3.37M frames = 18.74 h, ~5,336x or ~3.7 orders of magnitude fewer robot hours than >100,000 h pretraining; both fine-tune on the same 50 official sim demos/task). Dobot Robotics pairs Qwen3.5-4B (unfrozen ViT, LoRA r=32, cross-layer fusion) with a 14-layer FP32 OT-CFM Action-Chunk DiT (d=768, H=32, 629.9M trainable / 4.84B total). Training-only Roll-JEPA (4x8 BPTT + dual-end action anchor) and ProgressHead add zero inference cost, while ContactGatedTacEncoder guarantees exact 0.0 zero-contact drift with WujiDex20SynergyHead. Deployment uses K=4 geometric-medoid 8-step Heun ODE sampling, a SONIC slew guard (r=4.2/s), and a strict-past ring buffer. On the complete official Main-40 800-episode protocol (40x20 at 180 s), one checkpoint (56.3 h on 1xB300) reaches 38.34% PS (95% CI [36.22, 40.58]) and 23.25% SR (186/800, [20.88, 25.62]), exceeding Fast-WAM PS (38.1%) and pi_0.5 (36.0% / 21.5%), leading Industry (46.12%), with 40/40 nonzero tasks (26/40 solved) and 0/800 falls (0/1,432 total). On Wuji-8 Tac-4, it reaches 30.44% PS / 25.0% SR (0.00 pp tactile drop). Six ablations quantify mono-bridge pruning, >60 s solves (32.3%), medoid K=4, soup collapse (-10.52 pp), and length reweighting.",
+   "added_at": "2026-12-31 08:30",
+   "arxiv_categories": [
+    "cs.RO"
+   ],
+   "authors": [
+    "Jingsheng Shi",
+    "Yakun Shi"
+   ],
+   "code_url": null,
+   "comment": "19 pages, 6 figures, 9 tables. Technical report. Code and evaluation receipts released under Apache-2.0",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.47654",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-30",
+   "scores": {
+    "VTLA": 2.5
+   },
+   "seed": false,
+   "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-30",
+   "version": "v1"
+  },
+  "2612.47772": {
+   "abstract": "Tactile sensing is essential for contact-rich robotic tasks, yet high performance and low-cost fabrication remain difficult to reconcile. Electrical and magnetic sensors can be cheaper, but they often provide limited force sensing or suffer from interference. Vision-based sensors recover rich contact forces from a deforming gel or skin, but the small deformation demands precise, costly fabrication of the soft layer and optics. We present a system for the computational design of visuotactile lattices, 3D printed in one piece for accurate force sensing without embedded electronics, magnets or specialized fabrication. Our key observation is that a lattice converts small strut strains into motions large enough for an ordinary camera to track. Each junction ball's motion comes from many deforming struts, so local printing errors matter less and a low-cost printer suffices. A contact force reaches the cameras only through the deformation of the whole lattice, so the lattice geometry decides how accurately the force can be recovered. To simulate such lattices efficiently, we model the struts as nonlinear Timoshenko beams supporting large rotations and condense each solid junction into a superelement that keeps the motion of its ball. Built on this simulator, our inverse solver uses Sparse Gauss-Newton to recover per-ball contact forces from the observed ball motions, and our optimizer tailors the lattice geometry by topology optimization to minimize the error of the recovered forces or to achieve a prescribed motion. The optimizer also selects ball colors that the cameras can track reliably in the given scene. Experiments show that our simulator matches a mesh-converged solid finite element model, our inverse solver reliably recovers forces on simulated and printed lattices, and our optimized designs are more robust to measurement noise or realize prescribed motions.",
+   "added_at": "2026-12-31 08:30",
+   "arxiv_categories": [
+    "cs.GR",
+    "cs.CE",
+    "cs.RO"
+   ],
+   "authors": [
+    "Zhiyong He",
+    "Chun Yuan",
+    "Zixuan Lu",
+    "Yanjia Huang",
+    "Dewen Guo",
+    "Chenfanfu Jiang",
+    "Yin Yang"
+   ],
+   "code_url": null,
+   "comment": "26 pages, 23 figures, 6 tables",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.47772",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.GR",
+   "project_url": null,
+   "published": "2026-12-30",
+   "scores": {
+    "Sim": 7.5
+   },
+   "seed": false,
+   "title": "Computational Design of Visuotactile Lattices",
+   "topics": [
+    "Sim"
+   ],
+   "updated": "2026-12-30",
+   "version": "v1"
+  },
+  "2612.48454": {
+   "abstract": "Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data. In open-world settings, these objects often appear only as task-irrelevant distractors, capturing attention and degrading manipulation sharply.To address this issue, we introduce COPC (Contact-Object Preference Calibrator), a training-free plug-in for any RFM that redirects robot from contact-object preference to the instructed target, counteracting adverse effect of learned shortcuts, with no retraining required. Specifically, COPC first probes a RFM with semantically inconsistent language prompts and treats the regions that remain highly activated in RFM across all prompts as shortcut candidates, since no instruction alone can account for that activation. Then, semantic grounding of the instruction-referred region supplies the counter-evidence of what the task actually needs. Guided jointly by this candidate saliency and task-grounded evidence, COPC suppresses the biased response and redirects robot from visual shortcuts to task-relevant objects. Experiments on mainstream RFMs, including vision-language-action models (VLAs) and world-action models (WAMs), show that COPC reduces shortcut-driven attention and significantly improves robustness of existing RFMs in simulation and real-world scenes for reliable robot control.",
+   "added_at": "2026-12-31 08:30",
+   "arxiv_categories": [
+    "cs.RO",
+    "cs.CV"
+   ],
+   "authors": [
+    "Xiyue Xu",
+    "Xuanhan Wang",
+    "Taotao Lu",
+    "Duo Peng",
+    "Pengpeng Zeng",
+    "Ying Cheng",
+    "Peng-Fei Zhang",
+    "Yinjie Lei",
+    "Jingkuan Song"
+   ],
+   "code_url": null,
+   "comment": "",
+   "hand": false,
+   "hidden": false,
+   "id": "2612.48454",
+   "modality": "unknown",
+   "modality_keywords": {
+    "numeric": [],
+    "vision": []
+   },
+   "note": "",
+   "paxini": false,
+   "pinned": false,
+   "primary_category": "cs.RO",
+   "project_url": null,
+   "published": "2026-12-30",
+   "scores": {},
+   "seed": false,
+   "title": "When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models",
+   "topics": [
+    "Other"
+   ],
+   "updated": "2026-12-30",
    "version": "v1"
   }
  }
