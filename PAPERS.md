@@ -2,7 +2,7 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2027-01-01 08:51 ｜ 共 2027 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2027-01-01 20:57 ｜ 共 2027 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
@@ -748,12 +748,12 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
-| 2026-12-31 | 🖐 **DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation** | Shuaijie Li et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.50100) |
-| 2026-12-31 |  **Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most** | Naoshi Nishihashi | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.50477) · [Code](https://github.com/Nishina-N/Physics-Informed-Touch-Selection) |
-| 2026-12-31 | 🖐 **DUO: Doubling Dexterity with Double the DoFs** | Hunter Tsai et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.50302) · [Page](https://duo-gripper.github.io) |
 | 2026-12-31 | 🖐 **DexGenTransfer: Cross-Embodiment Dexterous Grasp Generation with Training-Free Interaction Adaptation** | Junhao Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.49752) |
-| 2026-12-31 |  **LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees** | Yoshihiro Sato et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.50728) · [Code](https://github.com/katsushi-ikeuchi/LFO-BTG) |
+| 2026-12-31 | 🖐 **DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation** | Shuaijie Li et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.50100) |
+| 2026-12-31 | 🖐 **DUO: Doubling Dexterity with Double the DoFs** | Hunter Tsai et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.50302) · [Page](https://duo-gripper.github.io) |
 | 2026-12-31 |  **L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation** | Jeong-Jung Kim et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.50474) |
+| 2026-12-31 |  **Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most** | Naoshi Nishihashi | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.50477) · [Code](https://github.com/Nishina-N/Physics-Informed-Touch-Selection) |
+| 2026-12-31 |  **LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees** | Yoshihiro Sato et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.50728) · [Code](https://github.com/katsushi-ikeuchi/LFO-BTG) |
 | 2026-12-30 |  **Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation** | Jingsheng Shi et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.47654) |
 | 2026-12-30 |  **When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models** | Xiyue Xu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.48454) |
 | 2026-12-29 | 🖐 **A Hydraulic Robotic Catheter with Embodied Contact Sensing for Endoluminal Navigation** | Tinghua Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.45861) |
