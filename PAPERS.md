@@ -2,16 +2,16 @@
 
 > 灵巧手 × 数值型触觉（taxel / 力阵列）文献追踪
 >
-> 更新时间：2026-12-31 20:37 ｜ 共 2019 篇 ｜ 网页浏览：`docs/index.html`
+> 更新时间：2027-01-01 08:51 ｜ 共 2027 篇 ｜ 网页浏览：`docs/index.html`
 
 模态标记：🔢 数值型（taxel/力阵列） · 📷 视觉型（GelSight 等图像触觉） · 🔀 混合 · ❔ 未识别 ｜ 🖐 灵巧手 · ⭐ 人工精选 · 📌 置顶
 
 ## 目录
 
 - [Sim（触觉仿真环境）](#sim) — 80 篇
-- [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 179 篇
-- [VTA（视觉-触觉-动作策略）](#vta) — 446 篇
-- [Other（其他触觉相关）](#other) — 1367 篇
+- [VTLA（视觉-触觉-语言-动作模型）](#vtla) — 181 篇
+- [VTA（视觉-触觉-动作策略）](#vta) — 447 篇
+- [Other（其他触觉相关）](#other) — 1373 篇
 
 ## Sim
 
@@ -106,6 +106,8 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-31 |  **TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations** | Chang Su et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.51071) |
+| 2026-12-30 |  **PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation** | Hongyu Lan et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.49205) · [Page](https://pivla-robot.github.io/) |
 | 2026-12-29 |  **TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation** | Shilin Zhu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.46047) |
 | 2026-12-27 |  **FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models** | Jiawei Gu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.43532) |
 | 2026-12-25 | 🖐 **DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement** | Changhong He et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.41909) |
@@ -292,6 +294,7 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-31 |  **TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations** | Chang Su et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.51071) |
 | 2026-12-29 |  **Online Impedance Adaptation for Contact-Rich Manipulation via Diferentiable Reward Gradients** | Ziqi Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.46176) |
 | 2026-12-28 | 🖐 **MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents** | Yang Li et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.44851) · [Page](https://mxiteam.github.io/MXI-Heft/) |
 | 2026-12-27 | 🖐 **DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling** | Yibiao Hu et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.43260) · [Page](https://hybdxxw.github.io/DexTacMimic/) |
@@ -745,6 +748,12 @@
 
 | 日期 | 标题 | 作者 | 模态 | 链接 |
 |:---|:---|:---|:---|:---|
+| 2026-12-31 | 🖐 **DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation** | Shuaijie Li et al. | 🔢 数值型 | [arXiv](https://arxiv.org/abs/2612.50100) |
+| 2026-12-31 |  **Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most** | Naoshi Nishihashi | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.50477) · [Code](https://github.com/Nishina-N/Physics-Informed-Touch-Selection) |
+| 2026-12-31 | 🖐 **DUO: Doubling Dexterity with Double the DoFs** | Hunter Tsai et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.50302) · [Page](https://duo-gripper.github.io) |
+| 2026-12-31 | 🖐 **DexGenTransfer: Cross-Embodiment Dexterous Grasp Generation with Training-Free Interaction Adaptation** | Junhao Wang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.49752) |
+| 2026-12-31 |  **LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees** | Yoshihiro Sato et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.50728) · [Code](https://github.com/katsushi-ikeuchi/LFO-BTG) |
+| 2026-12-31 |  **L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation** | Jeong-Jung Kim et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.50474) |
 | 2026-12-30 |  **Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation** | Jingsheng Shi et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.47654) |
 | 2026-12-30 |  **When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models** | Xiyue Xu et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.48454) |
 | 2026-12-29 | 🖐 **A Hydraulic Robotic Catheter with Embodied Contact Sensing for Endoluminal Navigation** | Tinghua Zhang et al. | ❔ 未知 | [arXiv](https://arxiv.org/abs/2612.45861) |
